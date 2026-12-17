@@ -1,0 +1,213 @@
+"""Solana memecoin alert bot v2 (alerts only, no trading). Standard library only."""
+import html
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
+
+MIN_LIQUIDITY = 20_000     # USD
+MIN_VOLUME_1H = 15_000     # USD
+MIN_TXNS_1H = 100
+MIN_BUY_RATIO = 0.50       # buys / all txns (count)
+MAX_AGE_HOURS = 24
+MAX_RUG_SCORE = 30         # RugCheck normalised score, lower is safer
+MIN_LP_LOCKED = 50         # percent
+MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
+MAX_TOP10 = 40             # percent, top 10 non-pool wallets
+ERRORS = set()             # services that failed during this run
+
+DEX = "https://api.dexscreener.com"
+RUG = "https://api.rugcheck.xyz/v1/tokens/{}/report/summary"
+RUG_FULL = "https://api.rugcheck.xyz/v1/tokens/{}/report"
+STATE_FILE = "state.json"
+CHECKS = {"15m": 900, "1h": 3600, "24h": 86400}
+
+
+def get_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "memebot/1.0"})
+    for attempt in range(3):
+        time.sleep(0.4)  # space out requests
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.load(r)
+        except Exception as e:
+            code = getattr(e, "code", None)
+            permanent = code is not None and 400 <= code < 500 and code != 429
+            if permanent or attempt == 2:
+                raise
+            time.sleep(2 ** (attempt + 1))
+
+
+def telegram(text):
+    token, chat = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
+                                   "disable_web_page_preview": "true"}).encode()
+    try:
+        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=15)
+        return True
+    except Exception as e:
+        print("telegram error:", type(e).__name__)  # never print the URL (contains token)
+        return False
+
+
+def load():
+    if os.path.exists(STATE_FILE):
+        with open(STATE_FILE) as f:
+            return json.load(f)
+    return {"alerts": {}}
+
+
+def save(state):
+    with open(STATE_FILE + ".tmp", "w") as f:
+        json.dump(state, f, indent=1)
+    os.replace(STATE_FILE + ".tmp", STATE_FILE)
+
+
+def best_pairs(mints):
+    best = {}
+    mints = list(dict.fromkeys(mints))
+    for i in range(0, len(mints), 30):
+        try:
+            pairs = get_json(f"{DEX}/tokens/v1/solana/" + ",".join(mints[i:i + 30]))
+        except Exception as e:
+            print("dexscreener error:", e)
+            ERRORS.add("DexScreener")
+            continue
+        for p in pairs or []:
+            m = (p.get("baseToken") or {}).get("address")
+            if m in mints and (m not in best or liq(p) > liq(best[m])):
+                best[m] = p
+    return best
+
+
+def liq(p):
+    return float((p.get("liquidity") or {}).get("usd") or 0)
+
+
+def market_ok(p, now):
+    created = p.get("pairCreatedAt")
+    t = (p.get("txns") or {}).get("h1") or {}
+    b, s = t.get("buys", 0), t.get("sells", 0)
+    return bool(created and p.get("priceUsd")
+                and now - created / 1000 <= MAX_AGE_HOURS * 3600
+                and liq(p) >= MIN_LIQUIDITY
+                and float((p.get("volume") or {}).get("h1") or 0) >= MIN_VOLUME_1H
+                and b + s >= MIN_TXNS_1H and s > 0
+                and b / (b + s) >= MIN_BUY_RATIO)
+
+
+def security(mint):
+    """Fail closed: missing data or an API error means rejected."""
+    try:
+        r = get_json(RUG.format(mint))
+        score, risks = r["score_normalised"], r["risks"] or []
+        lp = float(r["lpLockedPct"])
+        if score > MAX_RUG_SCORE or lp < MIN_LP_LOCKED or any(
+                x.get("level") == "danger" for x in risks):
+            print("rejected (score/lp/danger):", mint)
+            return None
+        full = get_json(RUG_FULL.format(mint))
+        token = full["token"]
+        if token["mintAuthority"] or token["freezeAuthority"]:
+            print("rejected (mint/freeze authority):", mint)
+            return None
+        known = full.get("knownAccounts") or {}
+
+        def is_pool(h):
+            return any((known.get(h.get(k)) or {}).get("type") == "AMM"
+                       for k in ("address", "owner"))
+
+        pcts = sorted((float(h["pct"]) for h in full["topHolders"] if not is_pool(h)),
+                      reverse=True)
+        if not pcts:
+            raise ValueError("no holder data")
+    except Exception as e:
+        print("rugcheck unavailable:", mint, type(e).__name__)
+        ERRORS.add("RugCheck")
+        return None
+    top1, top10 = pcts[0], sum(pcts[:10])
+    if top1 > MAX_TOP_HOLDER or top10 > MAX_TOP10:
+        print(f"rejected (holders top1={top1:.1f}% top10={top10:.1f}%):", mint)
+        return None
+    return {"score": score, "lp": lp, "top1": top1, "top10": top10}
+
+
+def message(mint, p, sec):
+    t = p["txns"]["h1"]
+    return (f"🚨 <b>{html.escape(p['baseToken'].get('symbol', '?'))}</b>\n"
+            f"<code>{mint}</code>\n\n"
+            f"💧 نقدینگی: ${liq(p):,.0f}\n"
+            f"📊 حجم ۱ ساعته: ${float(p['volume']['h1']):,.0f}\n"
+            f"🟢 خرید {t['buys']} | 🔴 فروش {t['sells']}\n"
+            f"🛡 ریسک RugCheck: {sec['score']}/100 | LP قفل: {sec['lp']:.0f}%\n"
+            f"👛 بزرگ‌ترین هولدر: {sec['top1']:.1f}% | ۱۰ تای اول: {sec['top10']:.1f}%\n\n"
+            f"{p.get('url', '')}\nhttps://rugcheck.xyz/tokens/{mint}\n\n"
+            "⚠️ سیگنال خرید نیست.")
+
+
+def locked_pair(address):
+    try:
+        data = get_json(f"{DEX}/latest/dex/pairs/solana/{address}")
+    except Exception as e:
+        print("dexscreener error:", e)
+        ERRORS.add("DexScreener")
+        return None
+    found = data.get("pairs") or []
+    return found[0] if found else None
+
+
+def track(state, now):
+    active = [m for m, a in state["alerts"].items() if now - a["time"] < 90000]
+    old = [m for m in active if not state["alerts"][m].get("pair")]
+    pairs = best_pairs(old) if old else {}
+    for m in active:
+        if state["alerts"][m].get("pair"):
+            pairs[m] = locked_pair(state["alerts"][m]["pair"])
+    for m in active:
+        p = pairs.get(m)
+        if not p or not p.get("priceUsd"):
+            continue
+        a = state["alerts"][m]
+        change = round((float(p["priceUsd"]) / a["price"] - 1) * 100, 1)
+        a["max"], a["min"] = max(a["max"], change), min(a["min"], change)
+        for name, secs in CHECKS.items():
+            if name not in a["results"] and now - a["time"] >= secs:
+                a["results"][name] = {"change_pct": change,
+                                      "after_min": round((now - a["time"]) / 60)}
+
+
+def scan(state, now):
+    try:
+        profiles = get_json(f"{DEX}/token-profiles/latest/v1")
+    except Exception as e:
+        print("discovery error:", e)
+        ERRORS.add("DexScreener")
+        return
+    mints = [x["tokenAddress"] for x in profiles
+             if x.get("chainId") == "solana" and x["tokenAddress"] not in state["alerts"]]
+    for mint, p in best_pairs(mints).items():
+        if not market_ok(p, now):
+            continue
+        sec = security(mint)
+        if sec and telegram(message(mint, p, sec)):
+            state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
+                                     "symbol": p["baseToken"].get("symbol"),
+                                     "max": 0, "min": 0, "results": {}}
+            save(state)
+
+
+def report_errors(state, now):
+    if ERRORS and now - state.get("last_error_notice", 0) >= 3600:
+        if telegram("⚠️ مشکل تو گرفتن داده از: " + "، ".join(sorted(ERRORS))
+                    + "\nلاگ GitHub Actions رو چک کن."):
+            state["last_error_notice"] = now
+
+
+if __name__ == "__main__":
+    state, now = load(), time.time()
+    track(state, now)
+    scan(state, now)
+    report_errors(state, now)
+    save(state)
+    print("done, total alerts:", len(state["alerts"]))
