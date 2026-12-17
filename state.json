@@ -6,11 +6,15 @@
    "price": 0.0002955,
    "symbol": "TOYS",
    "max": 0,
-   "min": -35.4,
+   "min": -89.1,
    "results": {
     "15m": {
      "change_pct": -35.4,
      "after_min": 34
+    },
+    "1h": {
+     "change_pct": -89.1,
+     "after_min": 64
     }
    }
   }
