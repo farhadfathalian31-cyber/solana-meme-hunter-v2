@@ -29,6 +29,10 @@
     "15m": {
      "change_pct": -99.2,
      "after_min": 41
+    },
+    "1h": {
+     "change_pct": -99.2,
+     "after_min": 79
     }
    }
   },
@@ -37,9 +41,14 @@
    "pair": "As6mJH7jT89ysLYbbSrqYRj4yb9Lmbv58JYKmqnn68kc",
    "price": 0.0001673,
    "symbol": "ARUNIKA",
-   "max": 0,
+   "max": 31.9,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 31.9,
+     "after_min": 38
+    }
+   }
   },
   "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": {
    "time": 1797571298.1051202,
@@ -47,8 +56,13 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -24.7,
+   "results": {
+    "15m": {
+     "change_pct": -24.7,
+     "after_min": 38
+    }
+   }
   }
  }
 }
