@@ -24,6 +24,29 @@
    "price": 0.0001414,
    "symbol": "DOOMSDAY",
    "max": 0,
+   "min": -99.2,
+   "results": {
+    "15m": {
+     "change_pct": -99.2,
+     "after_min": 41
+    }
+   }
+  },
+  "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": {
+   "time": 1797571298.1051202,
+   "pair": "As6mJH7jT89ysLYbbSrqYRj4yb9Lmbv58JYKmqnn68kc",
+   "price": 0.0001673,
+   "symbol": "ARUNIKA",
+   "max": 0,
+   "min": 0,
+   "results": {}
+  },
+  "5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": {
+   "time": 1797571298.1051202,
+   "pair": "2okmxzZwneyvm9pJ7hkZVCTPHTUktKp9PVMgVvqZaaF9",
+   "price": 0.0001744,
+   "symbol": "SINGULARITY",
+   "max": 0,
    "min": 0,
    "results": {}
   }
