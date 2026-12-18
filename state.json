@@ -93,7 +93,7 @@
     "flagged": 0
    },
    "max": 48.5,
-   "min": -99.4,
+   "min": -99.7,
    "results": {
     "15m": {
      "change_pct": -7.4,
@@ -161,7 +161,7 @@
     "after_min": 139
    },
    "max": 0,
-   "min": -69.3,
+   "min": -76.0,
    "results": {
     "15m": {
      "change_pct": -17.8,
@@ -264,7 +264,7 @@
     "after_min": 132
    },
    "max": 1.1,
-   "min": -62.2,
+   "min": -68.9,
    "results": {
     "15m": {
      "change_pct": 1.1,
@@ -444,7 +444,7 @@
     "after_min": 86
    },
    "max": 0,
-   "min": -66.9,
+   "min": -74.0,
    "results": {
     "15m": {
      "change_pct": -15.6,
@@ -605,7 +605,7 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 38.6,
    "min": -10.8,
    "results": {
     "15m": {
@@ -634,6 +634,31 @@
      "insiderNetworks": "[{\"id\": \"radiant-mango-butterfly\", \"size\": 7, \"type\": \"transfer\", \"tokenAmount\": 740916093530507, \"currentHolding\": 740916093530507, \"activeAccounts\": 7}, {\"id\": \"jumpy-zircon-dove\", \"size\": 10, \"type\": \"transfer\", \"tokenAmount\": 58660152990353, \"currentHolding\": 58660152990353, \"activeAccounts\": 10}, {\"id\": \"bold-umber-reindeer\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 19608456721144, \"currentHolding\": 19608456721144, \"activeAccounts\": 4}, {\"id\": \"fancy-salmon-bat\", \"size\": 4, \"type\": \"tr"
     }
    },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 36.3,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 36.3,
+     "after_min": 23
+    }
+   }
+  },
+  "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": {
+   "time": 1797635858.058967,
+   "pair": "75X1CQaGSuL7kgHmhnQANCCbq7ip7bR7Acg34DJrpocA",
+   "price": 0.0001065,
+   "symbol": "ATTENTION",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
    "kol": {
     "buys": 0,
     "sells": 0,
