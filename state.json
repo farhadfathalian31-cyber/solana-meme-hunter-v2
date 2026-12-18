@@ -42,7 +42,7 @@
    "price": 0.0001673,
    "symbol": "ARUNIKA",
    "max": 90.1,
-   "min": 0,
+   "min": -6.0,
    "results": {
     "15m": {
      "change_pct": 31.9,
@@ -60,7 +60,7 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -50.0,
+   "min": -66.3,
    "results": {
     "15m": {
      "change_pct": -24.7,
@@ -71,6 +71,26 @@
      "after_min": 85
     }
    }
+  },
+  "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": {
+   "time": 1797582708.72636,
+   "pair": "2bvAvSgzeyPhDHcANU4bqWXhQyDkeUBfsKNysqMRLybz",
+   "price": 0.0002123,
+   "symbol": "e/opt",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": false,
+    "fields": {
+     "graphInsidersDetected": 0,
+     "insiderNetworks": null
+    },
+    "flagged": 0
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  }
 }
