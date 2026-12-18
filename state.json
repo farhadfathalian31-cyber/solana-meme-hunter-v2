@@ -93,7 +93,7 @@
     "flagged": 0
    },
    "max": 48.5,
-   "min": -99.3,
+   "min": -99.4,
    "results": {
     "15m": {
      "change_pct": -7.4,
@@ -477,7 +477,7 @@
     "after_min": 86
    },
    "max": 9.3,
-   "min": -99.5,
+   "min": -99.6,
    "results": {
     "15m": {
      "change_pct": 8.6,
@@ -508,14 +508,22 @@
     ]
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 55.4,
+    "pnl_pct": 49.4,
+    "reason": "tp",
+    "after_min": 91
    },
-   "max": 45.2,
+   "max": 55.4,
    "min": -7.5,
    "results": {
     "15m": {
      "change_pct": -7.5,
      "after_min": 32
+    },
+    "1h": {
+     "change_pct": 55.4,
+     "after_min": 91
     }
    }
   },
@@ -545,14 +553,22 @@
     "who": []
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.1,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 91
    },
    "max": 17.1,
-   "min": -22.6,
+   "min": -99.1,
    "results": {
     "15m": {
      "change_pct": 17.1,
      "after_min": 32
+    },
+    "1h": {
+     "change_pct": -99.1,
+     "after_min": 91
     }
    }
   },
@@ -585,6 +601,43 @@
       52.34
      ]
     ]
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": -10.8,
+   "results": {
+    "15m": {
+     "change_pct": -10.8,
+     "after_min": 32
+    }
+   }
+  },
+  "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump": {
+   "time": 1797634494.1402006,
+   "pair": "9UQsZDn6htS5nWTSPZkpAdEfQW6uEnaiEWNHgTnjwwaS",
+   "price": 0.0001135,
+   "symbol": "AGI",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 49,
+     "insiderNetworks": 10
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "49",
+     "insiderNetworks": "[{\"id\": \"radiant-mango-butterfly\", \"size\": 7, \"type\": \"transfer\", \"tokenAmount\": 740916093530507, \"currentHolding\": 740916093530507, \"activeAccounts\": 7}, {\"id\": \"jumpy-zircon-dove\", \"size\": 10, \"type\": \"transfer\", \"tokenAmount\": 58660152990353, \"currentHolding\": 58660152990353, \"activeAccounts\": 10}, {\"id\": \"bold-umber-reindeer\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 19608456721144, \"currentHolding\": 19608456721144, \"activeAccounts\": 4}, {\"id\": \"fancy-salmon-bat\", \"size\": 4, \"type\": \"tr"
+    }
+   },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
    },
    "paper": {
     "open": true
