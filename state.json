@@ -264,7 +264,7 @@
     "after_min": 132
    },
    "max": 1.1,
-   "min": -47.1,
+   "min": -62.2,
    "results": {
     "15m": {
      "change_pct": 1.1,
@@ -437,14 +437,22 @@
     "who": []
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -66.9,
+    "pnl_pct": -72.9,
+    "reason": "sl",
+    "after_min": 86
    },
    "max": 0,
-   "min": -19.2,
+   "min": -66.9,
    "results": {
     "15m": {
      "change_pct": -15.6,
      "after_min": 27
+    },
+    "1h": {
+     "change_pct": -66.9,
+     "after_min": 86
     }
    }
   },
@@ -462,14 +470,22 @@
     "who": []
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.5,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 86
    },
    "max": 9.3,
-   "min": 0,
+   "min": -99.5,
    "results": {
     "15m": {
      "change_pct": 8.6,
      "after_min": 27
+    },
+    "1h": {
+     "change_pct": -99.5,
+     "after_min": 86
     }
    }
   },
@@ -494,7 +510,7 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 45.2,
    "min": -7.5,
    "results": {
     "15m": {
@@ -532,13 +548,50 @@
     "open": true
    },
    "max": 17.1,
-   "min": 0,
+   "min": -22.6,
    "results": {
     "15m": {
      "change_pct": 17.1,
      "after_min": 32
     }
    }
+  },
+  "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": {
+   "time": 1797632553.7068365,
+   "pair": "HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV",
+   "price": 0.0001089,
+   "symbol": "TRD",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 12,
+     "insiderNetworks": 3
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "12",
+     "insiderNetworks": "[{\"id\": \"peaceful-sage-goat\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 13465509115797, \"currentHolding\": 13465509115797, \"activeAccounts\": 4}, {\"id\": \"fancy-tan-sloth\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 4168140364140, \"currentHolding\": 4168140364140, \"activeAccounts\": 4}, {\"id\": \"radiant-cerise-jaguar\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 1302394635270, \"currentHolding\": 1302394635270, \"activeAccounts\": 4}]"
+    }
+   },
+   "kol": {
+    "buys": 1,
+    "sells": 1,
+    "who": [
+     [
+      "Yami",
+      52.34
+     ]
+    ]
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
