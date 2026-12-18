@@ -1,4 +1,4 @@
-"""Solana memecoin alert bot v4 (alerts only, no trading). Standard library only."""
+"""Solana memecoin alert bot v6 (paper trading, alerts only, no trading). Standard library only."""
 import html
 import json
 import os
@@ -15,6 +15,12 @@ MAX_AGE_HOURS = 24
 MIN_AGE_MIN = 20           # skip the first chaotic minutes
 MIN_AVG_TRADE = 15         # USD; tiny average trades = bot spam
 MIN_SAMPLES = 10           # results needed before showing hit-rates
+PAPER_TP = 50              # % take profit (virtual trade)
+PAPER_SL = 30              # % stop loss (virtual trade)
+PAPER_COST = 6             # % round-trip fees + slippage assumed (pessimistic)
+PAPER_MAX_HOURS = 24       # close at market after this long
+PAPER_SIZE = 100           # virtual USD per trade
+KEEP_DAYS = 45             # drop tracked entries older than this
 MAX_RUG_SCORE = 30         # RugCheck normalised score, lower is safer
 MIN_LP_LOCKED = 50         # percent
 MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
@@ -48,8 +54,9 @@ def telegram(text):
     data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
                                    "disable_web_page_preview": "true"}).encode()
     try:
-        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=15)
-        return True
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage",
+                                    data, timeout=15) as r:
+            return json.load(r).get("ok") is True
     except Exception as e:
         print("telegram error:", type(e).__name__)  # never print the URL (contains token)
         return False
@@ -111,7 +118,9 @@ def insider_info(full):
     flagged = sum(1 for h in full.get("topHolders") or [] if h.get("insider"))
     found = flagged > 0 or any((x is True) or (isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0)
                                for x in fields.values())
-    return {"seen": bool(fields) or flagged > 0, "found": found, "fields": fields, "flagged": flagged}
+    raw = {k: json.dumps(v)[:500] for k, v in full.items() if "insider" in k.lower()}
+    return {"seen": bool(fields) or flagged > 0, "found": found, "fields": fields,
+            "flagged": flagged, "raw": raw}
 
 
 def security(mint):
@@ -205,7 +214,15 @@ def insider_text(ins):
     return "⚠️ " + "، ".join(parts)
 
 
-def message(mint, p, sec, label, st):
+def paper_text(ps, label):
+    x = (ps or {}).get(label)
+    if x and x["n"] >= MIN_SAMPLES:
+        return (f"🧪 معامله مجازی تا الان (این برچسب): {x['n']} بسته‌شده، {x['win']:.0f}٪ برد، "
+                f"میانگین {x['avg']:+.0f}٪ بعد از هزینه")
+    return f"🧪 معامله مجازی: داده کافی نیست ({x['n'] if x else 0} از {MIN_SAMPLES})"
+
+
+def message(mint, p, sec, label, st, ps=None):
     t, tr = p["txns"]["h1"], trend(p)
     s_ = st.get(label)
     hist = (f"📈 از {s_['n']} مورد قبلی با این برچسب، {s_['up']:.0f}٪ بعد ۱ ساعت بالاتر بودن (میانه {s_['med']:+.0f}٪)"
@@ -220,29 +237,69 @@ def message(mint, p, sec, label, st):
             f"🛡 ریسک RugCheck: {sec['score']}/100 | LP قفل: {sec['lp']:.0f}%\n"
             f"👛 بزرگ‌ترین هولدر: {sec['top1']:.1f}% | ۱۰ تای اول: {sec['top10']:.1f}%\n"
             f"🕵️ اینسایدر: {insider_text(sec['ins'])}\n\n"
-            f"{hist}\n\n"
+            f"{hist}\n"
+            f"{paper_text(ps, label)}\n\n"
             f"{p.get('url', '')}\nhttps://rugcheck.xyz/tokens/{mint}\n\n"
             "⚠️ سیگنال خرید نیست؛ پیش‌بینی ممکن نیست و بیشتر میم‌کوین‌ها ضرر می‌دن.")
 
 
-def locked_pair(address):
-    try:
-        data = get_json(f"{DEX}/latest/dex/pairs/solana/{address}")
-    except Exception as e:
-        print("dexscreener error:", e)
-        ERRORS.add("DexScreener")
-        return None
-    found = data.get("pairs") or []
-    return next((x for x in found if x.get("pairAddress") == address), None)
+def paper_step(mint, a, change, now):
+    """Virtual trade: exit on take-profit / stop-loss / timeout. Exit price is the price
+    actually observed at this run (gaps and rugs are NOT smoothed to the TP/SL level)."""
+    pp = a.get("paper")
+    if not pp or not pp.get("open"):
+        return
+    age = now - a["time"]
+    reason = ("tp" if change >= PAPER_TP else "sl" if change <= -PAPER_SL
+              else "time" if age >= PAPER_MAX_HOURS * 3600 else None)
+    if not reason:
+        return
+    a["paper"] = {"open": False, "exit_pct": change, "pnl_pct": max(-100.0, round(change - PAPER_COST, 1)),
+                  "reason": reason, "after_min": round(age / 60)}
+    if a.get("sent", True):
+        names = {"tp": "حد سود", "sl": "حد ضرر", "time": "پایان ۲۴ ساعت"}
+        pnl = a["paper"]["pnl_pct"]
+        telegram(f"🧪 معامله مجازی بسته شد: <b>{html.escape(str(a.get('symbol')))}</b> "
+                 f"({a.get('label', '?')})\n{names[reason]} | نتیجه بعد از هزینه: {pnl:+.0f}٪ "
+                 f"(≈ ${PAPER_SIZE * pnl / 100:+.0f} از ${PAPER_SIZE})\n"
+                 f"بعد از {a['paper']['after_min']} دقیقه\n<code>{mint}</code>")
+
+
+def paper_stats(state):
+    out = {}
+    for a in state["alerts"].values():
+        pp = a.get("paper") or {}
+        if pp.get("open") is False:
+            out.setdefault(a.get("label", "old"), []).append(pp["pnl_pct"])
+    return {k: {"n": len(v), "win": 100 * sum(x > 0 for x in v) / len(v), "avg": sum(v) / len(v)}
+            for k, v in out.items()}
+
+
+def tracked_pairs(state, active):
+    """Batch prices: 30 tokens per request; always use the pair that was recorded at alert time."""
+    res = {}
+    for i in range(0, len(active), 30):
+        chunk = active[i:i + 30]
+        try:
+            data = get_json(f"{DEX}/tokens/v1/solana/" + ",".join(chunk))
+        except Exception as e:
+            print("dexscreener error:", e)
+            ERRORS.add("DexScreener")
+            continue
+        by_pair = {p.get("pairAddress"): p for p in data or []}
+        for m in chunk:
+            want = state["alerts"][m].get("pair")
+            if want:
+                res[m] = by_pair.get(want)
+            else:
+                cands = [p for p in data or [] if (p.get("baseToken") or {}).get("address") == m]
+                res[m] = max(cands, key=liq) if cands else None
+    return res
 
 
 def track(state, now):
     active = [m for m, a in state["alerts"].items() if now - a["time"] < 90000]
-    old = [m for m in active if not state["alerts"][m].get("pair")]
-    pairs = best_pairs(old) if old else {}
-    for m in active:
-        if state["alerts"][m].get("pair"):
-            pairs[m] = locked_pair(state["alerts"][m]["pair"])
+    pairs = tracked_pairs(state, active)
     for m in active:
         p = pairs.get(m)
         if not p or not p.get("priceUsd"):
@@ -250,6 +307,7 @@ def track(state, now):
         a = state["alerts"][m]
         change = round((float(p["priceUsd"]) / a["price"] - 1) * 100, 1)
         a["max"], a["min"] = max(a["max"], change), min(a["min"], change)
+        paper_step(m, a, change, now)
         for name, secs in CHECKS.items():
             if name not in a["results"] and now - a["time"] >= secs:
                 a["results"][name] = {"change_pct": change,
@@ -259,7 +317,7 @@ def track(state, now):
 def record(state, mint, p, now, label, sent, ins=None):
     state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
                              "symbol": p["baseToken"].get("symbol"), "label": label, "sent": sent,
-                             "insiders": ins, "max": 0, "min": 0, "results": {}}
+                             "insiders": ins, "paper": {"open": True}, "max": 0, "min": 0, "results": {}}
 
 
 def scan(state, now):
@@ -271,7 +329,7 @@ def scan(state, now):
         return
     mints = [x["tokenAddress"] for x in profiles
              if x.get("chainId") == "solana" and x["tokenAddress"] not in state["alerts"]]
-    st = stats(state)
+    st, ps = stats(state), paper_stats(state)
     for mint, p in best_pairs(mints).items():
         if not market_ok(p, now):
             continue
@@ -283,9 +341,14 @@ def scan(state, now):
         if not sec:
             continue
         label = rate(p, sec)
-        if telegram(message(mint, p, sec, label, st)):
+        if telegram(message(mint, p, sec, label, st, ps)):
             record(state, mint, p, now, label, True, sec["ins"])
             save(state)
+
+
+def prune(state, now):
+    cutoff = now - KEEP_DAYS * 86400
+    state["alerts"] = {m: a for m, a in state["alerts"].items() if a["time"] >= cutoff}
 
 
 def report_errors(state, now):
@@ -300,8 +363,11 @@ if __name__ == "__main__":
     track(state, now)
     scan(state, now)
     report_errors(state, now)
+    prune(state, now)
     save(state)
     print("done, sent:", sum(a.get("sent", True) for a in state["alerts"].values()),
           "| tracked total:", len(state["alerts"]))
+    for k, v in paper_stats(state).items():
+        print(f"paper {k}: closed={v['n']} win={v['win']:.0f}% avg_pnl={v['avg']:+.1f}%")
     for k, v in stats(state).items():
         print(f"stats {k}: n={v['n']} up={v['up']:.0f}% median={v['med']:+.0f}%")
