@@ -1,7 +1,8 @@
-"""Solana memecoin alert bot v2 (alerts only, no trading). Standard library only."""
+"""Solana memecoin alert bot v4 (alerts only, no trading). Standard library only."""
 import html
 import json
 import os
+import statistics
 import time
 import urllib.parse
 import urllib.request
@@ -11,6 +12,9 @@ MIN_VOLUME_1H = 15_000     # USD
 MIN_TXNS_1H = 100
 MIN_BUY_RATIO = 0.50       # buys / all txns (count)
 MAX_AGE_HOURS = 24
+MIN_AGE_MIN = 20           # skip the first chaotic minutes
+MIN_AVG_TRADE = 15         # USD; tiny average trades = bot spam
+MIN_SAMPLES = 10           # results needed before showing hit-rates
 MAX_RUG_SCORE = 30         # RugCheck normalised score, lower is safer
 MIN_LP_LOCKED = 50         # percent
 MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
@@ -90,11 +94,24 @@ def market_ok(p, now):
     t = (p.get("txns") or {}).get("h1") or {}
     b, s = t.get("buys", 0), t.get("sells", 0)
     return bool(created and p.get("priceUsd")
-                and now - created / 1000 <= MAX_AGE_HOURS * 3600
+                and MIN_AGE_MIN * 60 <= now - created / 1000 <= MAX_AGE_HOURS * 3600
                 and liq(p) >= MIN_LIQUIDITY
                 and float((p.get("volume") or {}).get("h1") or 0) >= MIN_VOLUME_1H
                 and b + s >= MIN_TXNS_1H and s > 0
                 and b / (b + s) >= MIN_BUY_RATIO)
+
+
+def insider_info(full):
+    """Collect insider-related data from the RugCheck report. Field names are unverified,
+    so this searches generically and the raw summary is logged/stored for later analysis."""
+    fields = {}
+    for k, v in full.items():
+        if "insider" in k.lower():
+            fields[k] = len(v) if isinstance(v, (list, dict)) else v
+    flagged = sum(1 for h in full.get("topHolders") or [] if h.get("insider"))
+    found = flagged > 0 or any((x is True) or (isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0)
+                               for x in fields.values())
+    return {"seen": bool(fields) or flagged > 0, "found": found, "fields": fields, "flagged": flagged}
 
 
 def security(mint):
@@ -113,6 +130,8 @@ def security(mint):
             print("rejected (mint/freeze authority):", mint)
             return None
         known = full.get("knownAccounts") or {}
+        ins = insider_info(full)
+        print("rugcheck keys:", sorted(full.keys()), "| insider:", ins)
 
         def is_pool(h):
             return any((known.get(h.get(k)) or {}).get("type") == "AMM"
@@ -130,20 +149,80 @@ def security(mint):
     if top1 > MAX_TOP_HOLDER or top10 > MAX_TOP10:
         print(f"rejected (holders top1={top1:.1f}% top10={top10:.1f}%):", mint)
         return None
-    return {"score": score, "lp": lp, "top1": top1, "top10": top10}
+    return {"score": score, "lp": lp, "top1": top1, "top10": top10, "ins": ins}
 
 
-def message(mint, p, sec):
-    t = p["txns"]["h1"]
-    return (f"🚨 <b>{html.escape(p['baseToken'].get('symbol', '?'))}</b>\n"
+def trend(p):
+    pc = p.get("priceChange") or {}
+    return {k: float(pc.get(k) or 0) for k in ("m5", "h1", "h6")}
+
+
+def avg_trade(p):
+    t = (p.get("txns") or {}).get("h1") or {}
+    n = t.get("buys", 0) + t.get("sells", 0)
+    return float((p.get("volume") or {}).get("h1") or 0) / n if n else 0
+
+
+def dumping(p):
+    t = trend(p)
+    return t["m5"] < -5 or t["h1"] < -15 or t["h6"] < -40
+
+
+def rate(p, sec):
+    """green = strong candidate, yellow = watch. (red is decided earlier by dumping())"""
+    t = trend(p)
+    if (t["m5"] >= 0 and t["h1"] >= 0 and t["h6"] >= -10 and avg_trade(p) >= MIN_AVG_TRADE
+            and sec["top1"] <= 10 and sec["top10"] <= 30 and sec["score"] <= 10
+            and not sec["ins"]["found"]):
+        return "green"
+    return "yellow"
+
+
+def stats(state):
+    out = {}
+    for a in state["alerts"].values():
+        r = a["results"].get("1h")
+        if r:
+            out.setdefault(a.get("label", "old"), []).append(r["change_pct"])
+    res = {}
+    for k, v in out.items():
+        v.sort()
+        res[k] = {"n": len(v), "up": 100 * sum(x > 0 for x in v) / len(v), "med": statistics.median(v)}
+    return res
+
+
+LABELS = {"green": "🟢 کاندید قوی", "yellow": "🟡 زیر نظر بگیر", "red": "🔴 رد"}
+
+
+def insider_text(ins):
+    if not ins["seen"]:
+        return "فیلد insider تو گزارش نیومد (نامشخص)"
+    if not ins["found"]:
+        return "چیزی پیدا نشد"
+    parts = [f"{k}={v}" for k, v in ins["fields"].items()]
+    if ins["flagged"]:
+        parts.append(f"هولدر علامت‌خورده={ins['flagged']}")
+    return "⚠️ " + "، ".join(parts)
+
+
+def message(mint, p, sec, label, st):
+    t, tr = p["txns"]["h1"], trend(p)
+    s_ = st.get(label)
+    hist = (f"📈 از {s_['n']} مورد قبلی با این برچسب، {s_['up']:.0f}٪ بعد ۱ ساعت بالاتر بودن (میانه {s_['med']:+.0f}٪)"
+            if s_ and s_["n"] >= MIN_SAMPLES else
+            f"📈 هنوز داده کافی برای آمار این برچسب نیست ({s_['n'] if s_ else 0} از {MIN_SAMPLES})")
+    return (f"{LABELS[label]}  <b>{html.escape(p['baseToken'].get('symbol', '?'))}</b>\n"
             f"<code>{mint}</code>\n\n"
             f"💧 نقدینگی: ${liq(p):,.0f}\n"
-            f"📊 حجم ۱ ساعته: ${float(p['volume']['h1']):,.0f}\n"
+            f"📊 حجم ۱ ساعته: ${float(p['volume']['h1']):,.0f} | میانگین هر معامله: ${avg_trade(p):,.0f}\n"
             f"🟢 خرید {t['buys']} | 🔴 فروش {t['sells']}\n"
+            f"📉 تغییر قیمت: ۵د {tr['m5']:+.0f}٪ | ۱س {tr['h1']:+.0f}٪ | ۶س {tr['h6']:+.0f}٪\n"
             f"🛡 ریسک RugCheck: {sec['score']}/100 | LP قفل: {sec['lp']:.0f}%\n"
-            f"👛 بزرگ‌ترین هولدر: {sec['top1']:.1f}% | ۱۰ تای اول: {sec['top10']:.1f}%\n\n"
+            f"👛 بزرگ‌ترین هولدر: {sec['top1']:.1f}% | ۱۰ تای اول: {sec['top10']:.1f}%\n"
+            f"🕵️ اینسایدر: {insider_text(sec['ins'])}\n\n"
+            f"{hist}\n\n"
             f"{p.get('url', '')}\nhttps://rugcheck.xyz/tokens/{mint}\n\n"
-            "⚠️ سیگنال خرید نیست.")
+            "⚠️ سیگنال خرید نیست؛ پیش‌بینی ممکن نیست و بیشتر میم‌کوین‌ها ضرر می‌دن.")
 
 
 def locked_pair(address):
@@ -154,7 +233,7 @@ def locked_pair(address):
         ERRORS.add("DexScreener")
         return None
     found = data.get("pairs") or []
-    return found[0] if found else None
+    return next((x for x in found if x.get("pairAddress") == address), None)
 
 
 def track(state, now):
@@ -177,6 +256,12 @@ def track(state, now):
                                       "after_min": round((now - a["time"]) / 60)}
 
 
+def record(state, mint, p, now, label, sent, ins=None):
+    state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
+                             "symbol": p["baseToken"].get("symbol"), "label": label, "sent": sent,
+                             "insiders": ins, "max": 0, "min": 0, "results": {}}
+
+
 def scan(state, now):
     try:
         profiles = get_json(f"{DEX}/token-profiles/latest/v1")
@@ -186,14 +271,20 @@ def scan(state, now):
         return
     mints = [x["tokenAddress"] for x in profiles
              if x.get("chainId") == "solana" and x["tokenAddress"] not in state["alerts"]]
+    st = stats(state)
     for mint, p in best_pairs(mints).items():
         if not market_ok(p, now):
             continue
+        if dumping(p):  # silent: tracked only, to measure whether the filter is right
+            print("red (dumping), tracked silently:", mint)
+            record(state, mint, p, now, "red", False)
+            continue
         sec = security(mint)
-        if sec and telegram(message(mint, p, sec)):
-            state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
-                                     "symbol": p["baseToken"].get("symbol"),
-                                     "max": 0, "min": 0, "results": {}}
+        if not sec:
+            continue
+        label = rate(p, sec)
+        if telegram(message(mint, p, sec, label, st)):
+            record(state, mint, p, now, label, True, sec["ins"])
             save(state)
 
 
@@ -210,4 +301,7 @@ if __name__ == "__main__":
     scan(state, now)
     report_errors(state, now)
     save(state)
-    print("done, total alerts:", len(state["alerts"]))
+    print("done, sent:", sum(a.get("sent", True) for a in state["alerts"].values()),
+          "| tracked total:", len(state["alerts"]))
+    for k, v in stats(state).items():
+        print(f"stats {k}: n={v['n']} up={v['up']:.0f}% median={v['med']:+.0f}%")
