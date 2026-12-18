@@ -17,6 +17,15 @@
      "after_min": 64
     }
    }
+  },
+  "4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": {
+   "time": 1797568814.856394,
+   "pair": "DYQ7ba1eHDvk2WzTmccXiXseSooGA9nLWvqRSqVa6Uws",
+   "price": 0.0001414,
+   "symbol": "DOOMSDAY",
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  }
 }
