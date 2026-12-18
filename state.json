@@ -60,7 +60,7 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -81.2,
+   "min": -81.8,
    "results": {
     "15m": {
      "change_pct": -24.7,
@@ -88,7 +88,7 @@
     },
     "flagged": 0
    },
-   "max": 1.4,
+   "max": 48.5,
    "min": -7.4,
    "results": {
     "15m": {
@@ -134,6 +134,10 @@
     "15m": {
      "change_pct": 82.2,
      "after_min": 39
+    },
+    "1h": {
+     "change_pct": 45.1,
+     "after_min": 95
     }
    }
   }
