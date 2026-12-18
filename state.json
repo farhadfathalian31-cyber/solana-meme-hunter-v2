@@ -60,7 +60,7 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -86.7,
+   "min": -87.3,
    "results": {
     "15m": {
      "change_pct": -24.7,
@@ -140,6 +140,21 @@
      "after_min": 95
     }
    }
+  },
+  "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH": {
+   "time": 1797606120.6122403,
+   "pair": "9a3s9GUHAS4ScWVCTUX2asdnUCFf3XCRXNRPrs6eWUKT",
+   "price": 5.918e-05,
+   "symbol": "PEERSWAP",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  }
 }
