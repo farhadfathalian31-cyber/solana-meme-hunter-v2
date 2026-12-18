@@ -42,7 +42,7 @@
    "price": 0.0001673,
    "symbol": "ARUNIKA",
    "max": 90.1,
-   "min": -9.6,
+   "min": -29.4,
    "results": {
     "15m": {
      "change_pct": 31.9,
@@ -94,6 +94,10 @@
     "15m": {
      "change_pct": -7.4,
      "after_min": 48
+    },
+    "1h": {
+     "change_pct": -4.5,
+     "after_min": 93
     }
    }
   }
