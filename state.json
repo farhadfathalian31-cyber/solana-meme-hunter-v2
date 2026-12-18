@@ -89,7 +89,7 @@
     "flagged": 0
    },
    "max": 48.5,
-   "min": -9.3,
+   "min": -26.3,
    "results": {
     "15m": {
      "change_pct": -7.4,
@@ -150,10 +150,14 @@
    "sent": false,
    "insiders": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -42.4,
+    "pnl_pct": -48.4,
+    "reason": "sl",
+    "after_min": 139
    },
    "max": 0,
-   "min": -27.4,
+   "min": -42.4,
    "results": {
     "15m": {
      "change_pct": -17.8,
