@@ -6,7 +6,7 @@
    "price": 0.0002955,
    "symbol": "TOYS",
    "max": 0,
-   "min": -89.5,
+   "min": -89.6,
    "results": {
     "15m": {
      "change_pct": -35.4,
@@ -42,7 +42,7 @@
    "price": 0.0001673,
    "symbol": "ARUNIKA",
    "max": 90.1,
-   "min": -6.0,
+   "min": -9.6,
    "results": {
     "15m": {
      "change_pct": 31.9,
@@ -60,7 +60,7 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -66.3,
+   "min": -67.7,
    "results": {
     "15m": {
      "change_pct": -24.7,
@@ -89,8 +89,13 @@
     "flagged": 0
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -7.4,
+   "results": {
+    "15m": {
+     "change_pct": -7.4,
+     "after_min": 48
+    }
+   }
   }
  }
 }
