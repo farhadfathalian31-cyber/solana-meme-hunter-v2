@@ -1,9 +1,10 @@
-"""Solana memecoin alert bot v6 (paper trading, alerts only, no trading). Standard library only."""
+"""Solana memecoin alert bot v7 (paper trading + KOL info line, alerts only, no trading). Standard library only."""
 import html
 import json
 import os
 import statistics
 import time
+from datetime import datetime
 import urllib.parse
 import urllib.request
 
@@ -25,17 +26,20 @@ MAX_RUG_SCORE = 30         # RugCheck normalised score, lower is safer
 MIN_LP_LOCKED = 50         # percent
 MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
 MAX_TOP10 = 40             # percent, top 10 non-pool wallets
+KOL_KEEP_HOURS = 12        # how long KOL trades are remembered
+KOL_MAX_TRADES = 3000      # cap on remembered KOL trades (keeps state.json small)
 ERRORS = set()             # services that failed during this run
 
 DEX = "https://api.dexscreener.com"
 RUG = "https://api.rugcheck.xyz/v1/tokens/{}/report/summary"
 RUG_FULL = "https://api.rugcheck.xyz/v1/tokens/{}/report"
+KOL_FEED = "https://madeonsol.com/api/v1/kol/feed"
 STATE_FILE = "state.json"
 CHECKS = {"15m": 900, "1h": 3600, "24h": 86400}
 
 
-def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "memebot/1.0"})
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "memebot/1.0", **(headers or {})})
     for attempt in range(3):
         time.sleep(0.4)  # space out requests
         try:
@@ -106,6 +110,65 @@ def market_ok(p, now):
                 and float((p.get("volume") or {}).get("h1") or 0) >= MIN_VOLUME_1H
                 and b + s >= MIN_TXNS_1H and s > 0
                 and b / (b + s) >= MIN_BUY_RATIO)
+
+
+def parse_ts(s):
+    try:
+        return datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+
+def kol_update(state, now):
+    """Optional, fail-safe: read the MadeOnSol KOL feed (1 call per run) and remember recent trades.
+    Never raises, never blocks the bot, never prints the key. Info only: it does not change labels."""
+    key = os.environ.get("MADEONSOL_API_KEY", "").strip()
+    if not key:
+        print("kol: no key, skipped")
+        return
+    try:
+        data = get_json(KOL_FEED, {"Authorization": "Bearer " + key})
+        trades = data.get("trades") or []
+    except Exception as e:
+        print("kol error:", type(e).__name__, getattr(e, "code", ""))
+        return
+    mem = state.setdefault("kol", [])
+    seen = {t["sig"] for t in mem}
+    added = 0
+    for t in trades:
+        try:
+            sig, mint = t["tx_signature"], t["token_mint"]
+            ts = parse_ts(t.get("traded_at"))
+            if sig in seen or not ts or t.get("action") not in ("buy", "sell"):
+                continue
+            mem.append({"sig": sig, "mint": mint, "act": t["action"], "ts": ts,
+                        "name": str(t.get("kol_name") or "?")[:24],
+                        "wr30": t.get("kol_winrate_30d"), "sol": t.get("sol_amount")})
+            seen.add(sig)
+            added += 1
+        except Exception:
+            continue
+    cutoff = now - KOL_KEEP_HOURS * 3600
+    mem[:] = sorted((t for t in mem if t["ts"] >= cutoff), key=lambda t: t["ts"])[-KOL_MAX_TRADES:]
+    print(f"kol: feed trades={len(trades)} new={added} remembered={len(mem)}")
+
+
+def kol_info(state, mint):
+    """Summary of remembered KOL trades for one token."""
+    ts = [t for t in state.get("kol", []) if t["mint"] == mint]
+    buyers = {t["name"]: t for t in ts if t["act"] == "buy"}
+    sellers = {t["name"] for t in ts if t["act"] == "sell"}
+    return {"buys": len(buyers), "sells": len(sellers),
+            "who": [(n, t.get("wr30")) for n, t in list(buyers.items())[:3]]}
+
+
+def kol_text(k):
+    if not k or (not k["buys"] and not k["sells"]):
+        return "KOL: هیچ معامله‌ای از KOLهای فهرست پیدا نشد (فید ۵ دقیقه تاخیر دارد)"
+    who = "، ".join(html.escape(n) + (f" (وین‌ریت ۳۰ روزه {w:.0f}٪)" if isinstance(w, (int, float)) else "")
+                    for n, w in k["who"])
+    return (f"KOL: {k['buys']} خریدار، {k['sells']} فروشنده در ۱۲ ساعت اخیر"
+            + (f"\n     {who}" if who else "") + "\n     (اطلاعات است، تایید نیست؛ KOL ممکن است بخرد و بفروشد)")
 
 
 def insider_info(full):
@@ -222,7 +285,7 @@ def paper_text(ps, label):
     return f"🧪 معامله مجازی: داده کافی نیست ({x['n'] if x else 0} از {MIN_SAMPLES})"
 
 
-def message(mint, p, sec, label, st, ps=None):
+def message(mint, p, sec, label, st, ps=None, kol=None):
     t, tr = p["txns"]["h1"], trend(p)
     s_ = st.get(label)
     hist = (f"📈 از {s_['n']} مورد قبلی با این برچسب، {s_['up']:.0f}٪ بعد ۱ ساعت بالاتر بودن (میانه {s_['med']:+.0f}٪)"
@@ -236,7 +299,8 @@ def message(mint, p, sec, label, st, ps=None):
             f"📉 تغییر قیمت: ۵د {tr['m5']:+.0f}٪ | ۱س {tr['h1']:+.0f}٪ | ۶س {tr['h6']:+.0f}٪\n"
             f"🛡 ریسک RugCheck: {sec['score']}/100 | LP قفل: {sec['lp']:.0f}%\n"
             f"👛 بزرگ‌ترین هولدر: {sec['top1']:.1f}% | ۱۰ تای اول: {sec['top10']:.1f}%\n"
-            f"🕵️ اینسایدر: {insider_text(sec['ins'])}\n\n"
+            f"🕵️ اینسایدر: {insider_text(sec['ins'])}\n"
+            f"🧑‍💼 {kol_text(kol)}\n\n"
             f"{hist}\n"
             f"{paper_text(ps, label)}\n\n"
             f"{p.get('url', '')}\nhttps://rugcheck.xyz/tokens/{mint}\n\n"
@@ -314,10 +378,10 @@ def track(state, now):
                                       "after_min": round((now - a["time"]) / 60)}
 
 
-def record(state, mint, p, now, label, sent, ins=None):
+def record(state, mint, p, now, label, sent, ins=None, kol=None):
     state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
                              "symbol": p["baseToken"].get("symbol"), "label": label, "sent": sent,
-                             "insiders": ins, "paper": {"open": True}, "max": 0, "min": 0, "results": {}}
+                             "insiders": ins, "kol": kol, "paper": {"open": True}, "max": 0, "min": 0, "results": {}}
 
 
 def scan(state, now):
@@ -335,14 +399,15 @@ def scan(state, now):
             continue
         if dumping(p):  # silent: tracked only, to measure whether the filter is right
             print("red (dumping), tracked silently:", mint)
-            record(state, mint, p, now, "red", False)
+            record(state, mint, p, now, "red", False, kol=kol_info(state, mint))
             continue
         sec = security(mint)
         if not sec:
             continue
         label = rate(p, sec)
-        if telegram(message(mint, p, sec, label, st, ps)):
-            record(state, mint, p, now, label, True, sec["ins"])
+        kol = kol_info(state, mint)
+        if telegram(message(mint, p, sec, label, st, ps, kol)):
+            record(state, mint, p, now, label, True, sec["ins"], kol)
             save(state)
 
 
@@ -361,6 +426,7 @@ def report_errors(state, now):
 if __name__ == "__main__":
     state, now = load(), time.time()
     track(state, now)
+    kol_update(state, now)
     scan(state, now)
     report_errors(state, now)
     prune(state, now)
@@ -369,5 +435,11 @@ if __name__ == "__main__":
           "| tracked total:", len(state["alerts"]))
     for k, v in paper_stats(state).items():
         print(f"paper {k}: closed={v['n']} win={v['win']:.0f}% avg_pnl={v['avg']:+.1f}%")
+    for flag, name in ((True, "with_kol_buy"), (False, "no_kol_buy")):
+        v = [a["results"]["1h"]["change_pct"] for a in state["alerts"].values()
+             if a.get("sent", True) and "1h" in a["results"]
+             and bool((a.get("kol") or {}).get("buys")) is flag]
+        if v:
+            print(f"kol {name}: n={len(v)} up={100 * sum(x > 0 for x in v) / len(v):.0f}% median={statistics.median(v):+.0f}%")
     for k, v in stats(state).items():
         print(f"stats {k}: n={v['n']} up={v['up']:.0f}% median={v['med']:+.0f}%")
