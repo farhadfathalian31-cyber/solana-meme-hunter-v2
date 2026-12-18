@@ -60,7 +60,7 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -69.5,
+   "min": -80.0,
    "results": {
     "15m": {
      "change_pct": -24.7,
@@ -88,7 +88,7 @@
     },
     "flagged": 0
    },
-   "max": 0.6,
+   "max": 1.4,
    "min": -7.4,
    "results": {
     "15m": {
@@ -100,6 +100,33 @@
      "after_min": 93
     }
    }
+  },
+  "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": {
+   "time": 1797595055.1819093,
+   "pair": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
+   "price": 0.0002744,
+   "symbol": "EARTH",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 7,
+     "insiderNetworks": 1
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "7",
+     "insiderNetworks": "[{\"id\": \"vast-raspberry-oyster\", \"size\": 7, \"type\": \"transfer\", \"tokenAmount\": 39078802622606, \"currentHolding\": 42623208608592, \"activeAccounts\": 7}]"
+    }
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  }
 }
