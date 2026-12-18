@@ -41,12 +41,16 @@
    "pair": "As6mJH7jT89ysLYbbSrqYRj4yb9Lmbv58JYKmqnn68kc",
    "price": 0.0001673,
    "symbol": "ARUNIKA",
-   "max": 31.9,
+   "max": 90.1,
    "min": 0,
    "results": {
     "15m": {
      "change_pct": 31.9,
      "after_min": 38
+    },
+    "1h": {
+     "change_pct": 90.1,
+     "after_min": 85
     }
    }
   },
@@ -56,11 +60,15 @@
    "price": 0.0001744,
    "symbol": "SINGULARITY",
    "max": 0,
-   "min": -24.7,
+   "min": -42.3,
    "results": {
     "15m": {
      "change_pct": -24.7,
      "after_min": 38
+    },
+    "1h": {
+     "change_pct": -42.3,
+     "after_min": 85
     }
    }
   }
