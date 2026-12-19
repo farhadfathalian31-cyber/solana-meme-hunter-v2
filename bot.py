@@ -1,4 +1,4 @@
-"""Solana memecoin alert bot v9 (paper trading + KOL info line + daily 10:00 digest/pick, alerts only, no trading). Standard library only."""
+"""Solana memecoin alert bot v9 (paper trading + KOL info line + daily 09:00 digest/pick, alerts only, no trading). Standard library only."""
 import html
 import json
 import os
@@ -27,8 +27,9 @@ MIN_LP_LOCKED = 50         # percent
 MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
 MAX_TOP10 = 40             # percent, top 10 non-pool wallets
 DIGEST_MODE = True         # True: single alerts are silent (recorded only); one digest per day. False: alerts as before.
-DIGEST_UTC = (6, 30)       # 10:00 Tehran (UTC+3:30). GitHub cron is not exact: sent at the first run after this time.
-DIGEST_TOP = 5             # max alerts shown in the digest
+DIGEST_UTC = (5, 30)       # 09:00 Tehran (UTC+3:30). GitHub cron is not exact: sent at the first run after this time.
+DIGEST_WINDOW_HOURS = 12   # only alerts found in the last N hours before the digest are candidates (fresh ones)
+DIGEST_TOP = 7             # max alerts shown in the digest
 PICK_MIN_LP = 90           # pick rule: LP locked at least this percent
 PICK_SIZE = 5              # virtual USD per pick trade (real-money size)
 PICK_COST = 10             # % round-trip fees + slippage on such a small size (assumption, pessimistic)
@@ -412,7 +413,7 @@ def pick_state(state):
 
 
 def pick_step(state, now):
-    """Daily digest at ~10:00 Tehran (virtual only). Rule fixed in advance, NOT tuned on results:
+    """Daily digest at ~09:00 Tehran (virtual only). Rule fixed in advance, NOT tuned on results:
     among alerts of the last day that are still alive, require LP locked >= PICK_MIN_LP, rank by the
     smallest 6h gain at alert time (least 'extended'), show the top DIGEST_TOP and pick the first.
     Baseline = simply the first alive alert (silent). Both enter at the CURRENT price + PICK_SLIP."""
@@ -425,9 +426,9 @@ def pick_step(state, now):
         pk["last_day"] = today
         return
     al = state["alerts"]
-    pend = [m for m in pk["pending"] if m in al and al[m].get("feat") and now - al[m]["time"] <= 30 * 3600]
+    pend = [m for m in pk["pending"] if m in al and al[m].get("feat") and now - al[m]["time"] <= DIGEST_WINDOW_HOURS * 3600]
     if not pend:
-        telegram("🗓 خلاصه صبح: در ۲۴ ساعت اخیر هشداری نبود؛ امروز انتخابی نیست.")
+        telegram(f"🗓 خلاصه صبح: در {DIGEST_WINDOW_HOURS} ساعت اخیر هشداری نبود؛ امروز انتخابی نیست.")
         pk.update(pending=[], msgs={}, last_day=today)
         return
     prices = pair_prices({m: al[m]["pair"] for m in pend})
@@ -452,7 +453,7 @@ def pick_step(state, now):
         enter(alive[0][0], alive[0][1], "baseline")
     ranked = sorted(((al[m]["feat"]["h6"], m, p) for m, p in alive if al[m]["feat"]["lp"] >= PICK_MIN_LP),
                     key=lambda x: x[0])[:DIGEST_TOP]
-    head = (f"🗓 <b>خلاصه صبح</b>: از {len(pend)} هشدار ۲۴ ساعت اخیر، {len(alive)} تا هنوز زنده‌ان "
+    head = (f"🗓 <b>خلاصه صبح</b>: از {len(pend)} هشدار {DIGEST_WINDOW_HOURS} ساعت اخیر، {len(alive)} تا هنوز زنده‌ان "
             f"و {len(ranked)} تا شرط (LP قفل ≥ {PICK_MIN_LP}٪) رو دارن.")
     if not ranked:
         telegram(head + "\nامروز انتخابی نیست.")
