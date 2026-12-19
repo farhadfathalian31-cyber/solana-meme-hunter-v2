@@ -576,6 +576,10 @@
     "1h": {
      "change_pct": 55.4,
      "after_min": 91
+    },
+    "24h": {
+     "change_pct": 89.9,
+     "after_min": 1457
     }
    }
   },
@@ -621,6 +625,10 @@
     "1h": {
      "change_pct": -99.1,
      "after_min": 91
+    },
+    "24h": {
+     "change_pct": -99.1,
+     "after_min": 1457
     }
    }
   },
@@ -1446,6 +1454,10 @@
     "15m": {
      "change_pct": -10.3,
      "after_min": 32
+    },
+    "1h": {
+     "change_pct": 51.0,
+     "after_min": 86
     }
    }
   }
