@@ -1278,6 +1278,10 @@
     "15m": {
      "change_pct": -98.9,
      "after_min": 29
+    },
+    "1h": {
+     "change_pct": -98.7,
+     "after_min": 90
     }
    }
   }
