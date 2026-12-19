@@ -554,7 +554,7 @@
     "reason": "tp",
     "after_min": 91
    },
-   "max": 88.1,
+   "max": 129.0,
    "min": -7.5,
    "results": {
     "15m": {
@@ -650,7 +650,7 @@
     "after_min": 113
    },
    "max": 151.4,
-   "min": -45.6,
+   "min": -52.0,
    "results": {
     "15m": {
      "change_pct": -10.8,
@@ -1387,6 +1387,36 @@
     "ins": true,
     "liq": 32388
    },
+   "paper": {
+    "open": false,
+    "exit_pct": 87.1,
+    "pnl_pct": 81.1,
+    "reason": "tp",
+    "after_min": 22
+   },
+   "max": 87.1,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 87.1,
+     "after_min": 22
+    }
+   }
+  },
+  "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
+   "time": 1797711276.38,
+   "pair": "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts",
+   "price": 0.0001297,
+   "symbol": "SixM",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
