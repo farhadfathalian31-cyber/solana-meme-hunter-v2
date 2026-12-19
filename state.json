@@ -1003,6 +1003,43 @@
    "paper": {
     "open": true
    },
+   "max": 24.8,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 24.8,
+     "after_min": 29
+    }
+   }
+  },
+  "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump": {
+   "time": 1797672067.1682427,
+   "pair": "B72QRLWieJKuWdS3rTFL2mSG9WNDz8G9oBriMq5AKJ2d",
+   "price": 0.0002174,
+   "symbol": "CLAV",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 67,
+     "insiderNetworks": 10
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "67",
+     "insiderNetworks": "[{\"id\": \"slow-graphite-vulture\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 68574568606484, \"currentHolding\": 68574568606484, \"activeAccounts\": 4}, {\"id\": \"smart-sapphire-deer\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 57976090039294, \"currentHolding\": 57976090039294, \"activeAccounts\": 4}, {\"id\": \"innocent-lime-krill\", \"size\": 13, \"type\": \"transfer\", \"tokenAmount\": 54138754151644, \"currentHolding\": 54138754151644, \"activeAccounts\": 13}, {\"id\": \"zany-champagne-bee\", \"size\": 5, \"type\": \"tr"
+    }
+   },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "paper": {
+    "open": true
+   },
    "max": 0,
    "min": 0,
    "results": {}
