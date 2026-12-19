@@ -1008,7 +1008,7 @@
     "after_min": 63
    },
    "max": 24.8,
-   "min": -82.4,
+   "min": -99.0,
    "results": {
     "15m": {
      "change_pct": 24.8,
@@ -1097,7 +1097,7 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 4.6,
    "min": -10.5,
    "results": {
     "15m": {
