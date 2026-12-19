@@ -1,4 +1,4 @@
-"""Solana memecoin alert bot v7 (paper trading + KOL info line, alerts only, no trading). Standard library only."""
+"""Solana memecoin alert bot v9 (paper trading + KOL info line + daily 10:00 digest/pick, alerts only, no trading). Standard library only."""
 import html
 import json
 import os
@@ -26,6 +26,13 @@ MAX_RUG_SCORE = 30         # RugCheck normalised score, lower is safer
 MIN_LP_LOCKED = 50         # percent
 MAX_TOP_HOLDER = 15        # percent, largest non-pool wallet
 MAX_TOP10 = 40             # percent, top 10 non-pool wallets
+DIGEST_MODE = True         # True: single alerts are silent (recorded only); one digest per day. False: alerts as before.
+DIGEST_UTC = (6, 30)       # 10:00 Tehran (UTC+3:30). GitHub cron is not exact: sent at the first run after this time.
+DIGEST_TOP = 5             # max alerts shown in the digest
+PICK_MIN_LP = 90           # pick rule: LP locked at least this percent
+PICK_SIZE = 5              # virtual USD per pick trade (real-money size)
+PICK_COST = 10             # % round-trip fees + slippage on such a small size (assumption, pessimistic)
+PICK_SLIP = 4              # % worse entry price than the quote (you buy minutes later)
 KOL_KEEP_HOURS = 12        # how long KOL trades are remembered
 KOL_MAX_TRADES = 3000      # cap on remembered KOL trades (keeps state.json small)
 ERRORS = set()             # services that failed during this run
@@ -318,14 +325,15 @@ def paper_step(mint, a, change, now):
               else "time" if age >= PAPER_MAX_HOURS * 3600 else None)
     if not reason:
         return
-    a["paper"] = {"open": False, "exit_pct": change, "pnl_pct": max(-100.0, round(change - PAPER_COST, 1)),
+    a["paper"] = {"open": False, "exit_pct": change, "pnl_pct": max(-100.0, round(change - a.get("cost", PAPER_COST), 1)),
                   "reason": reason, "after_min": round(age / 60)}
     if a.get("sent", True):
         names = {"tp": "حد سود", "sl": "حد ضرر", "time": "پایان ۲۴ ساعت"}
         pnl = a["paper"]["pnl_pct"]
+        size = a.get("size", PAPER_SIZE)
         telegram(f"🧪 معامله مجازی بسته شد: <b>{html.escape(str(a.get('symbol')))}</b> "
                  f"({a.get('label', '?')})\n{names[reason]} | نتیجه بعد از هزینه: {pnl:+.0f}٪ "
-                 f"(≈ ${PAPER_SIZE * pnl / 100:+.0f} از ${PAPER_SIZE})\n"
+                 f"(≈ ${size * pnl / 100:+.2f} از ${size})\n"
                  f"بعد از {a['paper']['after_min']} دقیقه\n<code>{mint}</code>")
 
 
@@ -361,6 +369,119 @@ def tracked_pairs(state, active):
     return res
 
 
+def pair_prices(wanted):
+    """wanted: {mint: pairAddress} -> {mint: pair data or None}. Same batching as tracked_pairs."""
+    res, mints = {}, list(wanted)
+    for i in range(0, len(mints), 30):
+        chunk = mints[i:i + 30]
+        try:
+            data = get_json(f"{DEX}/tokens/v1/solana/" + ",".join(chunk))
+        except Exception as e:
+            print("dexscreener error:", e)
+            ERRORS.add("DexScreener")
+            continue
+        by_pair = {p.get("pairAddress"): p for p in data or []}
+        for m in chunk:
+            res[m] = by_pair.get(wanted[m])
+    return res
+
+
+def track_picks(state, now):
+    """Track virtual 'pick' trades (own list, does not touch label stats)."""
+    picks = state.setdefault("picks", {})
+    active = {k: a for k, a in picks.items() if now - a["time"] < 90000}
+    prices = pair_prices({a["mint"]: a["pair"] for a in active.values()})
+    for k, a in active.items():
+        p = prices.get(a["mint"])
+        if not p or not p.get("priceUsd"):
+            continue
+        change = round((float(p["priceUsd"]) / a["price"] - 1) * 100, 1)
+        a["max"], a["min"] = max(a["max"], change), min(a["min"], change)
+        paper_step(a["mint"], a, change, now)
+        for name, secs in CHECKS.items():
+            if name not in a["results"] and now - a["time"] >= secs:
+                a["results"][name] = {"change_pct": change, "after_min": round((now - a["time"]) / 60)}
+
+
+def pick_state(state):
+    pk = state.setdefault("pick", {})
+    pk.setdefault("pending", [])
+    pk.setdefault("msgs", {})
+    pk.setdefault("last_day", None)
+    return pk
+
+
+def pick_step(state, now):
+    """Daily digest at ~10:00 Tehran (virtual only). Rule fixed in advance, NOT tuned on results:
+    among alerts of the last day that are still alive, require LP locked >= PICK_MIN_LP, rank by the
+    smallest 6h gain at alert time (least 'extended'), show the top DIGEST_TOP and pick the first.
+    Baseline = simply the first alive alert (silent). Both enter at the CURRENT price + PICK_SLIP."""
+    pk = pick_state(state)
+    t = time.gmtime(now)
+    today = time.strftime("%Y-%m-%d", t)
+    if pk["last_day"] == today or (t.tm_hour, t.tm_min) < DIGEST_UTC:
+        return
+    if pk["last_day"] is None:  # first activation after noon: arm only, first digest is tomorrow
+        pk["last_day"] = today
+        return
+    al = state["alerts"]
+    pend = [m for m in pk["pending"] if m in al and al[m].get("feat") and now - al[m]["time"] <= 30 * 3600]
+    if not pend:
+        telegram("🗓 خلاصه صبح: در ۲۴ ساعت اخیر هشداری نبود؛ امروز انتخابی نیست.")
+        pk.update(pending=[], msgs={}, last_day=today)
+        return
+    prices = pair_prices({m: al[m]["pair"] for m in pend})
+    minutes_after = t.tm_hour * 60 + t.tm_min - (DIGEST_UTC[0] * 60 + DIGEST_UTC[1])
+    if not any(prices.values()) and minutes_after < 180:
+        return  # fetch failed or empty answer: keep the list and retry next run (for up to 3 hours)
+    alive = []
+    for m in sorted(pend, key=lambda x: al[x]["time"]):
+        p = prices.get(m)
+        if p and p.get("priceUsd") and liq(p) >= MIN_LIQUIDITY and not dumping(p):
+            alive.append((m, p))
+    picks = state.setdefault("picks", {})
+
+    def enter(m, p, kind):
+        picks[f"{m}|{kind}|{int(now)}"] = {
+            "time": now, "mint": m, "pair": al[m]["pair"], "price": float(p["priceUsd"]) * (1 + PICK_SLIP / 100),
+            "symbol": al[m].get("symbol"), "label": kind, "sent": kind == "pick",
+            "size": PICK_SIZE, "cost": PICK_COST,
+            "paper": {"open": True}, "max": 0, "min": 0, "results": {}, "alert_label": al[m].get("label")}
+
+    if alive:
+        enter(alive[0][0], alive[0][1], "baseline")
+    ranked = sorted(((al[m]["feat"]["h6"], m, p) for m, p in alive if al[m]["feat"]["lp"] >= PICK_MIN_LP),
+                    key=lambda x: x[0])[:DIGEST_TOP]
+    head = (f"🗓 <b>خلاصه صبح</b>: از {len(pend)} هشدار ۲۴ ساعت اخیر، {len(alive)} تا هنوز زنده‌ان "
+            f"و {len(ranked)} تا شرط (LP قفل ≥ {PICK_MIN_LP}٪) رو دارن.")
+    if not ranked:
+        telegram(head + "\nامروز انتخابی نیست.")
+        print(f"pick: no eligible candidate among {len(pend)} (alive {len(alive)})")
+    else:
+        telegram(head + "\nبه ترتیب (کمترین رشد ۶ ساعته اول) می‌فرستم:")
+        for n, (h6, m, p) in enumerate(ranked, 1):
+            time.sleep(1)
+            a = al[m]
+            moved = (float(p["priceUsd"]) / a["price"] - 1) * 100
+            body = pk["msgs"].get(m) or f"<b>{html.escape(str(a.get('symbol')))}</b>\n<code>{m}</code>"
+            telegram(f"#{n} | ⏱ {(now - a['time']) / 3600:.1f} ساعت پیش هشدار | تغییر قیمت از هشدار تا الان: {moved:+.0f}٪\n\n{body}")
+        h6, m, p = ranked[0]
+        enter(m, p, "pick")
+        a = al[m]
+        time.sleep(1)
+        tp, sl = PAPER_TP - PICK_COST, -PAPER_SL - PICK_COST
+        telegram(f"🎯 <b>انتخاب امروز (مجازی)</b>: <b>{html.escape(str(a.get('symbol')))}</b>\n"
+                 f"<code>{m}</code>\n"
+                 f"قانون ثابت: LP قفل ≥ {PICK_MIN_LP}٪ و کمترین رشد ۶ ساعته ({h6:+.0f}٪ موقع هشدار)\n\n"
+                 f"با ${PICK_SIZE} (ورود با قیمت الان + {PICK_SLIP}٪ لغزش، هزینه کل {PICK_COST}٪):\n"
+                 f"✅ حد سود +{PAPER_TP}٪ ≈ +${PICK_SIZE * tp / 100:.2f}\n"
+                 f"🛑 حد ضرر −{PAPER_SL}٪ ≈ −${-PICK_SIZE * sl / 100:.2f}\n"
+                 f"💀 اگه راگ بشه ≈ −${PICK_SIZE:.2f}\n"
+                 f"{p.get('url', '')}\n\n"
+                 "🧪 فقط معامله مجازی است؛ سیگنال خرید نیست. بات فقط هر ~۴۵ دقیقه قیمت رو چک می‌کنه.")
+    pk.update(pending=[], msgs={}, last_day=today)
+
+
 def track(state, now):
     active = [m for m, a in state["alerts"].items() if now - a["time"] < 90000]
     pairs = tracked_pairs(state, active)
@@ -378,10 +499,10 @@ def track(state, now):
                                       "after_min": round((now - a["time"]) / 60)}
 
 
-def record(state, mint, p, now, label, sent, ins=None, kol=None):
+def record(state, mint, p, now, label, sent, ins=None, kol=None, feat=None):
     state["alerts"][mint] = {"time": now, "pair": p["pairAddress"], "price": float(p["priceUsd"]),
                              "symbol": p["baseToken"].get("symbol"), "label": label, "sent": sent,
-                             "insiders": ins, "kol": kol, "paper": {"open": True}, "max": 0, "min": 0, "results": {}}
+                             "insiders": ins, "kol": kol, "feat": feat, "paper": {"open": True}, "max": 0, "min": 0, "results": {}}
 
 
 def scan(state, now):
@@ -406,14 +527,22 @@ def scan(state, now):
             continue
         label = rate(p, sec)
         kol = kol_info(state, mint)
-        if telegram(message(mint, p, sec, label, st, ps, kol)):
-            record(state, mint, p, now, label, True, sec["ins"], kol)
+        msg = message(mint, p, sec, label, st, ps, kol)
+        if DIGEST_MODE or telegram(msg):
+            feat = {"h6": trend(p)["h6"], "lp": sec["lp"], "top1": sec["top1"], "avg": round(avg_trade(p), 1),
+                    "ins": bool(sec["ins"]["found"]), "liq": round(liq(p))}
+            record(state, mint, p, now, label, not DIGEST_MODE, sec["ins"], kol, feat)
+            pk = pick_state(state)
+            pk["pending"].append(mint)
+            if DIGEST_MODE:
+                pk["msgs"][mint] = msg
             save(state)
 
 
 def prune(state, now):
     cutoff = now - KEEP_DAYS * 86400
     state["alerts"] = {m: a for m, a in state["alerts"].items() if a["time"] >= cutoff}
+    state["picks"] = {k: a for k, a in state.get("picks", {}).items() if a["time"] >= cutoff}
 
 
 def report_errors(state, now):
@@ -426,8 +555,16 @@ def report_errors(state, now):
 if __name__ == "__main__":
     state, now = load(), time.time()
     track(state, now)
-    kol_update(state, now)
+    for extra in (track_picks, kol_update):  # optional parts: must never break the main bot
+        try:
+            extra(state, now)
+        except Exception as e:
+            print("optional step failed:", extra.__name__, type(e).__name__, str(e)[:100])
     scan(state, now)
+    try:
+        pick_step(state, now)
+    except Exception as e:
+        print("optional step failed: pick_step", type(e).__name__, str(e)[:100])
     report_errors(state, now)
     prune(state, now)
     save(state)
@@ -435,6 +572,15 @@ if __name__ == "__main__":
           "| tracked total:", len(state["alerts"]))
     for k, v in paper_stats(state).items():
         print(f"paper {k}: closed={v['n']} win={v['win']:.0f}% avg_pnl={v['avg']:+.1f}%")
+    pst = {}
+    for a in state.get("picks", {}).values():
+        pp = a.get("paper") or {}
+        if pp.get("open") is False:
+            pst.setdefault(a["label"], []).append(pp["pnl_pct"])
+    for k, v in pst.items():
+        print(f"picks {k}: closed={len(v)} win={100 * sum(x > 0 for x in v) / len(v):.0f}% avg_pnl={sum(v) / len(v):+.1f}%")
+    print("picks open/total:", sum(1 for a in state.get("picks", {}).values() if (a.get("paper") or {}).get("open")),
+          "/", len(state.get("picks", {})), "| pending alerts:", len((state.get("pick") or {}).get("pending", [])))
     for flag, name in ((True, "with_kol_buy"), (False, "no_kol_buy")):
         v = [a["results"]["1h"]["change_pct"] for a in state["alerts"].values()
              if a.get("sent", True) and "1h" in a["results"]
