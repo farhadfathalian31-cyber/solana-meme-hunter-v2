@@ -114,6 +114,10 @@
     "1h": {
      "change_pct": -4.5,
      "after_min": 93
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1460
     }
    }
   },
@@ -959,7 +963,7 @@
     "after_min": 81
    },
    "max": 32.4,
-   "min": -99.0,
+   "min": -99.1,
    "results": {
     "15m": {
      "change_pct": 32.4,
@@ -970,6 +974,38 @@
      "after_min": 81
     }
    }
+  },
+  "g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump": {
+   "time": 1797670323.130371,
+   "pair": "3EC8xYveKtiCxsACZD5wa4wipRVNQJtib2m3MBpmiQnn",
+   "price": 0.0001523,
+   "symbol": "CLAV",
+   "label": "yellow",
+   "sent": true,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 8,
+     "insiderNetworks": 2
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "8",
+     "insiderNetworks": "[{\"id\": \"clean-hazel-butterfly\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 56925268243428, \"currentHolding\": 56925268243428, \"activeAccounts\": 4}, {\"id\": \"yummy-jasmine-yak\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 47113560448710, \"currentHolding\": 47113560448710, \"activeAccounts\": 4}]"
+    }
+   },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
