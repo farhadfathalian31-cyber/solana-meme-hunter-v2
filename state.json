@@ -321,7 +321,7 @@
     "after_min": 104
    },
    "max": 231.3,
-   "min": -98.3,
+   "min": -98.7,
    "results": {
     "15m": {
      "change_pct": 7.7,
@@ -622,7 +622,7 @@
     "after_min": 113
    },
    "max": 151.4,
-   "min": -33.6,
+   "min": -36.1,
    "results": {
     "15m": {
      "change_pct": -10.8,
@@ -667,7 +667,7 @@
     "after_min": 80
    },
    "max": 36.3,
-   "min": -78.1,
+   "min": -98.8,
    "results": {
     "15m": {
      "change_pct": 36.3,
@@ -881,7 +881,7 @@
     "after_min": 73
    },
    "max": 57.0,
-   "min": 0,
+   "min": -36.1,
    "results": {
     "15m": {
      "change_pct": 8.0,
@@ -937,6 +937,26 @@
      "after_min": 65
     }
    }
+  },
+  "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump": {
+   "time": 1797663238.2430003,
+   "pair": "EW1Q8HCf9eu9UwjZzvdjSz4QjtgbmA1e8qM9H1bMji3a",
+   "price": 0.0001415,
+   "symbol": "SCLAUDE",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
