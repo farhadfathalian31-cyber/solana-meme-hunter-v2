@@ -530,7 +530,7 @@
     "reason": "tp",
     "after_min": 91
    },
-   "max": 62.9,
+   "max": 81.5,
    "min": -7.5,
    "results": {
     "15m": {
@@ -1004,7 +1004,7 @@
     "open": true
    },
    "max": 24.8,
-   "min": 0,
+   "min": -2.6,
    "results": {
     "15m": {
      "change_pct": 24.8,
@@ -1036,6 +1036,50 @@
     "buys": 0,
     "sells": 0,
     "who": []
+   },
+   "paper": {
+    "open": false,
+    "exit_pct": 144.8,
+    "pnl_pct": 138.8,
+    "reason": "tp",
+    "after_min": 8
+   },
+   "max": 144.8,
+   "min": 0,
+   "results": {}
+  },
+  "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": {
+   "time": 1797672552.3472805,
+   "pair": "611GXrcNGJKgacHTFW21Ncy8Edz46PACJJg8Z7YBBRT5",
+   "price": 0.0002659,
+   "symbol": "SANTAMUS",
+   "label": "green",
+   "sent": false,
+   "insiders": {
+    "seen": true,
+    "found": false,
+    "fields": {
+     "graphInsidersDetected": 0,
+     "insiderNetworks": null
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "0",
+     "insiderNetworks": "null"
+    }
+   },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": {
+    "h6": 970.0,
+    "lp": 100.0,
+    "top1": 1.6973710901690073,
+    "avg": 54.1,
+    "ins": false,
+    "liq": 33343
    },
    "paper": {
     "open": true
@@ -7616,5 +7660,15 @@
    "wr30": 52.53,
    "sol": 0.9508071749999942
   }
- ]
+ ],
+ "picks": {},
+ "pick": {
+  "pending": [
+   "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump"
+  ],
+  "msgs": {
+   "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": "\ud83d\udfe2 \u06a9\u0627\u0646\u062f\u06cc\u062f \u0642\u0648\u06cc  <b>SANTAMUS</b>\n<code>GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $33,343\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $335,065 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $54\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 4470 | \ud83d\udd34 \u0641\u0631\u0648\u0634 1726\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +22\u066a | \u06f1\u0633 +970\u066a | \u06f6\u0633 +970\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 1.7% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 16.5%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0647\u0646\u0648\u0632 \u062f\u0627\u062f\u0647 \u06a9\u0627\u0641\u06cc \u0628\u0631\u0627\u06cc \u0622\u0645\u0627\u0631 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628 \u0646\u06cc\u0633\u062a (4 \u0627\u0632 10)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc: \u062f\u0627\u062f\u0647 \u06a9\u0627\u0641\u06cc \u0646\u06cc\u0633\u062a (4 \u0627\u0632 10)\n\nhttps://dexscreener.com/solana/611gxrcngjkgachtfw21ncy8edz46pacjjg8z7ybbrt5\nhttps://rugcheck.xyz/tokens/GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646."
+  },
+  "last_day": "2026-12-19"
+ }
 }
