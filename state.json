@@ -460,7 +460,7 @@
     "after_min": 86
    },
    "max": 0,
-   "min": -89.7,
+   "min": -96.7,
    "results": {
     "15m": {
      "change_pct": -15.6,
@@ -1053,7 +1053,7 @@
     "after_min": 8
    },
    "max": 144.8,
-   "min": -41.5,
+   "min": -99.4,
    "results": {
     "15m": {
      "change_pct": 108.7,
@@ -1150,9 +1150,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 15.6,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 15.6,
+     "after_min": 30
+    }
+   }
   }
  },
  "kol": [
