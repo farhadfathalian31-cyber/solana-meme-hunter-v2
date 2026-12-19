@@ -1166,7 +1166,7 @@
     "reason": "sl",
     "after_min": 227
    },
-   "max": 15.6,
+   "max": 43.1,
    "min": -45.3,
    "results": {
     "15m": {
@@ -1219,7 +1219,7 @@
     "reason": "tp",
     "after_min": 78
    },
-   "max": 81.0,
+   "max": 162.6,
    "min": -3.8,
    "results": {
     "15m": {
