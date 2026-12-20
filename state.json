@@ -1640,6 +1640,10 @@
     "1h": {
      "change_pct": -99.1,
      "after_min": 68
+    },
+    "24h": {
+     "change_pct": -99.1,
+     "after_min": 1459
     }
    }
   },
@@ -1674,6 +1678,10 @@
     "1h": {
      "change_pct": -14.2,
      "after_min": 68
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1459
     }
    }
   },
@@ -1727,6 +1735,10 @@
     "1h": {
      "change_pct": 48.8,
      "after_min": 68
+    },
+    "24h": {
+     "change_pct": -99.0,
+     "after_min": 1459
     }
    }
   },
@@ -2018,7 +2030,7 @@
     "after_min": 69
    },
    "max": 0,
-   "min": -89.8,
+   "min": -90.3,
    "results": {
     "15m": {
      "change_pct": -25.7,
@@ -2397,10 +2409,14 @@
     "liq": 27780
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -58.6,
+    "pnl_pct": -64.6,
+    "reason": "sl",
+    "after_min": 119
    },
    "max": 0,
-   "min": -21.4,
+   "min": -58.6,
    "results": {
     "15m": {
      "change_pct": -17.2,
@@ -2445,6 +2461,36 @@
     "ins": true,
     "liq": 22000
    },
+   "paper": {
+    "open": false,
+    "exit_pct": -71.8,
+    "pnl_pct": -77.8,
+    "reason": "sl",
+    "after_min": 37
+   },
+   "max": 0,
+   "min": -71.8,
+   "results": {
+    "15m": {
+     "change_pct": -71.8,
+     "after_min": 37
+    }
+   }
+  },
+  "8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump": {
+   "time": 1797808835.4274123,
+   "pair": "4HS3bQGZcFJh1eG9Eu6bY6vWgwsfDCgMdMNZ1L4TAkmd",
+   "price": 0.0001432,
+   "symbol": "GOOSE",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
@@ -3370,7 +3416,7 @@
     "open": true
    },
    "max": 21.5,
-   "min": -23.0,
+   "min": -26.8,
    "results": {
     "15m": {
      "change_pct": 10.5,
