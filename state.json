@@ -1697,7 +1697,7 @@
     "reason": "sl",
     "after_min": 194
    },
-   "max": 66.7,
+   "max": 80.9,
    "min": -71.9,
    "results": {
     "15m": {
@@ -1994,7 +1994,7 @@
     "after_min": 69
    },
    "max": 0,
-   "min": -71.7,
+   "min": -72.0,
    "results": {
     "15m": {
      "change_pct": -25.7,
