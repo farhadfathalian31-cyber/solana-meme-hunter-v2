@@ -1998,7 +1998,7 @@
     "after_min": 69
    },
    "max": 0,
-   "min": -81.6,
+   "min": -82.4,
    "results": {
     "15m": {
      "change_pct": -25.7,
@@ -2244,7 +2244,7 @@
     "after_min": 74
    },
    "max": 60.0,
-   "min": 0,
+   "min": -6.4,
    "results": {
     "15m": {
      "change_pct": 3.9,
@@ -2255,6 +2255,27 @@
      "after_min": 74
     }
    }
+  },
+  "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": {
+   "time": 1797787518.0689747,
+   "pair": "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH",
+   "price": 0.0001272,
+   "symbol": "SANTAMOUSE",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
