@@ -2869,7 +2869,7 @@
     "after_min": 47
    },
    "max": 0,
-   "min": -94.5,
+   "min": -95.1,
    "results": {
     "15m": {
      "change_pct": -52.0,
@@ -3009,7 +3009,7 @@
     "after_min": 152
    },
    "max": 53.9,
-   "min": -99.4,
+   "min": -99.8,
    "results": {
     "15m": {
      "change_pct": -3.5,
@@ -3145,7 +3145,7 @@
     "open": true
    },
    "max": 0,
-   "min": -11.1,
+   "min": -11.7,
    "results": {
     "15m": {
      "change_pct": -3.0,
@@ -3508,7 +3508,7 @@
     "open": true
    },
    "max": 6.1,
-   "min": -11.6,
+   "min": -27.2,
    "results": {
     "15m": {
      "change_pct": 6.1,
@@ -3553,6 +3553,36 @@
     "ins": false,
     "liq": 24131
    },
+   "paper": {
+    "open": false,
+    "exit_pct": -99.2,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 32
+   },
+   "max": 0,
+   "min": -99.2,
+   "results": {
+    "15m": {
+     "change_pct": -99.2,
+     "after_min": 32
+    }
+   }
+  },
+  "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": {
+   "time": 1797892236.0593836,
+   "pair": "Bwt31eQtPzksWjWtYEgDgBayjYodVj6YNasU5vewqWvS",
+   "price": 0.0003161,
+   "symbol": "YOKAI",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
