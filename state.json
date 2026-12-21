@@ -2564,6 +2564,10 @@
     "1h": {
      "change_pct": -99.0,
      "after_min": 96
+    },
+    "24h": {
+     "change_pct": -99.1,
+     "after_min": 1461
     }
    }
   },
@@ -2873,7 +2877,7 @@
     "after_min": 47
    },
    "max": 0,
-   "min": -95.4,
+   "min": -96.3,
    "results": {
     "15m": {
      "change_pct": -52.0,
@@ -3462,7 +3466,7 @@
    "paper": {
     "open": true
    },
-   "max": 23.1,
+   "max": 29.7,
    "min": -13.2,
    "results": {
     "15m": {
@@ -3596,14 +3600,22 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -42.5,
+    "pnl_pct": -48.5,
+    "reason": "sl",
+    "after_min": 71
    },
    "max": 0,
-   "min": -14.6,
+   "min": -42.5,
    "results": {
     "15m": {
      "change_pct": -14.6,
      "after_min": 38
+    },
+    "1h": {
+     "change_pct": -42.5,
+     "after_min": 71
     }
    }
   },
@@ -3641,11 +3653,20 @@
     "liq": 26490
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.2,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 33
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -99.2,
+   "results": {
+    "15m": {
+     "change_pct": -99.2,
+     "after_min": 33
+    }
+   }
   },
   "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump": {
    "time": 1797894531.0238855,
@@ -3680,6 +3701,53 @@
     "ins": false,
     "liq": 21196
    },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": -22.1,
+   "results": {
+    "15m": {
+     "change_pct": -22.1,
+     "after_min": 33
+    }
+   }
+  },
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
+   "time": 1797896483.9524193,
+   "pair": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
+   "price": 0.0001572,
+   "symbol": "OBLIT",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
+  },
+  "ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun": {
+   "time": 1797896483.9524193,
+   "pair": "C13h1JnVpwrr1UvrxCVMpdqBMLXhR9tpXGsJMqHem2vy",
+   "price": 8.044e-05,
+   "symbol": "GLAB",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
@@ -7344,7 +7412,7 @@
     "after_min": 241
    },
    "max": 174.9,
-   "min": -94.9,
+   "min": -95.1,
    "results": {
     "15m": {
      "change_pct": 43.9,
@@ -7375,7 +7443,7 @@
     "after_min": 241
    },
    "max": 174.9,
-   "min": -94.9,
+   "min": -95.1,
    "results": {
     "15m": {
      "change_pct": 43.9,
