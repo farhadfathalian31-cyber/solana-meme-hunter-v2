@@ -2346,7 +2346,7 @@
     "after_min": 38
    },
    "max": 83.6,
-   "min": -58.8,
+   "min": -70.2,
    "results": {
     "15m": {
      "change_pct": 74.2,
@@ -2452,7 +2452,7 @@
     "after_min": 119
    },
    "max": 0,
-   "min": -89.9,
+   "min": -90.0,
    "results": {
     "15m": {
      "change_pct": -17.2,
@@ -2505,7 +2505,7 @@
     "after_min": 37
    },
    "max": 0,
-   "min": -92.8,
+   "min": -95.4,
    "results": {
     "15m": {
      "change_pct": -71.8,
@@ -2857,7 +2857,7 @@
     "after_min": 47
    },
    "max": 0,
-   "min": -93.5,
+   "min": -94.3,
    "results": {
     "15m": {
      "change_pct": -52.0,
@@ -2997,7 +2997,7 @@
     "after_min": 152
    },
    "max": 53.9,
-   "min": -33.3,
+   "min": -35.7,
    "results": {
     "15m": {
      "change_pct": -3.5,
@@ -3061,6 +3061,27 @@
      "after_min": 98
     }
    }
+  },
+  "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump": {
+   "time": 1797869385.2784312,
+   "pair": "4GHjab58mWH5kGc5bucJGB1je1Pi5TBNyM52NZt488dH",
+   "price": 0.0001203,
+   "symbol": "CTOLY",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
@@ -6719,7 +6740,7 @@
     "after_min": 241
    },
    "max": 174.9,
-   "min": -36.2,
+   "min": -46.2,
    "results": {
     "15m": {
      "change_pct": 43.9,
@@ -6750,7 +6771,7 @@
     "after_min": 241
    },
    "max": 174.9,
-   "min": -36.2,
+   "min": -46.2,
    "results": {
     "15m": {
      "change_pct": 43.9,
