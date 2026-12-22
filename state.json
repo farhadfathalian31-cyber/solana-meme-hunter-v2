@@ -2735,6 +2735,10 @@
     "1h": {
      "change_pct": -99.6,
      "after_min": 72
+    },
+    "24h": {
+     "change_pct": -99.6,
+     "after_min": 1455
     }
    }
   },
@@ -2788,6 +2792,10 @@
     "1h": {
      "change_pct": 2.1,
      "after_min": 72
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1455
     }
    }
   },
@@ -2841,6 +2849,10 @@
     "1h": {
      "change_pct": 29.0,
      "after_min": 72
+    },
+    "24h": {
+     "change_pct": 272.0,
+     "after_min": 1455
     }
    }
   },
@@ -2885,7 +2897,7 @@
     "after_min": 47
    },
    "max": 0,
-   "min": -96.4,
+   "min": -96.5,
    "results": {
     "15m": {
      "change_pct": -52.0,
@@ -3078,7 +3090,7 @@
     "after_min": 193
    },
    "max": 18.9,
-   "min": -70.4,
+   "min": -76.9,
    "results": {
     "15m": {
      "change_pct": 15.1,
@@ -3214,7 +3226,7 @@
     "after_min": 81
    },
    "max": 0,
-   "min": -87.5,
+   "min": -89.5,
    "results": {
     "15m": {
      "change_pct": -28.0,
@@ -3528,7 +3540,7 @@
     "after_min": 143
    },
    "max": 6.1,
-   "min": -74.1,
+   "min": -76.1,
    "results": {
     "15m": {
      "change_pct": 6.1,
@@ -3615,7 +3627,7 @@
     "after_min": 71
    },
    "max": 0,
-   "min": -42.5,
+   "min": -52.8,
    "results": {
     "15m": {
      "change_pct": -14.6,
@@ -3721,7 +3733,7 @@
     "after_min": 64
    },
    "max": 0,
-   "min": -38.7,
+   "min": -99.0,
    "results": {
     "15m": {
      "change_pct": -22.1,
@@ -3748,14 +3760,22 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -39.7,
+    "pnl_pct": -45.7,
+    "reason": "sl",
+    "after_min": 90
    },
    "max": 0,
-   "min": -17.3,
+   "min": -39.7,
    "results": {
     "15m": {
      "change_pct": -17.3,
      "after_min": 31
+    },
+    "1h": {
+     "change_pct": -39.7,
+     "after_min": 90
     }
    }
   },
@@ -3786,6 +3806,10 @@
     "15m": {
      "change_pct": -66.1,
      "after_min": 31
+    },
+    "1h": {
+     "change_pct": -52.9,
+     "after_min": 90
     }
    }
   },
@@ -3826,8 +3850,13 @@
     "open": true
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -3.8,
+   "results": {
+    "15m": {
+     "change_pct": -3.8,
+     "after_min": 59
+    }
+   }
   },
   "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump": {
    "time": 1797898361.9040692,
@@ -3861,6 +3890,60 @@
     "avg": 10.4,
     "ins": false,
     "liq": 22510
+   },
+   "paper": {
+    "open": false,
+    "exit_pct": -99.1,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 59
+   },
+   "max": 0,
+   "min": -99.1,
+   "results": {
+    "15m": {
+     "change_pct": -99.1,
+     "after_min": 59
+    }
+   }
+  },
+  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
+   "time": 1797901898.869914,
+   "pair": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "price": 0.0007598,
+   "symbol": "Pilly",
+   "label": "yellow",
+   "sent": false,
+   "insiders": {
+    "seen": true,
+    "found": true,
+    "fields": {
+     "graphInsidersDetected": 174,
+     "insiderNetworks": 10
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "174",
+     "insiderNetworks": "[{\"id\": \"yummy-green-moose\", \"size\": 46, \"type\": \"transfer\", \"tokenAmount\": 16621551264433, \"currentHolding\": 16621551264433, \"activeAccounts\": 46}, {\"id\": \"bright-vanilla-baboon\", \"size\": 48, \"type\": \"transfer\", \"tokenAmount\": 14732252675536, \"currentHolding\": 14732252675536, \"activeAccounts\": 48}, {\"id\": \"bright-orchid-flamingo\", \"size\": 4, \"type\": \"transfer\", \"tokenAmount\": 12564508307400, \"currentHolding\": 12564508307400, \"activeAccounts\": 4}, {\"id\": \"neat-sage-fish\", \"size\": 4, \"type\": \"tra"
+    }
+   },
+   "kol": {
+    "buys": 1,
+    "sells": 0,
+    "who": [
+     [
+      "OGAntD",
+      27.69
+     ]
+    ]
+   },
+   "feat": {
+    "h6": 1609.0,
+    "lp": 54.513957193066766,
+    "top1": 2.703957134328785,
+    "avg": 63.1,
+    "ins": true,
+    "liq": 84574
    },
    "paper": {
     "open": true
@@ -4320,6 +4403,456 @@
    "name": "kyro",
    "wr30": 37.05,
    "sol": 1.9264405320000009
+  },
+  {
+   "sig": "2sNBaz9bkRWPJ6MvDK8ZoEyxAxwNUjS1cq4NQCyJkTkW9qJ4Ks9DSLykXvy89jtMSoJJ7kVDRbDGQaaUEB157rgZ",
+   "mint": "6KHBNRN1m8bkp84mA4RvRpZQKoWyk8ERt66UkEkZpump",
+   "act": "buy",
+   "ts": 1797901397.0,
+   "name": "Cented",
+   "wr30": 17.85,
+   "sol": 0.2500159999999596
+  },
+  {
+   "sig": "4GDSEYCH49a1vRzL6r8xgEgqXtfLyxgnJv21U4eh5S2RDEgGcBeXN16fC6FbvkLXqbYDpT7kEMiKNAJroq9EKbjb",
+   "mint": "6KHBNRN1m8bkp84mA4RvRpZQKoWyk8ERt66UkEkZpump",
+   "act": "sell",
+   "ts": 1797901397.0,
+   "name": "Schoen",
+   "wr30": 40.71,
+   "sol": 1.8972058630000106
+  },
+  {
+   "sig": "2kHE5tx5pPfC3ttstRejTGMWAi9P1fkNMdV89DBfUENV3FhbA7CitixPpHN8Gy1yvWoVpSVmDxY4qbd5CwEcLGk",
+   "mint": "3L6ziPeVzmJByZ6JpK7s8CT1TBaCcM1ZZXsvNgJYpump",
+   "act": "buy",
+   "ts": 1797901397.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.3020050000000003
+  },
+  {
+   "sig": "2fMqKsAv5J2CsuLa7WLpEUthiDnE5WRSJHVwXaEsj6kFT9UHE2ZfwBgXesxaaiL329VK43fSbQCoVw2QXAUt36WV",
+   "mint": "6KHBNRN1m8bkp84mA4RvRpZQKoWyk8ERt66UkEkZpump",
+   "act": "sell",
+   "ts": 1797901401.0,
+   "name": "Cented",
+   "wr30": 17.85,
+   "sol": 2.3824145069999645
+  },
+  {
+   "sig": "5FwNdc12FTZeZLW4XBxbkHKDpHF2XYvMeV4toZMg8prtZ6h8cNHWpnAGJRDKf7c1Q7zEcprTHHVKgnw8pFZfA7ie",
+   "mint": "6KHBNRN1m8bkp84mA4RvRpZQKoWyk8ERt66UkEkZpump",
+   "act": "sell",
+   "ts": 1797901406.0,
+   "name": "Cented",
+   "wr30": 17.85,
+   "sol": 3.1463779610000415
+  },
+  {
+   "sig": "3rwtWLyHmJppsyyLBYSY67s6YVLJVTkTJCUXVSSpVf6uff55VAGoU16xj4vo53iqWCVF2mV2d8Nhn4vHDmz5Wj48",
+   "mint": "6KHBNRN1m8bkp84mA4RvRpZQKoWyk8ERt66UkEkZpump",
+   "act": "sell",
+   "ts": 1797901406.0,
+   "name": "Cented",
+   "wr30": 17.85,
+   "sol": 2.710148437999976
+  },
+  {
+   "sig": "2CYvTSeE4C8XVNzJDzNnwiaVnUFUCopYEmeBaTMLwAsipP7a6WPzGZQLRLWhtRpkWJDsmnhrmy2pBKTMVUYRjRxA",
+   "mint": "3L6ziPeVzmJByZ6JpK7s8CT1TBaCcM1ZZXsvNgJYpump",
+   "act": "sell",
+   "ts": 1797901409.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.11904870800000023
+  },
+  {
+   "sig": "4RTcJpz9Y5TvPYVdovnJW17mHgNZYeZ2WhJwVLxYLiUDgGgCCpVwEfAQK61w2njpTRPkuatjkUHYyfHfgpvX6NTp",
+   "mint": "3L6ziPeVzmJByZ6JpK7s8CT1TBaCcM1ZZXsvNgJYpump",
+   "act": "sell",
+   "ts": 1797901410.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.25505926499999987
+  },
+  {
+   "sig": "BG3rmssNPGN2TSRzBQ1BUAyDCCu1N9Gkgmvsv87uadrXxqdWxNVEfDJcnHKMxBnHyxpZCV7tM1nAKC377dMh3Aw",
+   "mint": "3L6ziPeVzmJByZ6JpK7s8CT1TBaCcM1ZZXsvNgJYpump",
+   "act": "sell",
+   "ts": 1797901411.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.15054255799999972
+  },
+  {
+   "sig": "2sSYWAZSWPHt6KRUUc9hV2B6bcMuKghozM6ePyefZdVVvAgKuEBx1F8FCw3R3gZpAvbBzuJLzvRDimftxQMVDkjM",
+   "mint": "7yXQn1DsMCnjC6yDBhxsPjpGh38tS3LAwaegj9gypump",
+   "act": "buy",
+   "ts": 1797901416.0,
+   "name": "ozark",
+   "wr30": 12.61,
+   "sol": 1.024766532000001
+  },
+  {
+   "sig": "5f2CjtHqLPrbLPNchsi19pc63F2NHb7d29yRrYKMVVcpz6BBnWWHSS1KuiP5FGyvFyTFxSiVDv5GcZ8YrvXr4dgY",
+   "mint": "7yXQn1DsMCnjC6yDBhxsPjpGh38tS3LAwaegj9gypump",
+   "act": "buy",
+   "ts": 1797901417.0,
+   "name": "theo",
+   "wr30": 23.69,
+   "sol": 0.2639050000000225
+  },
+  {
+   "sig": "b48LQVQPX4HmZUEX9YwU9bhcc1zaVSMzhqgSK3Yk2FAbnHWXf2jhWDT6VEpWQWDuykYr7fn6vr2j5xk3Pjddp8x",
+   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "act": "buy",
+   "ts": 1797901424.0,
+   "name": "OGAntD",
+   "wr30": 27.69,
+   "sol": 17.331840346620424
+  },
+  {
+   "sig": "5CZAuQ153rC3NsdkGKYpEBzFjsKDsz6TtdSKdExfM9g7oCCbQ75FSBvYp1gKWvLoqYJ5Q7gmtT2PaxYT98Exvp4i",
+   "mint": "AV5kwmCPJqbinD81PZLoKGYAvukEGsXfyTPmx6vapump",
+   "act": "buy",
+   "ts": 1797901433.0,
+   "name": "Swan",
+   "wr30": 31.96,
+   "sol": 0.27306567299999784
+  },
+  {
+   "sig": "WXqScVWXJ7sTxw2zwq8Z1YpDDGniiZnLxUCmqoGhMBieySuhUzrN71tpzJZo5M1m5o9zirPQQauykrr87Aqcw2Y",
+   "mint": "HmfUnTEvLDZUeXY2hoTAeNAewcUcvEZkbQ6UDNzitgRa",
+   "act": "buy",
+   "ts": 1797901449.0,
+   "name": "Qtdegen",
+   "wr30": 14.13,
+   "sol": 0.10346310699999961
+  },
+  {
+   "sig": "2Xa3yYCuy7YTFSEQ84J57RU5ZtgU6cmDP3RjQhJR8AQaeat7woY5mPtSK6GELsj7A7PFzfJqgpqmjAAkE6YgoRXU",
+   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "act": "buy",
+   "ts": 1797901457.0,
+   "name": "Yami",
+   "wr30": 52.17,
+   "sol": 1.0007974520000005
+  },
+  {
+   "sig": "2C58PjD2kbuSVutQBVQvsfVXFRMEPG3wD7mTXVLgSH4gC7tK7WtHe6QhqvBCcZ4ZE9Rq8UpPiyfN2djNP5bPTNBe",
+   "mint": "H5hJmB9KRPye8vTKozM33EjSgAsuiEvatD5EnUSVBAGS",
+   "act": "buy",
+   "ts": 1797901460.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 1.0002050000000011
+  },
+  {
+   "sig": "63FNtX3ZyaX2avRbbpLaCo99Ln6UYhgBo5j1Ah6yiXxcNuuU8zgVZBizK6cms3BzuUMo16pEs1Koc1ERr66giQmP",
+   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "act": "buy",
+   "ts": 1797901466.0,
+   "name": "Yami",
+   "wr30": 52.17,
+   "sol": 1.000030047999985
+  },
+  {
+   "sig": "4q68hbA9P8s9kNK86kCNcVreaEbKX29jaTss1y9KyhMFNoBmLJVvzQSLLyqQNrS2HPxrRb9XZgbMMVjVJGfN1NpX",
+   "mint": "7yXQn1DsMCnjC6yDBhxsPjpGh38tS3LAwaegj9gypump",
+   "act": "buy",
+   "ts": 1797901472.0,
+   "name": "theo",
+   "wr30": 23.69,
+   "sol": 0.26390499999999406
+  },
+  {
+   "sig": "57z4Mc5jxHC41DBfVhmRa4oDxosjZzheqrkPstmrNwDUpTXPPWqUiZ57ieRFTqYYArRhxQhn3ZQGHpEYsNzsx4Y",
+   "mint": "7yXQn1DsMCnjC6yDBhxsPjpGh38tS3LAwaegj9gypump",
+   "act": "sell",
+   "ts": 1797901472.0,
+   "name": "ozark",
+   "wr30": 12.61,
+   "sol": 0.7956448479999949
+  },
+  {
+   "sig": "3SSJHk7WVm1sEXRNmXWf8FJ9X4ksMenMnMQJjtFcJCkfrP4vz2rmrdBUpJQLNgBQrcZnhWxenHiv8N8emUcxfyKM",
+   "mint": "9oPRtqom6pbtcCGGhdGMj3j3qbKrsqHGL7ovK7ZBzA4",
+   "act": "buy",
+   "ts": 1797901480.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 1.0009723499999996
+  },
+  {
+   "sig": "5yNMVyyiHQu6JfRaLDMUc5q2xfwCkVsnF3D6TqhMBVBnqLuTBTTQAs5bHNcxAP5FN7mvKTYXtHxW9FaPjMBqLUqb",
+   "mint": "AV5kwmCPJqbinD81PZLoKGYAvukEGsXfyTPmx6vapump",
+   "act": "sell",
+   "ts": 1797901484.0,
+   "name": "Swan",
+   "wr30": 31.96,
+   "sol": 0.9788276150000002
+  },
+  {
+   "sig": "54Tv2bfsHxoBgUASHvKEyvpjmidqZVHU9696i9Y9K4xkLvRXVXghXus4waz2Xwa5gFxm4CEsikhChCmMakx2m87Y",
+   "mint": "7yXQn1DsMCnjC6yDBhxsPjpGh38tS3LAwaegj9gypump",
+   "act": "sell",
+   "ts": 1797901497.0,
+   "name": "theo",
+   "wr30": 23.69,
+   "sol": 3.6130824330000166
+  },
+  {
+   "sig": "5XsZT7mvTkcA7pnDYrLbyRQszVVGBwgKU46rYVtYK1ux1sPeGNgRZqV8TnWGUG1TcPcApjtfgzqt9yW2AdhhCfXs",
+   "mint": "9oPRtqom6pbtcCGGhdGMj3j3qbKrsqHGL7ovK7ZBzA4",
+   "act": "sell",
+   "ts": 1797901505.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 0.979895
+  },
+  {
+   "sig": "eqXcewjcYQjTqXwggwv341GbTQtrpFQ5scr7QA1K3xa6dAvar3M3LyjZSm5o3qBJrV8fXsu84jWhKyqgSSQENAy",
+   "mint": "tFtpQeQ9cECyzQCev8c6HhYXWzSRU5x1nugmfGCsnjv",
+   "act": "buy",
+   "ts": 1797901506.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 1.0027723499999999
+  },
+  {
+   "sig": "2h8AL2ZqJgMpRKuvYikH1E1Ewt93VQvao7G7bTj21rjrRB23UUnxPPsjtQ7PTU3JDAcQ4GVjc7CAMsdTdgUzBHcT",
+   "mint": "H5hJmB9KRPye8vTKozM33EjSgAsuiEvatD5EnUSVBAGS",
+   "act": "sell",
+   "ts": 1797901510.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 0.9603910100000004
+  },
+  {
+   "sig": "22LNWTPXMZGryoYMNxKhax5dbXn7xTS957ABXAwH6Ls8bz1AFRKBwqh52Zvc8D2gzBS2x8Zuf8W5VPDYhPhmSTnB",
+   "mint": "FjUkCx7Uekj8N3KznWh7nXG6dSJsbWQMRQ7oWcokpump",
+   "act": "sell",
+   "ts": 1797901510.0,
+   "name": "PattyIce",
+   "wr30": 36.04,
+   "sol": 2.7910642619999635
+  },
+  {
+   "sig": "3ackFfDpWZA3Q4m9NirZb52mnJGnc381EEjJHmMQYq56fUrMCf3wvnYQKArYKu7HtTxEupej86GcNF5bswJ6JuCd",
+   "mint": "2H6pGwEe5SbdgyV27L6cRLavHUPN8N6brwPxy4z6VquY",
+   "act": "sell",
+   "ts": 1797901514.0,
+   "name": "Cented",
+   "wr30": 17.85,
+   "sol": 6.195465636999984
+  },
+  {
+   "sig": "43yCPTCWwTfNH1od9eyjo3EPg74VtfU7PEbD2bAqWnenbTiYa3KGwbWVn9Xu23RE6T44dSGpbYJqD4hfHtXcVfH4",
+   "mint": "tFtpQeQ9cECyzQCev8c6HhYXWzSRU5x1nugmfGCsnjv",
+   "act": "buy",
+   "ts": 1797901515.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.3020050000000003
+  },
+  {
+   "sig": "UBfjWrjorE3DEJQVMt8SqYFTSkHtWpPdrcYToT7qkoNRfFY5wtvJetxvA4fjgBhLsZFQCx4byDEvTS7zSTsBya5",
+   "mint": "FjUkCx7Uekj8N3KznWh7nXG6dSJsbWQMRQ7oWcokpump",
+   "act": "buy",
+   "ts": 1797901519.0,
+   "name": "King",
+   "wr30": 25.88,
+   "sol": 5.051883582999977
+  },
+  {
+   "sig": "Xs3YwsFBRgibSGMcTCYysy61vRW1x7jgcdLkZjo3fyRc8xCcuwZ1rNmB71uLDj2TNAfidUuUE6cxxe4Nh31TR4d",
+   "mint": "5HVLvhoTwzMfQFjg6seVh9YefhNHywhyiMHkeGnBpump",
+   "act": "sell",
+   "ts": 1797901520.0,
+   "name": "skarrasol",
+   "wr30": 13.58,
+   "sol": 0.60108433
+  },
+  {
+   "sig": "5wNSLP8gYQpdrqMD6jLN24NjNvqrHXG2rGdWnj5P9wrxEXbdjgEymwqqQB1zkoTAPJH5cqL3RYek8D6AmsUR3L1n",
+   "mint": "2H6pGwEe5SbdgyV27L6cRLavHUPN8N6brwPxy4z6VquY",
+   "act": "buy",
+   "ts": 1797901521.0,
+   "name": "Schoen",
+   "wr30": 40.71,
+   "sol": 0.1110050000000058
+  },
+  {
+   "sig": "YYwGS4nrSDh5xWYzdNX1HpAZRSzoUf7KBX3VdrzZnzvhdZwhRr9zbNKuTWH2UwZ5RoZUDDxgDa83LJBZzS9ge2U",
+   "mint": "tFtpQeQ9cECyzQCev8c6HhYXWzSRU5x1nugmfGCsnjv",
+   "act": "buy",
+   "ts": 1797901532.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.3020049999999994
+  },
+  {
+   "sig": "4pq3Cs8TQyB1xb4LsfGMCfcc4a26wuJpM4LsYs5X1ftFjVK2a1X7Z2pyy5E3Dsndr51DhNTi6iY8FkynfNxrbRMg",
+   "mint": "tFtpQeQ9cECyzQCev8c6HhYXWzSRU5x1nugmfGCsnjv",
+   "act": "sell",
+   "ts": 1797901534.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.8243660010000005
+  },
+  {
+   "sig": "4hCp1myHyie74Ei4CJJRgB9oKpAJeM7V9Y2SguGp3bQ52VZxDPfDfzPFCrKYxTuBk6okDLBdcJM6KWpdjsEpX1pV",
+   "mint": "tFtpQeQ9cECyzQCev8c6HhYXWzSRU5x1nugmfGCsnjv",
+   "act": "sell",
+   "ts": 1797901535.0,
+   "name": "unprofitable",
+   "wr30": 22.43,
+   "sol": 0.7159513579999999
+  },
+  {
+   "sig": "4iEW22CVN1ZGAgPdfGdqvkptqKQTMyhK9zZD1F3596rR1HACodJgkfzQLN2RrseDV1qKxyfAP2zEcVkYKR9qzVUF",
+   "mint": "7cg8iVDh4Az4Q39Bf9kfMcWM6ALNZP3hm1MmCzrjpump",
+   "act": "buy",
+   "ts": 1797901542.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 2.0017268250000004
+  },
+  {
+   "sig": "4T7nDZcJvHGHe2DB1iWd7MYyKHxBT5cpeuiZw3nA16Y99iPDUswwTwqRLBVZjpsbhtiZFqmTAyQk9CB1n8dn9Q5T",
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "act": "sell",
+   "ts": 1797901563.0,
+   "name": "Ricco",
+   "wr30": 25,
+   "sol": 9.17479915033813
+  },
+  {
+   "sig": "2RxhSaRLiLJ8Sj5Gi5sw19r8JAzr1ksbfRLeDrsfP5UDvxsGLSxGfgdqfSMJiLMt1QsRhX1Pg6eQPLDKiSgnebRV",
+   "mint": "CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump",
+   "act": "buy",
+   "ts": 1797901563.0,
+   "name": "skarrasol",
+   "wr30": 13.58,
+   "sol": 1.663288047
+  },
+  {
+   "sig": "5k1tr85hyYYLUC3PBBtr7iK71Wkn1w7LSBW3NMvG3jBdt1fi6VBkQxQFaRsvrqdGmY1TG9Pi2KuHCNwoUHzAZ58w",
+   "mint": "39qyqDj9gikHdjLX1EZ2D7jNjyPgQ9A9yH2vEE9Apump",
+   "act": "buy",
+   "ts": 1797901564.0,
+   "name": "Rich The Dev",
+   "wr30": 37.21,
+   "sol": 0.30165472500000057
+  },
+  {
+   "sig": "2wHRtRej5Prd8eo1ZwQJUM2tTP1mpvJpUAXHUY5HJdjLVJ5ViViPP283RTcqs4WG3bWdb7VzNiMkwfEytdzFJfqZ",
+   "mint": "J6sTRm6Scnm6tQfjdq8BQ52SHaZvNUfU4QrEwYmspump",
+   "act": "buy",
+   "ts": 1797901570.0,
+   "name": "ban",
+   "wr30": 23.88,
+   "sol": 1.2143723500000192
+  },
+  {
+   "sig": "5oZ4MeJ3kXrP9XTmUCu8xR9D5QmvtnshSxvqSXPiQN5SdAYWJYhAhW7yvTxUYa3FmSEpNmytmPsUNBguCZnMyy3K",
+   "mint": "CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump",
+   "act": "buy",
+   "ts": 1797901577.0,
+   "name": "Twenk",
+   "wr30": 25.29,
+   "sol": 1.6645066769999914
+  },
+  {
+   "sig": "tHM6Tp2ombV5P2GvhcmUNQ6X2KNkP5BCFVnjPahCnQZUNSmzvr9JFG67HbcKgMzpGx984AHD2HmgW7R8evXzfgv",
+   "mint": "39qyqDj9gikHdjLX1EZ2D7jNjyPgQ9A9yH2vEE9Apump",
+   "act": "buy",
+   "ts": 1797901577.0,
+   "name": "Rich The Dev",
+   "wr30": 37.21,
+   "sol": 0.1502049999999997
+  },
+  {
+   "sig": "2EnTVbd1h6LhKtV3NXVHFM4MhPYZ3QLQY5Z4ShRFv2FnZbE73d8tv47XJUJ2ocrwmhyULzFijGkAesjcUuMDqEz3",
+   "mint": "CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump",
+   "act": "buy",
+   "ts": 1797901578.0,
+   "name": "Twenk",
+   "wr30": 25.29,
+   "sol": 0.3465694030000037
+  },
+  {
+   "sig": "iuhuoYHTj3pM9msurQ4hp17BwRQGewXcZDttjWusj6v2FNpVYzeoFPxZapvXbvrSucmcVzHJm2su199So2LXRvn",
+   "mint": "DmoECbzPjnLRjqU4xbYpsCYPnBMBaV2UpaybvKPKpump",
+   "act": "sell",
+   "ts": 1797901579.0,
+   "name": "King Solomon",
+   "wr30": 25.69,
+   "sol": 0.7027900300000027
+  },
+  {
+   "sig": "3JBJLN3kmgd92pxQbiqt2iLdCVTBuqXSMjRZu3pm9qfw7ziWe5FxknJ1F8g3h29PgMPGuQhLUsZxFZAzsCQnmRpq",
+   "mint": "2H6pGwEe5SbdgyV27L6cRLavHUPN8N6brwPxy4z6VquY",
+   "act": "buy",
+   "ts": 1797901580.0,
+   "name": "Schoen",
+   "wr30": 40.71,
+   "sol": 0.1110050000000058
+  },
+  {
+   "sig": "33JocC5UfPT5KjcyjTiNvPcUXvQSvRGFkJhGDos2sJafAmBMTna9hK1dRFW9Dea7K3c3wRBYf5iZ5mP9M2eJ7zWC",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "act": "sell",
+   "ts": 1797901582.0,
+   "name": "Doji",
+   "wr30": 24.06,
+   "sol": 28.014378563
+  },
+  {
+   "sig": "36jSQp498b5pWg4t4T2Foa1EyqPHvQsbkKWC3H6oTipoHGnQjJ2MCiyjCZ9XBMAZGV1dTnQ1WV94fm6BmqsQMwf7",
+   "mint": "DdnLc2nhUiFS78sdUEX3Qp1nqp7JEBR8JeUFSzUepump",
+   "act": "buy",
+   "ts": 1797901587.0,
+   "name": "M A M B A",
+   "wr30": 26.64,
+   "sol": 1.015772350000006
+  },
+  {
+   "sig": "5v78CMaJzGjsHXpkRfQQmuE9N92vDU8m882UcuegDT7Q2bL6TfEWvBgRwyWpJXkJPPAM89QZ5v3AfQgnEQnbMerZ",
+   "mint": "J6sTRm6Scnm6tQfjdq8BQ52SHaZvNUfU4QrEwYmspump",
+   "act": "buy",
+   "ts": 1797901590.0,
+   "name": "ban",
+   "wr30": 23.88,
+   "sol": 0.12735499999999433
+  },
+  {
+   "sig": "3qQyjLTG9b4yp8ry29ZiZ4EpGG964g1MJxfqUgFUYXCg64qb19Gn76Y7HLM8vLjEvwPiiQuC7uPvejD7iQgAe75",
+   "mint": "J6sTRm6Scnm6tQfjdq8BQ52SHaZvNUfU4QrEwYmspump",
+   "act": "buy",
+   "ts": 1797901590.0,
+   "name": "ban",
+   "wr30": 23.88,
+   "sol": 0.12735499999999433
+  },
+  {
+   "sig": "5XGWtAj4K3dHkUKzQSGtdRDHLcgWbwn9cj8W1yqKzwDq9PZ8tZ9xyDeNbUXNeFF4bphZY632zT9YN3xasN5rc2MH",
+   "mint": "7cg8iVDh4Az4Q39Bf9kfMcWM6ALNZP3hm1MmCzrjpump",
+   "act": "buy",
+   "ts": 1797901595.0,
+   "name": "honest",
+   "wr30": 26.48,
+   "sol": 0.25020499999999934
+  },
+  {
+   "sig": "3Xj92FyHdPC98hmCu15KMKGXh8jP4gkj2puXCCnr2PUygPmUGbMte6az8CG44PTbGA8egTqzo5nGhcfMjZCb6gSU",
+   "mint": "DdnLc2nhUiFS78sdUEX3Qp1nqp7JEBR8JeUFSzUepump",
+   "act": "sell",
+   "ts": 1797901598.0,
+   "name": "M A M B A",
+   "wr30": 26.64,
+   "sol": 0.9392645759999994
   }
  ],
  "picks": {
@@ -4437,7 +4970,8 @@
    "5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump",
    "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump",
    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-   "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump"
+   "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
+   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump"
   ],
   "msgs": {
    "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "\ud83d\udfe2 \u06a9\u0627\u0646\u062f\u06cc\u062f \u0642\u0648\u06cc  <b>SPEPE</b>\n<code>2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $59,384\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $742,901 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $43\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 12774 | \ud83d\udd34 \u0641\u0631\u0648\u0634 4538\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +40\u066a | \u06f1\u0633 +146\u066a | \u06f6\u0633 +795\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 1.9% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 17.8%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 12 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 33\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -64\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 12 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 8\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -66\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/8nn5gztdtkvkqjpaupa6m1qso561ir1perkye9guxtbv\nhttps://rugcheck.xyz/tokens/2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646.",
@@ -4454,7 +4988,8 @@
    "5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump": "\ud83d\udfe2 \u06a9\u0627\u0646\u062f\u06cc\u062f \u0642\u0648\u06cc  <b>BTCC</b>\n<code>5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $26,490\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $275,171 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $40\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 5014 | \ud83d\udd34 \u0641\u0631\u0648\u0634 1782\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +23\u066a | \u06f1\u0633 +240\u066a | \u06f6\u0633 +240\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 1.8% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 17.7%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 17 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 24\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -62\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 16 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 12\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -64\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/4emf2ktlfuciqoxduyqacyxqr1yqheqqaf8svttwe311\nhttps://rugcheck.xyz/tokens/5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646.",
    "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump": "\ud83d\udfe2 \u06a9\u0627\u0646\u062f\u06cc\u062f \u0642\u0648\u06cc  <b>StonksC</b>\n<code>4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $21,196\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $293,354 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $38\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 5849 | \ud83d\udd34 \u0641\u0631\u0648\u0634 1775\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +36\u066a | \u06f1\u0633 +122\u066a | \u06f6\u0633 +122\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 0.6% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 5.2%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 17 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 24\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -62\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 16 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 12\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -64\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/h1aayrtxjuyendxll9ahk27ys4dht1ersgea2b9zgeut\nhttps://rugcheck.xyz/tokens/4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646.",
    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>CLANKER</b>\n<code>BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $54,760\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $857,902 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $47\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 12450 | \ud83d\udd34 \u0641\u0631\u0648\u0634 5847\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f -5\u066a | \u06f1\u0633 +939\u066a | \u06f6\u0633 +939\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 2.6% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 23.8%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 37 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 38\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -25\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 35 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 31\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -22\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/2xsdunatfkmxmp4jafhmlvcdu5qvh1cytmjjep1hu2g8\nhttps://rugcheck.xyz/tokens/BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646.",
-   "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>MEMEC</b>\n<code>6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $22,510\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $74,070 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $10\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 6094 | \ud83d\udd34 \u0641\u0631\u0648\u0634 1001\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +23\u066a | \u06f1\u0633 +43\u066a | \u06f6\u0633 +146\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 1.2% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 11.0%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 37 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 38\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -25\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 35 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 31\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -22\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/gdpgn9faqmzybsetaz1e4zzlewvldegvm2vjyqxcfxbk\nhttps://rugcheck.xyz/tokens/6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646."
+   "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>MEMEC</b>\n<code>6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $22,510\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $74,070 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $10\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 6094 | \ud83d\udd34 \u0641\u0631\u0648\u0634 1001\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +23\u066a | \u06f1\u0633 +43\u066a | \u06f6\u0633 +146\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 1.2% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 11.0%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 37 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 38\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -25\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 35 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 31\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -22\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/gdpgn9faqmzybsetaz1e4zzlewvldegvm2vjyqxcfxbk\nhttps://rugcheck.xyz/tokens/6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646.",
+   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>Pilly</b>\n<code>5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $84,574\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $2,298,772 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $63\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 19646 | \ud83d\udd34 \u0641\u0631\u0648\u0634 16789\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +17\u066a | \u06f1\u0633 +917\u066a | \u06f6\u0633 +1609\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 55%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 2.7% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 17.3%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u26a0\ufe0f graphInsidersDetected=174\u060c insiderNetworks=10\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: 1 \u062e\u0631\u06cc\u062f\u0627\u0631\u060c 0 \u0641\u0631\u0648\u0634\u0646\u062f\u0647 \u062f\u0631 \u06f1\u06f2 \u0633\u0627\u0639\u062a \u0627\u062e\u06cc\u0631\n     OGAntD (\u0648\u06cc\u0646\u200c\u0631\u06cc\u062a \u06f3\u06f0 \u0631\u0648\u0632\u0647 28\u066a)\n     (\u0627\u0637\u0644\u0627\u0639\u0627\u062a \u0627\u0633\u062a\u060c \u062a\u0627\u06cc\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b KOL \u0645\u0645\u06a9\u0646 \u0627\u0633\u062a \u0628\u062e\u0631\u062f \u0648 \u0628\u0641\u0631\u0648\u0634\u062f)\n\n\ud83d\udcc8 \u0627\u0632 37 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 38\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -25\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 36 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 31\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -24\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d\nhttps://rugcheck.xyz/tokens/5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646."
   },
   "last_day": "2026-12-21"
  }
