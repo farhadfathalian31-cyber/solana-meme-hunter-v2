@@ -3666,6 +3666,10 @@
     "1h": {
      "change_pct": -99.2,
      "after_min": 70
+    },
+    "24h": {
+     "change_pct": -99.2,
+     "after_min": 1444
     }
    }
   },
@@ -4396,7 +4400,7 @@
     "after_min": 84
    },
    "max": 0,
-   "min": -88.1,
+   "min": -99.1,
    "results": {
     "15m": {
      "change_pct": -15.3,
@@ -4430,7 +4434,7 @@
     "after_min": 43
    },
    "max": 0,
-   "min": -35.8,
+   "min": -39.8,
    "results": {
     "15m": {
      "change_pct": -31.9,
@@ -4623,11 +4627,15 @@
     "after_min": 29
    },
    "max": 0,
-   "min": -57.8,
+   "min": -99.2,
    "results": {
     "15m": {
      "change_pct": -57.8,
      "after_min": 29
+    },
+    "1h": {
+     "change_pct": -99.2,
+     "after_min": 65
     }
    }
   },
@@ -4677,6 +4685,10 @@
     "15m": {
      "change_pct": -99.1,
      "after_min": 29
+    },
+    "1h": {
+     "change_pct": -99.1,
+     "after_min": 65
     }
    }
   },
@@ -4721,11 +4733,15 @@
     "after_min": 29
    },
    "max": 0,
-   "min": -62.8,
+   "min": -65.8,
    "results": {
     "15m": {
      "change_pct": -62.8,
      "after_min": 29
+    },
+    "1h": {
+     "change_pct": -65.8,
+     "after_min": 65
     }
    }
   },
@@ -4763,11 +4779,20 @@
     "liq": 46918
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -63.6,
+    "pnl_pct": -69.6,
+    "reason": "sl",
+    "after_min": 36
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -63.6,
+   "results": {
+    "15m": {
+     "change_pct": -63.6,
+     "after_min": 36
+    }
+   }
   },
   "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": {
    "time": 1797974750.5830412,
@@ -4784,11 +4809,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 160.8,
+    "pnl_pct": 154.8,
+    "reason": "tp",
+    "after_min": 36
    },
-   "max": 0,
+   "max": 160.8,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 160.8,
+     "after_min": 36
+    }
+   }
   },
   "3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos": {
    "time": 1797974750.5830412,
@@ -4807,9 +4841,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 5.8,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 5.8,
+     "after_min": 36
+    }
+   }
   },
   "CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump": {
    "time": 1797974750.5830412,
@@ -4826,11 +4865,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -33.4,
+    "pnl_pct": -39.4,
+    "reason": "sl",
+    "after_min": 36
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -33.4,
+   "results": {
+    "15m": {
+     "change_pct": -33.4,
+     "after_min": 36
+    }
+   }
   }
  },
  "kol": [
