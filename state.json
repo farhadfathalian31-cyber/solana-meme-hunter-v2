@@ -4878,7 +4878,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -96.9,
+   "min": -97.3,
    "results": {
     "15m": {
      "change_pct": -63.6,
@@ -4887,6 +4887,10 @@
     "1h": {
      "change_pct": -74.7,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -97.3,
+     "after_min": 1443
     }
    }
   },
@@ -4921,6 +4925,10 @@
     "1h": {
      "change_pct": 58.3,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -49.8,
+     "after_min": 1443
     }
    }
   },
@@ -4939,7 +4947,11 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -3.8,
+    "pnl_pct": -9.8,
+    "reason": "time",
+    "after_min": 1443
    },
    "max": 8.9,
    "min": -25.6,
@@ -4951,6 +4963,10 @@
     "1h": {
      "change_pct": 3.3,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -3.8,
+     "after_min": 1443
     }
    }
   },
@@ -4985,6 +5001,10 @@
     "1h": {
      "change_pct": -99.2,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -98.8,
+     "after_min": 1443
     }
    }
   },
@@ -5116,7 +5136,7 @@
     "after_min": 33
    },
    "max": 0,
-   "min": -95.1,
+   "min": -95.7,
    "results": {
     "15m": {
      "change_pct": -41.2,
@@ -5608,7 +5628,7 @@
     "after_min": 49
    },
    "max": 0,
-   "min": -89.5,
+   "min": -89.7,
    "results": {
     "15m": {
      "change_pct": -61.3,
@@ -5729,7 +5749,7 @@
     "after_min": 79
    },
    "max": 22.4,
-   "min": -85.2,
+   "min": -85.8,
    "results": {
     "15m": {
      "change_pct": 22.4,
@@ -5877,14 +5897,22 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -67.7,
+    "pnl_pct": -73.7,
+    "reason": "sl",
+    "after_min": 71
    },
    "max": 0,
-   "min": -15.4,
+   "min": -67.7,
    "results": {
     "15m": {
      "change_pct": -15.4,
      "after_min": 40
+    },
+    "1h": {
+     "change_pct": -67.7,
+     "after_min": 71
     }
    }
   },
@@ -5924,9 +5952,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 36.8,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 36.8,
+     "after_min": 31
+    }
+   }
   },
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
    "time": 1798059466.1867433,
@@ -5964,9 +5997,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 37.1,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 37.1,
+     "after_min": 31
+    }
+   }
   },
   "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump": {
    "time": 1798059466.1867433,
@@ -6001,6 +6039,32 @@
     "ins": true,
     "liq": 26713
    },
+   "paper": {
+    "open": true
+   },
+   "max": 35.0,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 35.0,
+     "after_min": 31
+    }
+   }
+  },
+  "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump": {
+   "time": 1798061338.9799044,
+   "pair": "GH79AJPGTqTHvYFFfRGPeHY3zbUhBLgJ8mffDWNhxzBy",
+   "price": 0.0002215,
+   "symbol": "Assthropic",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
