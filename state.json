@@ -4866,7 +4866,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -95.8,
+   "min": -96.1,
    "results": {
     "15m": {
      "change_pct": -63.6,
@@ -5717,7 +5717,7 @@
     "after_min": 79
    },
    "max": 22.4,
-   "min": -45.5,
+   "min": -48.5,
    "results": {
     "15m": {
      "change_pct": 22.4,
@@ -5797,14 +5797,22 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -75.2,
+    "pnl_pct": -81.2,
+    "reason": "sl",
+    "after_min": 89
    },
    "max": 12.4,
-   "min": 0,
+   "min": -75.2,
    "results": {
     "15m": {
      "change_pct": 12.4,
      "after_min": 46
+    },
+    "1h": {
+     "change_pct": -75.2,
+     "after_min": 89
     }
    }
   },
@@ -5823,11 +5831,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -59.3,
+    "pnl_pct": -65.3,
+    "reason": "sl",
+    "after_min": 43
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -59.3,
+   "results": {
+    "15m": {
+     "change_pct": -59.3,
+     "after_min": 43
+    }
+   }
   }
  },
  "kol": [
