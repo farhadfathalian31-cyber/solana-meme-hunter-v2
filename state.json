@@ -4866,7 +4866,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -96.1,
+   "min": -96.9,
    "results": {
     "15m": {
      "change_pct": -63.6,
@@ -5489,7 +5489,7 @@
     "reason": "sl",
     "after_min": 115
    },
-   "max": 0,
+   "max": 30.9,
    "min": -71.5,
    "results": {
     "15m": {
@@ -5596,7 +5596,7 @@
     "after_min": 49
    },
    "max": 0,
-   "min": -74.8,
+   "min": -79.7,
    "results": {
     "15m": {
      "change_pct": -61.3,
@@ -5717,7 +5717,7 @@
     "after_min": 79
    },
    "max": 22.4,
-   "min": -48.5,
+   "min": -75.8,
    "results": {
     "15m": {
      "change_pct": 22.4,
@@ -5770,7 +5770,7 @@
     "after_min": 39
    },
    "max": 0,
-   "min": -30.5,
+   "min": -56.9,
    "results": {
     "15m": {
      "change_pct": -30.5,
@@ -5804,7 +5804,7 @@
     "after_min": 89
    },
    "max": 12.4,
-   "min": -75.2,
+   "min": -76.2,
    "results": {
     "15m": {
      "change_pct": 12.4,
@@ -5843,8 +5843,33 @@
     "15m": {
      "change_pct": -59.3,
      "after_min": 43
+    },
+    "1h": {
+     "change_pct": -56.6,
+     "after_min": 80
     }
    }
+  },
+  "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": {
+   "time": 1798057064.5017416,
+   "pair": "EE3tEjQ8pvubphxR3ebkQKCpFzpc9HvpX86do5YtLU7V",
+   "price": 8.25e-05,
+   "symbol": "Ollie",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
