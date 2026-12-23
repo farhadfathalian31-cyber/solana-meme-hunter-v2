@@ -4678,6 +4678,10 @@
     "1h": {
      "change_pct": -52.4,
      "after_min": 96
+    },
+    "24h": {
+     "change_pct": 480.8,
+     "after_min": 1457
     }
    }
   },
@@ -4862,7 +4866,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -95.6,
+   "min": -95.8,
    "results": {
     "15m": {
      "change_pct": -63.6,
@@ -5592,7 +5596,7 @@
     "after_min": 49
    },
    "max": 0,
-   "min": -63.4,
+   "min": -74.8,
    "results": {
     "15m": {
      "change_pct": -61.3,
@@ -5679,7 +5683,7 @@
     "after_min": 45
    },
    "max": 0,
-   "min": -88.1,
+   "min": -89.0,
    "results": {
     "15m": {
      "change_pct": -43.2,
@@ -5783,6 +5787,32 @@
    "pair": "BLHra5grKJeAGBH1tJQqpqGST8DtUyuVfhRKsKjaoMVh",
    "price": 0.0001713,
    "symbol": "humanso",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 12.4,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 12.4,
+     "after_min": 46
+    }
+   }
+  },
+  "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": {
+   "time": 1798052252.5507975,
+   "pair": "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p",
+   "price": 0.0002215,
+   "symbol": "KEKIUS",
    "label": "red",
    "sent": false,
    "insiders": null,
