@@ -4632,7 +4632,7 @@
     "reason": "sl",
     "after_min": 50
    },
-   "max": 124.2,
+   "max": 138.9,
    "min": -52.4,
    "results": {
     "15m": {
@@ -5291,7 +5291,7 @@
     "after_min": 48
    },
    "max": 135.1,
-   "min": -45.0,
+   "min": -68.4,
    "results": {
     "15m": {
      "change_pct": 135.1,
@@ -5450,7 +5450,7 @@
     "after_min": 115
    },
    "max": 0,
-   "min": -48.1,
+   "min": -51.3,
    "results": {
     "15m": {
      "change_pct": -29.9,
