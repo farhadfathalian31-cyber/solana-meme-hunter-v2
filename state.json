@@ -4878,7 +4878,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -97.3,
+   "min": -97.8,
    "results": {
     "15m": {
      "change_pct": -63.6,
@@ -5715,7 +5715,7 @@
     "after_min": 45
    },
    "max": 0,
-   "min": -89.0,
+   "min": -89.8,
    "results": {
     "15m": {
      "change_pct": -43.2,
@@ -5749,7 +5749,7 @@
     "after_min": 79
    },
    "max": 22.4,
-   "min": -85.8,
+   "min": -91.7,
    "results": {
     "15m": {
      "change_pct": 22.4,
@@ -5802,7 +5802,7 @@
     "after_min": 39
    },
    "max": 0,
-   "min": -56.9,
+   "min": -67.5,
    "results": {
     "15m": {
      "change_pct": -30.5,
@@ -5904,7 +5904,7 @@
     "after_min": 71
    },
    "max": 0,
-   "min": -67.7,
+   "min": -77.7,
    "results": {
     "15m": {
      "change_pct": -15.4,
@@ -5950,14 +5950,22 @@
     "liq": 25971
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -53.4,
+    "pnl_pct": -59.4,
+    "reason": "sl",
+    "after_min": 71
    },
    "max": 36.8,
-   "min": 0,
+   "min": -53.4,
    "results": {
     "15m": {
      "change_pct": 36.8,
      "after_min": 31
+    },
+    "1h": {
+     "change_pct": -53.4,
+     "after_min": 71
     }
    }
   },
@@ -6003,6 +6011,10 @@
     "15m": {
      "change_pct": 37.1,
      "after_min": 31
+    },
+    "1h": {
+     "change_pct": 0.9,
+     "after_min": 71
     }
    }
   },
@@ -6040,14 +6052,22 @@
     "liq": 26713
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -62.4,
+    "pnl_pct": -68.4,
+    "reason": "sl",
+    "after_min": 71
    },
    "max": 35.0,
-   "min": 0,
+   "min": -62.4,
    "results": {
     "15m": {
      "change_pct": 35.0,
      "after_min": 31
+    },
+    "1h": {
+     "change_pct": -62.4,
+     "after_min": 71
     }
    }
   },
@@ -6066,11 +6086,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -80.6,
+    "pnl_pct": -86.6,
+    "reason": "sl",
+    "after_min": 40
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -80.6,
+   "results": {
+    "15m": {
+     "change_pct": -80.6,
+     "after_min": 40
+    }
+   }
   }
  },
  "kol": [
