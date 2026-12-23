@@ -5589,6 +5589,10 @@
     "15m": {
      "change_pct": -61.3,
      "after_min": 49
+    },
+    "1h": {
+     "change_pct": -49.6,
+     "after_min": 96
     }
    }
   },
@@ -5625,6 +5629,36 @@
     "ins": true,
     "liq": 23971
    },
+   "paper": {
+    "open": false,
+    "exit_pct": -99.0,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 47
+   },
+   "max": 0,
+   "min": -99.0,
+   "results": {
+    "15m": {
+     "change_pct": -99.0,
+     "after_min": 47
+    }
+   }
+  },
+  "A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump": {
+   "time": 1798042017.6438522,
+   "pair": "F13kYKnFbzGYBXovZ297MTGDemHhxBe9DbKsKyJxuyqE",
+   "price": 7.8e-05,
+   "symbol": "Pumpscroller",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
@@ -9429,7 +9463,7 @@
     "after_min": 306
    },
    "max": 50.6,
-   "min": -0.9,
+   "min": -20.6,
    "results": {
     "15m": {
      "change_pct": -0.9,
@@ -9460,7 +9494,7 @@
     "after_min": 306
    },
    "max": 50.6,
-   "min": -0.9,
+   "min": -20.6,
    "results": {
     "15m": {
      "change_pct": -0.9,
