@@ -5676,7 +5676,7 @@
     "after_min": 49
    },
    "max": 0,
-   "min": -93.5,
+   "min": -94.5,
    "results": {
     "15m": {
      "change_pct": -61.3,
@@ -5884,7 +5884,7 @@
     "after_min": 89
    },
    "max": 12.4,
-   "min": -94.8,
+   "min": -95.7,
    "results": {
     "15m": {
      "change_pct": 12.4,
@@ -5952,7 +5952,7 @@
     "after_min": 71
    },
    "max": 0,
-   "min": -91.0,
+   "min": -91.2,
    "results": {
     "15m": {
      "change_pct": -15.4,
@@ -6521,7 +6521,7 @@
     "after_min": 48
    },
    "max": 0,
-   "min": -83.9,
+   "min": -85.7,
    "results": {
     "15m": {
      "change_pct": -46.4,
@@ -6888,7 +6888,7 @@
     "after_min": 86
    },
    "max": 0,
-   "min": -50.0,
+   "min": -53.6,
    "results": {
     "15m": {
      "change_pct": -29.2,
@@ -6990,7 +6990,7 @@
     "after_min": 145
    },
    "max": 15.2,
-   "min": -47.7,
+   "min": -69.7,
    "results": {
     "15m": {
      "change_pct": 0.6,
@@ -7069,6 +7069,36 @@
     "ins": true,
     "liq": 27506
    },
+   "paper": {
+    "open": false,
+    "exit_pct": -56.6,
+    "pnl_pct": -62.6,
+    "reason": "sl",
+    "after_min": 55
+   },
+   "max": 0,
+   "min": -56.6,
+   "results": {
+    "15m": {
+     "change_pct": -56.6,
+     "after_min": 55
+    }
+   }
+  },
+  "569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit": {
+   "time": 1798121791.8391225,
+   "pair": "GejhGQ5D8DZ15mHXFjNAkD4ht4GdrqGzgCMt1XPR984H",
+   "price": 8.801e-05,
+   "symbol": "BIT",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
