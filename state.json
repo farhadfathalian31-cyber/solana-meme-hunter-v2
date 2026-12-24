@@ -6515,7 +6515,7 @@
     "after_min": 593
    },
    "max": 70.4,
-   "min": -36.4,
+   "min": -42.3,
    "results": {
     "15m": {
      "change_pct": 5.2,
@@ -6636,7 +6636,7 @@
     "after_min": 96
    },
    "max": 64.2,
-   "min": -89.5,
+   "min": -96.5,
    "results": {
     "15m": {
      "change_pct": 25.6,
@@ -7109,7 +7109,7 @@
     "after_min": 55
    },
    "max": 0,
-   "min": -95.9,
+   "min": -96.5,
    "results": {
     "15m": {
      "change_pct": -56.6,
@@ -7143,7 +7143,7 @@
     "after_min": 45
    },
    "max": 0,
-   "min": -93.9,
+   "min": -94.9,
    "results": {
     "15m": {
      "change_pct": -55.2,
@@ -7329,10 +7329,14 @@
     "liq": 32869
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -47.5,
+    "pnl_pct": -53.5,
+    "reason": "sl",
+    "after_min": 120
    },
    "max": 0,
-   "min": -18.3,
+   "min": -47.5,
    "results": {
     "15m": {
      "change_pct": -12.9,
@@ -7384,7 +7388,7 @@
     "reason": "tp",
     "after_min": 32
    },
-   "max": 91.9,
+   "max": 151.2,
    "min": 0,
    "results": {
     "15m": {
@@ -7424,6 +7428,10 @@
     "15m": {
      "change_pct": 96.7,
      "after_min": 50
+    },
+    "1h": {
+     "change_pct": 18.1,
+     "after_min": 88
     }
    }
   },
@@ -7442,11 +7450,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.0,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 38
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -99.0,
+   "results": {
+    "15m": {
+     "change_pct": -99.0,
+     "after_min": 38
+    }
+   }
   },
   "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump": {
    "time": 1798139556.971227,
@@ -7463,11 +7480,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.4,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 38
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -99.4,
+   "results": {
+    "15m": {
+     "change_pct": -99.4,
+     "after_min": 38
+    }
+   }
   },
   "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": {
    "time": 1798139556.971227,
@@ -7505,9 +7531,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 22.1,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 22.1,
+     "after_min": 38
+    }
+   }
   }
  },
  "kol": [
