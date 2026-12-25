@@ -8510,7 +8510,7 @@
     "after_min": 91
    },
    "max": 162.2,
-   "min": 0,
+   "min": -99.4,
    "results": {
     "15m": {
      "change_pct": 37.6,
@@ -8563,7 +8563,7 @@
     "after_min": 298
    },
    "max": 31.1,
-   "min": -58.9,
+   "min": -72.3,
    "results": {
     "15m": {
      "change_pct": -4.8,
@@ -8625,7 +8625,7 @@
     "after_min": 480
    },
    "max": 40.9,
-   "min": -43.2,
+   "min": -49.2,
    "results": {
     "15m": {
      "change_pct": 7.5,
@@ -8712,7 +8712,7 @@
     "after_min": 482
    },
    "max": 0.5,
-   "min": -34.8,
+   "min": -52.7,
    "results": {
     "15m": {
      "change_pct": -9.4,
@@ -8870,7 +8870,7 @@
     "reason": "tp",
     "after_min": 35
    },
-   "max": 710.5,
+   "max": 965.4,
    "min": 0,
    "results": {
     "15m": {
@@ -8905,7 +8905,7 @@
     "after_min": 34
    },
    "max": 56.2,
-   "min": -98.7,
+   "min": -98.8,
    "results": {
     "15m": {
      "change_pct": 56.2,
@@ -8958,11 +8958,15 @@
     "after_min": 40
    },
    "max": 81.4,
-   "min": 0,
+   "min": -6.1,
    "results": {
     "15m": {
      "change_pct": 81.4,
      "after_min": 40
+    },
+    "1h": {
+     "change_pct": -6.1,
+     "after_min": 75
     }
    }
   },
@@ -8971,6 +8975,36 @@
    "pair": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
    "price": 0.000211,
    "symbol": "GOAT",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": false,
+    "exit_pct": -37.5,
+    "pnl_pct": -43.5,
+    "reason": "sl",
+    "after_min": 35
+   },
+   "max": 0,
+   "min": -37.5,
+   "results": {
+    "15m": {
+     "change_pct": -37.5,
+     "after_min": 35
+    }
+   }
+  },
+  "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": {
+   "time": 1798229191.6405168,
+   "pair": "7KhVoc2NVS38GjrAttDicWTbCBQo2RHMY9KwCodfZorm",
+   "price": 0.000106,
+   "symbol": "MEMEMAS",
    "label": "red",
    "sent": false,
    "insiders": null,
