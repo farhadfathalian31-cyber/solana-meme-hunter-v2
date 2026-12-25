@@ -8409,7 +8409,7 @@
     "after_min": 54
    },
    "max": 164.9,
-   "min": -65.1,
+   "min": -67.3,
    "results": {
     "15m": {
      "change_pct": 164.9,
@@ -8698,7 +8698,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -90.5,
+   "min": -91.9,
    "results": {
     "15m": {
      "change_pct": -33.1,
@@ -9128,7 +9128,7 @@
     "reason": "tp",
     "after_min": 32
    },
-   "max": 61.6,
+   "max": 79.6,
    "min": 0,
    "results": {
     "15m": {
