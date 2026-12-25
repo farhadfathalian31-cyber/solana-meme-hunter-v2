@@ -6589,7 +6589,7 @@
     "after_min": 48
    },
    "max": 0,
-   "min": -94.2,
+   "min": -95.0,
    "results": {
     "15m": {
      "change_pct": -46.4,
@@ -6869,7 +6869,7 @@
     "after_min": 131
    },
    "max": 262.9,
-   "min": -69.9,
+   "min": -74.2,
    "results": {
     "15m": {
      "change_pct": 15.7,
@@ -7149,7 +7149,7 @@
     "after_min": 55
    },
    "max": 0,
-   "min": -98.1,
+   "min": -98.2,
    "results": {
     "15m": {
      "change_pct": -56.6,
@@ -7183,7 +7183,7 @@
     "after_min": 45
    },
    "max": 0,
-   "min": -97.0,
+   "min": -97.6,
    "results": {
     "15m": {
      "change_pct": -55.2,
@@ -7689,7 +7689,7 @@
     "reason": "tp",
     "after_min": 37
    },
-   "max": 53.6,
+   "max": 55.6,
    "min": 0,
    "results": {
     "15m": {
@@ -7796,7 +7796,7 @@
     "after_min": 104
    },
    "max": 62.4,
-   "min": 0,
+   "min": -99.1,
    "results": {
     "15m": {
      "change_pct": 41.7,
@@ -7902,7 +7902,7 @@
     "after_min": 77
    },
    "max": 84.0,
-   "min": 0,
+   "min": -13.6,
    "results": {
     "15m": {
      "change_pct": 16.5,
@@ -7936,11 +7936,15 @@
     "after_min": 46
    },
    "max": 0,
-   "min": -51.0,
+   "min": -51.2,
    "results": {
     "15m": {
      "change_pct": -51.0,
      "after_min": 46
+    },
+    "1h": {
+     "change_pct": -51.2,
+     "after_min": 107
     }
    }
   },
@@ -7986,6 +7990,10 @@
     "15m": {
      "change_pct": -17.2,
      "after_min": 46
+    },
+    "1h": {
+     "change_pct": -16.9,
+     "after_min": 107
     }
    }
   },
@@ -8023,11 +8031,24 @@
     "liq": 37014
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.6,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 61
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -99.6,
+   "results": {
+    "15m": {
+     "change_pct": -99.6,
+     "after_min": 61
+    },
+    "1h": {
+     "change_pct": -99.6,
+     "after_min": 61
+    }
+   }
   }
  },
  "kol": [
@@ -8480,6 +8501,456 @@
    "name": "boxbox",
    "wr30": 24.99,
    "sol": 1.7895939819999853
+  },
+  {
+   "sig": "4HUxkGTWvsThwuAhf8DNFqiWCqe9E4zja8yJpiHGoWwg4NJCzf1iUGaHFhMZiEMYKgATjcSRd7jTf8dA6naTBeZA",
+   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+   "act": "sell",
+   "ts": 1798162622.0,
+   "name": "bust",
+   "wr30": 20.13,
+   "sol": 12.757802369000004
+  },
+  {
+   "sig": "AcPsKMThxuQRwXVg87A7mz8bufbRq6mqvpwL5tk6RYaYbwfP6qjsEYhR6MdZeCUq5i8W1BzRkdJP1mneqhXjU6b",
+   "mint": "75LR37ndK3hU43jHN4JnbEdE84faiCznHEfC8bYFpump",
+   "act": "sell",
+   "ts": 1798162622.0,
+   "name": "nevets7x",
+   "wr30": 26.68,
+   "sol": 1.5796041079999998
+  },
+  {
+   "sig": "33D95GuLwxncYrfW7RfbPp1dHdH97SUngtnn2cUxk2VoNhsixUbPxujDhTFz9E2bh4YfPmKTPGRFaUUJJCv1DTrC",
+   "mint": "E3TspbydXVrUSQKR4tySKXBeNF9W69WcQ2SwgqBXpump",
+   "act": "sell",
+   "ts": 1798162627.0,
+   "name": "honest",
+   "wr30": 26.81,
+   "sol": 5.438215619999994
+  },
+  {
+   "sig": "2E2FPLhRU5d9RQXJH5KeafxLZoBTAjiqQXRBTsVjqd14UCusDE11GHvB3HWgbEgYNkzoYZbtPWexnYfKPLmwcoGK",
+   "mint": "8GT3uEmJcjqkWmMVMipNXEyVuwJd3kHGiUrTCYDXSTNK",
+   "act": "buy",
+   "ts": 1798162628.0,
+   "name": "milito",
+   "wr30": 19.51,
+   "sol": 0.051111456000001
+  },
+  {
+   "sig": "5BxJ8fbwPAYmzE1YQTsEbsbQ6R6yirn3xVndBVTVab2ujL3FSLgCS4hTWHduRqeZW7ni6L2hRGvC7Zw9yQt15cbj",
+   "mint": "E3TspbydXVrUSQKR4tySKXBeNF9W69WcQ2SwgqBXpump",
+   "act": "sell",
+   "ts": 1798162629.0,
+   "name": "honest",
+   "wr30": 26.81,
+   "sol": 1.9954049170000019
+  },
+  {
+   "sig": "5Qko5ZbJPhpS57VYmDpnfbQ8LZtgJSPVdNEAZcCP9a9z1vVWPtj2BY2BjeEgb7cmpSGZPnEsJWMf1YUSbw7Awq9w",
+   "mint": "E3TspbydXVrUSQKR4tySKXBeNF9W69WcQ2SwgqBXpump",
+   "act": "sell",
+   "ts": 1798162631.0,
+   "name": "honest",
+   "wr30": 26.81,
+   "sol": 0.5120210999999983
+  },
+  {
+   "sig": "3B84FmTyPH9vcyYy2igyN7SgBUnqz2arWdhXvFnKyQNJ1sBfm3ZqK61DxL3E8kdcz1nDKXQMPfUMsMp5LTVB8ZQS",
+   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+   "act": "sell",
+   "ts": 1798162634.0,
+   "name": "bust",
+   "wr30": 20.13,
+   "sol": 9.333446347999995
+  },
+  {
+   "sig": "4oHsUdvseJ1X1p9PuJNzrfuwD8tqh3YMcPH93EZh9FoEnSU1h85CX2BBR2tqvHPJtqprkjpBHCXfFK7TUX1Xy49f",
+   "mint": "75LR37ndK3hU43jHN4JnbEdE84faiCznHEfC8bYFpump",
+   "act": "buy",
+   "ts": 1798162635.0,
+   "name": "Jack Duval",
+   "wr30": 7.41,
+   "sol": 2.005772350000001
+  },
+  {
+   "sig": "5P4BEGtJU6SU37n5x8suUA2yBPtqVjeUkY1r5xovYFiuQwa35kSnCBNejm6HmJbbK4wWwxAATbuGfH1T8Xm6ax6z",
+   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+   "act": "sell",
+   "ts": 1798162638.0,
+   "name": "bust",
+   "wr30": 20.13,
+   "sol": 13.870859498000002
+  },
+  {
+   "sig": "41mgTYGsDqjFff1JZDRauF3Z6J77tEg894ho2X4vQ7cbXa6d5hTLTTk3X3GshSDxfggi6s3EkRoyHefAPRQnMxJg",
+   "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+   "act": "sell",
+   "ts": 1798162643.0,
+   "name": "bust",
+   "wr30": 20.13,
+   "sol": 13.530094077000001
+  },
+  {
+   "sig": "3aogwXaV8o5RrhuUhwWBc2AF1rWtU9Uxhx5fxxxQrc9FkYct5e2FJ25wF4VZLrRCHPuNrZmTSSWp457TFiZBYAh3",
+   "mint": "75LR37ndK3hU43jHN4JnbEdE84faiCznHEfC8bYFpump",
+   "act": "buy",
+   "ts": 1798162645.0,
+   "name": "Jack Duval",
+   "wr30": 7.41,
+   "sol": 1.0050050000000006
+  },
+  {
+   "sig": "5RL8g54A6orbvyYoWzA8GsAkmBW4FCEBcNfZdhcDshgpYBDjYuHH9xbZBaUp32qDiyzK4S9oxXuUopDr7WJTbAgV",
+   "mint": "75LR37ndK3hU43jHN4JnbEdE84faiCznHEfC8bYFpump",
+   "act": "buy",
+   "ts": 1798162646.0,
+   "name": "Jack Duval",
+   "wr30": 7.41,
+   "sol": 1.0050050000000006
+  },
+  {
+   "sig": "24CsgPiHtKd6z1kqzUiCE13rNp5vAtVrUhWE3yQLog9edKMZXtKUjjBVLmwmRY28wpBFssyCMejc3oL54XGB4VGz",
+   "mint": "8GT3uEmJcjqkWmMVMipNXEyVuwJd3kHGiUrTCYDXSTNK",
+   "act": "sell",
+   "ts": 1798162649.0,
+   "name": "milito",
+   "wr30": 19.51,
+   "sol": 1.2974903389999994
+  },
+  {
+   "sig": "HtN9oZdEXw6T1e3HrfmEoYqZmMAd1SEsYKZ2rYythGcwjE8h8uXyGhgE1sSGXQ2dqrzjfRgjru6VPj89XSNZenp",
+   "mint": "HGi7f2cZtAPjMzP7SQrSCtY1nUyHC5ssWjWhcr1BsA2r",
+   "act": "buy",
+   "ts": 1798162653.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 0.25101500000000243
+  },
+  {
+   "sig": "2699sV8WpU5zyJH1xD6sxj8FY3tyXqn7afHQ2HHBjG72cqA2A2N1qd191Tc9ePLWczcfXxEUdDqY96EMbN3HuQdB",
+   "mint": "75LR37ndK3hU43jHN4JnbEdE84faiCznHEfC8bYFpump",
+   "act": "sell",
+   "ts": 1798162653.0,
+   "name": "Jack Duval",
+   "wr30": 7.41,
+   "sol": 2.1466677300000008
+  },
+  {
+   "sig": "2r3bwNTmmv1cPthSXh6hLo3w3As7SqbFELbenB5hYN6KkbcBf77tNkiwH7Q5x81kY73rddVQC6poyzZQpFNyZZT9",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "buy",
+   "ts": 1798162659.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 0.5011050000000097
+  },
+  {
+   "sig": "3TfQmHA6J79rzd4oD6fa2y4rWDcHvgub11fNEbPfsDVWno6rRcoPHpXdr5sFq2riifD5KagctxY1vnULwGWAMKz5",
+   "mint": "HGi7f2cZtAPjMzP7SQrSCtY1nUyHC5ssWjWhcr1BsA2r",
+   "act": "sell",
+   "ts": 1798162660.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 1.1308825139999996
+  },
+  {
+   "sig": "egHSqupkfsAksSrukQVkUKg3MeCqqUYXVG8ixsnEYzTTaDgHAyBMKWBUJgLYAHQeJgSwK9MVxMTPwJiDskwz222",
+   "mint": "6cBbRbzj7Diw5P2QLQ56dZRRXh3hjZcKFfrCQPtwpump",
+   "act": "buy",
+   "ts": 1798162766.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 4.075842825000002
+  },
+  {
+   "sig": "2MtFuZG5e52ZodFSSTco8VBtoXA8pR2coNqmLdcR6UsQEcyaEYYRmCCXEu2VQFZkpVUjEtnXiWjcEjZVZ8iM3nSN",
+   "mint": "rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump",
+   "act": "sell",
+   "ts": 1798162766.0,
+   "name": "moochi",
+   "wr30": 43.79,
+   "sol": 0.9623486790000001
+  },
+  {
+   "sig": "5o8fnQbT8Au9FRr3E2rrajp2xsGmx75y3ueFciAzH9jJG1JyiPzEZHw2qXwvsENzmDRy2XmEazDJiRiZU9xXVY3S",
+   "mint": "Hh7NkhzJ41idDkEUTqG22Sj9u6p9DQj6hc4UD1DACSF6",
+   "act": "buy",
+   "ts": 1798162767.0,
+   "name": "Alpha wallet 4",
+   "wr30": 18.99,
+   "sol": 0.49700500000000014
+  },
+  {
+   "sig": "4T2e4oohNjdnKD9oSC5reYsX62fPQHUDVuEybrxJ8eAr1TVj7PQy5ziQyQnmU25YBcatUzoGVdAc3PHQyUm5ivWT",
+   "mint": "6cBbRbzj7Diw5P2QLQ56dZRRXh3hjZcKFfrCQPtwpump",
+   "act": "sell",
+   "ts": 1798162770.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 1.7243029909999947
+  },
+  {
+   "sig": "4Qm3LmYYBxqD4qL3iWM9XriuNMB31GEkxzWV48b5c8Bid7BNYBSQrdHwSmnxNSccji1ugwcR4kiEvNc9PdKMY2Gf",
+   "mint": "6cBbRbzj7Diw5P2QLQ56dZRRXh3hjZcKFfrCQPtwpump",
+   "act": "sell",
+   "ts": 1798162771.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 1.442166995000001
+  },
+  {
+   "sig": "3XTY8vS8EbwTh8ftyNY7TcqrnonbeEwL7eGuxUdJJ4GNJxJx1YQntUenFRrVBxZo1PysoT6L99WMNdSS3Eo3e9cE",
+   "mint": "6cBbRbzj7Diw5P2QLQ56dZRRXh3hjZcKFfrCQPtwpump",
+   "act": "sell",
+   "ts": 1798162771.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 1.0856492870000025
+  },
+  {
+   "sig": "2UEVG1h1vKJk5y6dANAnGDVJ9zf83EtVsQQ4Ay8FF8N4SYxGqXvfLEdFGxbwmrbP3qSSb5Twpp6YLkZVMUnvuEJH",
+   "mint": "6cBbRbzj7Diw5P2QLQ56dZRRXh3hjZcKFfrCQPtwpump",
+   "act": "sell",
+   "ts": 1798162773.0,
+   "name": "Sheep",
+   "wr30": 56.43,
+   "sol": 3.089308205000002
+  },
+  {
+   "sig": "TqvimP75K8o7xWh5sRwEXwjVJnNBc7xVVPGfoNJJScKszxgHZEhWhN3Se1EY1WtU1BUSzuyzgCiWrBGhDE4kGkh",
+   "mint": "2bvMWLRWQonFQznxzUwgBHRiNooo2zrLZndtWzLiETCH",
+   "act": "buy",
+   "ts": 1798162779.0,
+   "name": "Shawty",
+   "wr30": 34.65,
+   "sol": 1.0315268250000003
+  },
+  {
+   "sig": "2mRZ5puX68PrxSA6bEzXgqU8wRx6DVEQUUkcbi3zWuF3q1rwZ4h9itXVmYjpumwj9ZaZVZASZwsBjpktBVLRrWJB",
+   "mint": "7fQ5imR3HxfAursq2ZBgf938atA2wWCtcDNDhgSxLNyj",
+   "act": "buy",
+   "ts": 1798162781.0,
+   "name": "appie",
+   "wr30": 24.27,
+   "sol": 0.05110500000000684
+  },
+  {
+   "sig": "42gWrR8iow5Anc8svyVEwCkXpFF7b7VeH4NHhHQa7mFcEkm7R1eooD6qD6osNU6xaWwcADaruXsXzAmbdGbWRXw1",
+   "mint": "Da7z8mcYDHMFGihM7FQNreB6VPnDKxSgBbAXJ2azpump",
+   "act": "buy",
+   "ts": 1798162795.0,
+   "name": "bandit",
+   "wr30": 17.86,
+   "sol": 2.0027723500000008
+  },
+  {
+   "sig": "5WPAbj2CLQF3oV4Hnx9io8ENS2cNMWPjY3MMJmbzkEFCAevjkBRageD2TDXzt7wRcjUGYwgmqRLTU2bBPhtwzWX3",
+   "mint": "Da7z8mcYDHMFGihM7FQNreB6VPnDKxSgBbAXJ2azpump",
+   "act": "buy",
+   "ts": 1798162808.0,
+   "name": "bandit",
+   "wr30": 17.86,
+   "sol": 0.20200499999999977
+  },
+  {
+   "sig": "XhGigEuPBt5TKudM39LoL67JqjjoUgYfbjiv2iuwgmNZmUccpM4UtwnrcY88cAUREBY7FzWpPu7c1w8G3DfKKNB",
+   "mint": "Da7z8mcYDHMFGihM7FQNreB6VPnDKxSgBbAXJ2azpump",
+   "act": "buy",
+   "ts": 1798162808.0,
+   "name": "bandit",
+   "wr30": 17.86,
+   "sol": 0.20200499999999977
+  },
+  {
+   "sig": "31FK7Q6pU7rVfzGjmsnqjBSE6sJMbB96eRDrkppXyrY14k3CeSHu843nkM5ah5GVjDjZqYwtPz4wZvbRCSejwGXs",
+   "mint": "2bvMWLRWQonFQznxzUwgBHRiNooo2zrLZndtWzLiETCH",
+   "act": "buy",
+   "ts": 1798162811.0,
+   "name": "Shawty",
+   "wr30": 34.65,
+   "sol": 0.21600499999999556
+  },
+  {
+   "sig": "568ikHE1ZvzTJC9SWBR9XFAScCh7Z46WW2jzH9q6kLmV31GLNrvMZXVjeQ15NE2q3TuKdihtGyMiRw1C2LXDLDez",
+   "mint": "2bvMWLRWQonFQznxzUwgBHRiNooo2zrLZndtWzLiETCH",
+   "act": "sell",
+   "ts": 1798162820.0,
+   "name": "Shawty",
+   "wr30": 34.65,
+   "sol": 1.2049024809999977
+  },
+  {
+   "sig": "3oEr47GekeJVHXai8cu4Grr8NdAQtjmuMibWSeDqCjAiwjFTmnNwWLvspQKUTxomC9p53FAoUmYLqu3w78nkde3m",
+   "mint": "BLocKMXcXhCQE8RVM2YE7uFHTaRJXqCYcenjwepUdkRn",
+   "act": "buy",
+   "ts": 1798162820.0,
+   "name": "Golden.S",
+   "wr30": 29.9,
+   "sol": 4.0608394369999985
+  },
+  {
+   "sig": "2EjNHXtAXnB1ocNN3sW3oKqvZamva1qnyhekcAqHjPsRFVqpJ7ZCJGJwgQ4Zby9twrcVpsnSFaNr4oM4At8tTqo3",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162825.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 2.3788800140000035
+  },
+  {
+   "sig": "rjJeqsqWL1iFZoLZFpLibzaphd4jZi6qdzMv1d3bhDZ3uirs7rk5bwbQBv64aFm11y8tzhGkie1hRV6LerVCjB1",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162826.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 2.081726878000012
+  },
+  {
+   "sig": "5Zm1AoZZjS4Kw8oAY2wjhi4uvbmsyV3KwV5yNxhzrFeXyY1CUC8xz4ZHYsxJx87TBkzGu2JFKc1YSHX1Y7uYeLrG",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162829.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.7372070989999884
+  },
+  {
+   "sig": "5buu46zQyf4WYbCV4JGi5BngQMj9unzpxWfn6Q7Wbn9ScFTPppPL9RewksHki1M1mX4BqgasfWV6ypVpLFtSW6BX",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162829.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.5222581489999953
+  },
+  {
+   "sig": "5x61ugXbmUGfRHZ19Le5ctUMJ7JHBS1nZHmyQmWACdT21apFmHw7NffjboG8giQwMeRV3JgTKB8hQjwxh2onqVDJ",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162829.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.9174505529999948
+  },
+  {
+   "sig": "3LLjffe3aCceSNqd5mDCxZ5t8wBGZhmtKZRpSP7Bk9Jr4VKWJmhMQF89gToJPtarQvcVsAV9sJwKxr6Djr14zzH5",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162830.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.441348327
+  },
+  {
+   "sig": "642cfYZqbty7Uj6eWdc4Aj5MHZDp46u2NJz44VQ2KMTPXwPS467jCFF48icsx3arGRGh1Ure4mNJkp8G5eRY3S16",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162853.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.3699922099999924
+  },
+  {
+   "sig": "26T1N1wy71QgWhMonsPpz9JmC9y1cxBygvZDT7tqubqLk8fXXPJumdLD5GTbNqjg1KqSr4ABZCcL7nrePZqBQ6AR",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162854.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.1908774440000087
+  },
+  {
+   "sig": "4FesjZhB3Z74dja1L2XyWYdxXFrocGneqyyM9P88TGHkhZkqpQoaDFd1oB5ds5fpR8h41EdcPhWHVTqTSLG1QgUy",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162856.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 1.0582366410000077
+  },
+  {
+   "sig": "3TicnWb25ZfwkmJzvqQ6Gi58ixbDBqZmMdAJmWQE1fkLok8xQPfqARcG6hdWvSh24RpweevdXZvp49fKJ4mLqnKw",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162859.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 0.8653914040000075
+  },
+  {
+   "sig": "5rrTubo5oT91L1eEg8fV8tFUxDhTdPdLLkaXyh2KtqejWz37byuepLeCWYPhgoSg8QuFzvZE7bvfnVQpsx6oJ32X",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162859.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 0.9533488080000012
+  },
+  {
+   "sig": "3LYcnyaxJytPeYbnAR3bkK73QMHZu1YD9hcjZnucWov9XYwm2TDbUL3zVip94Bfa1JwAwaqCWJVm6TA4kaXsSfPn",
+   "mint": "Da7z8mcYDHMFGihM7FQNreB6VPnDKxSgBbAXJ2azpump",
+   "act": "buy",
+   "ts": 1798162873.0,
+   "name": "bandit",
+   "wr30": 17.86,
+   "sol": 0.20200499999999977
+  },
+  {
+   "sig": "5DDeB56Yg4NAMMD9YL5RK299mFmH3YJDts7wKDb4s7XbKU9NaXWWAKvdJH5USy4YX9o5cXMLYXeaE8iqsF3JDePm",
+   "mint": "E3TspbydXVrUSQKR4tySKXBeNF9W69WcQ2SwgqBXpump",
+   "act": "sell",
+   "ts": 1798162873.0,
+   "name": "honest",
+   "wr30": 26.81,
+   "sol": 1.4560991400000063
+  },
+  {
+   "sig": "2Jy564Q62SD5fLw9XuUjqA3fndM7pjKpGVRwKdPCy3DLF5aMKxDUgZFxQU1SqxXjpUSChuHh55WHPvfVqPKfWrRC",
+   "mint": "Da7z8mcYDHMFGihM7FQNreB6VPnDKxSgBbAXJ2azpump",
+   "act": "buy",
+   "ts": 1798162873.0,
+   "name": "bandit",
+   "wr30": 17.86,
+   "sol": 0.20200499999999977
+  },
+  {
+   "sig": "5ToRBzbPi7bjz3VahHcC71CSsgHvEG2Lyq4GBDh63GMh9eFH7891Hj57LQLP38aGGvog1rz6cttbN8hYYi9y2N8",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162874.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 3.477056215999994
+  },
+  {
+   "sig": "2p3RzXxkG3odeE6rjypecDPMHwEE1rncBVRXcZVZLovcZVjU4qLJ8FXbiG8LkuQU8Wk25PkaUgHpdrgJXpBgWHbV",
+   "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "act": "sell",
+   "ts": 1798162874.0,
+   "name": "ban",
+   "wr30": 23.75,
+   "sol": 3.4525061540000053
+  },
+  {
+   "sig": "3VyXqRn3cV3Wu2aJ1x9CHpZ6ARQ8hBU4Wqu1f5JAUgR1L3DEeSfzqUBitmX53Ca99WiUqxsUYoDzNLBdsuXmcZef",
+   "mint": "EonyYFPSwyA4czueJJV1tPHxngytVAfU29g7uYwHpump",
+   "act": "buy",
+   "ts": 1798162889.0,
+   "name": "Tim",
+   "wr30": 69.41,
+   "sol": 1.0027723500000008
+  },
+  {
+   "sig": "5Mabnh1RzPeMWJ2yChRPDuQZ2WZHnWEBrKqrFuz8sNLriSUrHr1TCPKXvtRTiqKx91ZtNjt9m1vSaruXZvZUnvaY",
+   "mint": "E3TspbydXVrUSQKR4tySKXBeNF9W69WcQ2SwgqBXpump",
+   "act": "buy",
+   "ts": 1798162892.0,
+   "name": "honest",
+   "wr30": 26.81,
+   "sol": 1.0002050000000011
   }
  ],
  "picks": {
