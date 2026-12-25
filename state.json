@@ -7594,6 +7594,10 @@
     "1h": {
      "change_pct": -99.0,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -99.0,
+     "after_min": 1459
     }
    }
   },
@@ -7628,6 +7632,10 @@
     "1h": {
      "change_pct": -99.4,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1459
     }
    }
   },
@@ -7681,6 +7689,10 @@
     "1h": {
      "change_pct": -98.9,
      "after_min": 73
+    },
+    "24h": {
+     "change_pct": -98.9,
+     "after_min": 1459
     }
    }
   },
@@ -8613,7 +8625,7 @@
     "after_min": 480
    },
    "max": 40.9,
-   "min": -37.4,
+   "min": -43.2,
    "results": {
     "15m": {
      "change_pct": 7.5,
@@ -8666,7 +8678,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -89.1,
+   "min": -90.1,
    "results": {
     "15m": {
      "change_pct": -33.1,
@@ -8858,7 +8870,7 @@
     "reason": "tp",
     "after_min": 35
    },
-   "max": 436.2,
+   "max": 710.5,
    "min": 0,
    "results": {
     "15m": {
@@ -8893,7 +8905,7 @@
     "after_min": 34
    },
    "max": 56.2,
-   "min": -46.8,
+   "min": -98.7,
    "results": {
     "15m": {
      "change_pct": 56.2,
@@ -8938,6 +8950,36 @@
     "ins": false,
     "liq": 28621
    },
+   "paper": {
+    "open": false,
+    "exit_pct": 81.4,
+    "pnl_pct": 75.4,
+    "reason": "tp",
+    "after_min": 40
+   },
+   "max": 81.4,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 81.4,
+     "after_min": 40
+    }
+   }
+  },
+  "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": {
+   "time": 1798227084.952803,
+   "pair": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
+   "price": 0.000211,
+   "symbol": "GOAT",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
