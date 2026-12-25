@@ -7404,6 +7404,10 @@
     "1h": {
      "change_pct": -99.4,
      "after_min": 69
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1463
     }
    }
   },
@@ -8535,7 +8539,7 @@
     "after_min": 298
    },
    "max": 31.1,
-   "min": -54.4,
+   "min": -58.9,
    "results": {
     "15m": {
      "change_pct": -4.8,
@@ -8593,7 +8597,7 @@
     "open": true
    },
    "max": 40.9,
-   "min": 0,
+   "min": -9.4,
    "results": {
     "15m": {
      "change_pct": 7.5,
@@ -8646,7 +8650,7 @@
     "after_min": 36
    },
    "max": 0,
-   "min": -88.4,
+   "min": -89.1,
    "results": {
     "15m": {
      "change_pct": -33.1,
@@ -8775,10 +8779,14 @@
     "liq": 24898
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -57.4,
+    "pnl_pct": -63.4,
+    "reason": "sl",
+    "after_min": 113
    },
    "max": 18.1,
-   "min": 0,
+   "min": -57.4,
    "results": {
     "15m": {
      "change_pct": 9.1,
@@ -8823,6 +8831,36 @@
     "ins": true,
     "liq": 22287
    },
+   "paper": {
+    "open": false,
+    "exit_pct": 232.9,
+    "pnl_pct": 226.9,
+    "reason": "tp",
+    "after_min": 35
+   },
+   "max": 232.9,
+   "min": 0,
+   "results": {
+    "15m": {
+     "change_pct": 232.9,
+     "after_min": 35
+    }
+   }
+  },
+  "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": {
+   "time": 1798220199.5485225,
+   "pair": "GD38zkCv8kaYJb7whvYxx9Cxw6Qvqho5FE7ykjsrRkU5",
+   "price": 0.0001206,
+   "symbol": "Pumpmas",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
