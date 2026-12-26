@@ -8710,6 +8710,10 @@
     "1h": {
      "change_pct": 40.9,
      "after_min": 75
+    },
+    "24h": {
+     "change_pct": -69.9,
+     "after_min": 1453
     }
    }
   },
@@ -9608,9 +9612,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 34.7,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 34.7,
+     "after_min": 27
+    }
+   }
   }
  },
  "kol": [
