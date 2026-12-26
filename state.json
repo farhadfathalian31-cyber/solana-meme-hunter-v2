@@ -9621,11 +9621,15 @@
     "open": true
    },
    "max": 34.7,
-   "min": -8.0,
+   "min": -28.8,
    "results": {
     "15m": {
      "change_pct": 34.7,
      "after_min": 27
+    },
+    "1h": {
+     "change_pct": -28.8,
+     "after_min": 83
     }
    }
   }
