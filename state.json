@@ -8767,6 +8767,10 @@
     "1h": {
      "change_pct": -52.6,
      "after_min": 70
+    },
+    "24h": {
+     "change_pct": -92.9,
+     "after_min": 1446
     }
    }
   },
@@ -8801,6 +8805,10 @@
     "1h": {
      "change_pct": -12.8,
      "after_min": 70
+    },
+    "24h": {
+     "change_pct": -99.3,
+     "after_min": 1446
     }
    }
   },
@@ -9613,7 +9621,7 @@
     "open": true
    },
    "max": 34.7,
-   "min": 0,
+   "min": -8.0,
    "results": {
     "15m": {
      "change_pct": 34.7,
