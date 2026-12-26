@@ -9701,11 +9701,20 @@
     "liq": 29898
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -34.3,
+    "pnl_pct": -40.3,
+    "reason": "sl",
+    "after_min": 28
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -34.3,
+   "results": {
+    "15m": {
+     "change_pct": -34.3,
+     "after_min": 28
+    }
+   }
   }
  },
  "kol": [
