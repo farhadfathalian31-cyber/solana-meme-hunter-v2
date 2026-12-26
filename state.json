@@ -9374,7 +9374,7 @@
     "after_min": 170
    },
    "max": 0,
-   "min": -69.4,
+   "min": -72.2,
    "results": {
     "15m": {
      "change_pct": -16.3,
@@ -9514,7 +9514,7 @@
     "after_min": 72
    },
    "max": 0.3,
-   "min": -79.4,
+   "min": -79.5,
    "results": {
     "15m": {
      "change_pct": 0.3,
@@ -9632,6 +9632,27 @@
      "after_min": 83
     }
    }
+  },
+  "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": {
+   "time": 1798287639.3611023,
+   "pair": "3ir9epRaJD9ZSR8c8S3HG1Uirmg8p87KSYdLbry8vaZe",
+   "price": 0.0001374,
+   "symbol": "zMeme",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
@@ -13535,7 +13556,7 @@
     "after_min": 35
    },
    "max": 0,
-   "min": -79.6,
+   "min": -79.7,
    "results": {
     "15m": {
      "change_pct": -44.5,
