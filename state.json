@@ -10757,7 +10757,7 @@
     "reason": "tp",
     "after_min": 327
    },
-   "max": 61.9,
+   "max": 135.2,
    "min": -28.5,
    "results": {
     "15m": {
@@ -10860,11 +10860,15 @@
     "open": true
    },
    "max": 15.9,
-   "min": 0,
+   "min": -11.1,
    "results": {
     "15m": {
      "change_pct": 15.9,
      "after_min": 29
+    },
+    "1h": {
+     "change_pct": -11.1,
+     "after_min": 60
     }
    }
   }
