@@ -9645,6 +9645,10 @@
     "1h": {
      "change_pct": -52.6,
      "after_min": 64
+    },
+    "24h": {
+     "change_pct": -42.5,
+     "after_min": 1497
     }
    }
   },
@@ -9829,7 +9833,7 @@
     "after_min": 27
    },
    "max": 102.2,
-   "min": -93.7,
+   "min": -94.2,
    "results": {
     "15m": {
      "change_pct": 102.2,
@@ -10340,7 +10344,7 @@
     "after_min": 160
    },
    "max": 49.5,
-   "min": -96.8,
+   "min": -99.8,
    "results": {
     "15m": {
      "change_pct": 23.4,
@@ -10446,7 +10450,7 @@
     "after_min": 53
    },
    "max": 0,
-   "min": -90.9,
+   "min": -91.6,
    "results": {
     "15m": {
      "change_pct": -77.2,
@@ -10585,7 +10589,7 @@
     "reason": "sl",
     "after_min": 99
    },
-   "max": 65.2,
+   "max": 90.5,
    "min": -40.4,
    "results": {
     "15m": {
@@ -10685,10 +10689,14 @@
     "liq": 30380
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -52.5,
+    "pnl_pct": -58.5,
+    "reason": "sl",
+    "after_min": 138
    },
    "max": 0,
-   "min": -14.3,
+   "min": -52.5,
    "results": {
     "15m": {
      "change_pct": -0.0,
@@ -10741,7 +10749,7 @@
    "paper": {
     "open": true
    },
-   "max": 11.1,
+   "max": 13.8,
    "min": -28.5,
    "results": {
     "15m": {
@@ -10753,6 +10761,46 @@
      "after_min": 78
     }
    }
+  },
+  "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump": {
+   "time": 1798355758.0175722,
+   "pair": "mswJa28vR9PHH2ywskkEWX2H2LCFahoBMd66DaBM7qJ",
+   "price": 0.0004297,
+   "symbol": "BUNKER",
+   "label": "yellow",
+   "sent": false,
+   "insiders": {
+    "seen": true,
+    "found": false,
+    "fields": {
+     "graphInsidersDetected": 0,
+     "insiderNetworks": null
+    },
+    "flagged": 0,
+    "raw": {
+     "graphInsidersDetected": "0",
+     "insiderNetworks": "null"
+    }
+   },
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": {
+    "h6": 528.0,
+    "lp": 100.0,
+    "top1": 10.37142407867686,
+    "avg": 8.3,
+    "ins": false,
+    "liq": 42570
+   },
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
@@ -14675,8 +14723,12 @@
   }
  },
  "pick": {
-  "pending": [],
-  "msgs": {},
+  "pending": [
+   "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump"
+  ],
+  "msgs": {
+   "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>BUNKER</b>\n<code>84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $42,570\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $153,631 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $8\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 17554 | \ud83d\udd34 \u0641\u0631\u0648\u0634 942\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +3\u066a | \u06f1\u0633 +90\u066a | \u06f6\u0633 +528\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 10.4% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 26.6%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u0686\u06cc\u0632\u06cc \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 90 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 34\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -27\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 88 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 24\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -21\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/mswja28vr9phh2ywskkewx2h2lcfahobmd66dabm7qj\nhttps://rugcheck.xyz/tokens/84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646."
+  },
   "last_day": "2026-12-27"
  }
 }
