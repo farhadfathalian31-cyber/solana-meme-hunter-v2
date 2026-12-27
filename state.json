@@ -10921,7 +10921,7 @@
     "open": true
    },
    "max": 31.0,
-   "min": 0,
+   "min": -22.8,
    "results": {
     "15m": {
      "change_pct": 31.0,
@@ -10967,11 +10967,20 @@
     "liq": 21595
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -38.7,
+    "pnl_pct": -44.7,
+    "reason": "sl",
+    "after_min": 28
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -38.7,
+   "results": {
+    "15m": {
+     "change_pct": -38.7,
+     "after_min": 28
+    }
+   }
   },
   "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": {
    "time": 1798391716.0560153,
@@ -11006,6 +11015,36 @@
     "ins": true,
     "liq": 24535
    },
+   "paper": {
+    "open": false,
+    "exit_pct": -49.9,
+    "pnl_pct": -55.9,
+    "reason": "sl",
+    "after_min": 28
+   },
+   "max": 0,
+   "min": -49.9,
+   "results": {
+    "15m": {
+     "change_pct": -49.9,
+     "after_min": 28
+    }
+   }
+  },
+  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
+   "time": 1798393404.7715778,
+   "pair": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
+   "price": 0.0001094,
+   "symbol": "PERC",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
    "paper": {
     "open": true
    },
