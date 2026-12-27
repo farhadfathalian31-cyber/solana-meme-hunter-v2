@@ -10895,7 +10895,7 @@
     "reason": "sl",
     "after_min": 93
    },
-   "max": 16.7,
+   "max": 64.2,
    "min": -52.5,
    "results": {
     "15m": {
@@ -10949,7 +10949,7 @@
     "after_min": 119
    },
    "max": 31.0,
-   "min": -50.4,
+   "min": -53.1,
    "results": {
     "15m": {
      "change_pct": 31.0,
@@ -11153,6 +11153,27 @@
      "after_min": 65
     }
    }
+  },
+  "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
+   "time": 1798406638.025435,
+   "pair": "6gzcYRrJ6ftABxoHapEnCMYsTs9uBQ8R16YfE1T3ZLeb",
+   "price": 0.0001398,
+   "symbol": "RUSHPAD",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
