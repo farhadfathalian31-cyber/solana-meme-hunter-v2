@@ -9833,7 +9833,7 @@
     "after_min": 27
    },
    "max": 102.2,
-   "min": -95.3,
+   "min": -95.7,
    "results": {
     "15m": {
      "change_pct": 102.2,
@@ -10344,7 +10344,7 @@
     "after_min": 160
    },
    "max": 49.5,
-   "min": -99.8,
+   "min": -99.9,
    "results": {
     "15m": {
      "change_pct": 23.4,
@@ -10450,7 +10450,7 @@
     "after_min": 53
    },
    "max": 0,
-   "min": -93.0,
+   "min": -93.1,
    "results": {
     "15m": {
      "change_pct": -77.2,
@@ -10808,6 +10808,10 @@
     "15m": {
      "change_pct": -99.7,
      "after_min": 48
+    },
+    "1h": {
+     "change_pct": -99.7,
+     "after_min": 87
     }
    }
   }
