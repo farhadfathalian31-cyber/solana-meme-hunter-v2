@@ -9784,7 +9784,7 @@
     "after_min": 28
    },
    "max": 0,
-   "min": -66.7,
+   "min": -73.5,
    "results": {
     "15m": {
      "change_pct": -34.3,
@@ -9837,7 +9837,7 @@
     "after_min": 27
    },
    "max": 102.2,
-   "min": -95.7,
+   "min": -96.1,
    "results": {
     "15m": {
      "change_pct": 102.2,
@@ -10757,7 +10757,7 @@
     "reason": "tp",
     "after_min": 327
    },
-   "max": 135.2,
+   "max": 151.0,
    "min": -28.5,
    "results": {
     "15m": {
@@ -10857,10 +10857,14 @@
     "liq": 23223
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -52.5,
+    "pnl_pct": -58.5,
+    "reason": "sl",
+    "after_min": 93
    },
    "max": 15.9,
-   "min": -11.1,
+   "min": -52.5,
    "results": {
     "15m": {
      "change_pct": 15.9,
