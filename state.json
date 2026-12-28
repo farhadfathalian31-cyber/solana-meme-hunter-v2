@@ -11502,7 +11502,7 @@
     "after_min": 99
    },
    "max": 85.7,
-   "min": -58.1,
+   "min": -99.8,
    "results": {
     "15m": {
      "change_pct": 20.3,
@@ -11753,7 +11753,7 @@
     "after_min": 90
    },
    "max": 0,
-   "min": -80.7,
+   "min": -80.9,
    "results": {
     "15m": {
      "change_pct": -72.9,
