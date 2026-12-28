@@ -11308,7 +11308,7 @@
     "reason": "tp",
     "after_min": 162
    },
-   "max": 179.2,
+   "max": 184.5,
    "min": -15.0,
    "results": {
     "15m": {
@@ -11872,9 +11872,13 @@
     "liq": 28029
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 80.3,
+    "pnl_pct": 74.3,
+    "reason": "tp",
+    "after_min": 274
    },
-   "max": 20.9,
+   "max": 80.3,
    "min": -10.8,
    "results": {
     "15m": {
@@ -12015,7 +12019,7 @@
     "after_min": 51
    },
    "max": 0,
-   "min": -62.5,
+   "min": -69.0,
    "results": {
     "15m": {
      "change_pct": -54.2,
@@ -12064,14 +12068,49 @@
     "open": true
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -13.9,
+   "results": {
+    "15m": {
+     "change_pct": -13.9,
+     "after_min": 40
+    }
+   }
   },
   "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": {
    "time": 1798485715.5228024,
    "pair": "Eq8DNTUbURPrhy3biM6NRBjWbKHgihcL95PDMScRQnwJ",
    "price": 0.0003138,
    "symbol": "WAR",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": false,
+    "exit_pct": -69.9,
+    "pnl_pct": -75.9,
+    "reason": "sl",
+    "after_min": 40
+   },
+   "max": 0,
+   "min": -69.9,
+   "results": {
+    "15m": {
+     "change_pct": -69.9,
+     "after_min": 40
+    }
+   }
+  },
+  "EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": {
+   "time": 1798488098.4204087,
+   "pair": "3W3szMzs4vBs7VVZq75q72bYFrDiBKJHh57tRkJbH3W9",
+   "price": 0.000183,
+   "symbol": "GPROINU",
    "label": "red",
    "sent": false,
    "insiders": null,
@@ -16024,7 +16063,7 @@
     "reason": "tp",
     "after_min": 90
    },
-   "max": 215.9,
+   "max": 221.9,
    "min": 0,
    "results": {
     "15m": {
