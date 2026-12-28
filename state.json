@@ -11265,6 +11265,10 @@
     "1h": {
      "change_pct": 351.9,
      "after_min": 92
+    },
+    "24h": {
+     "change_pct": 82.5,
+     "after_min": 1469
     }
    }
   },
@@ -11825,7 +11829,7 @@
     "reason": "sl",
     "after_min": 147
    },
-   "max": 88.6,
+   "max": 153.5,
    "min": -49.1,
    "results": {
     "15m": {
@@ -12140,7 +12144,7 @@
     "after_min": 37
    },
    "max": 0,
-   "min": -46.5,
+   "min": -99.4,
    "results": {
     "15m": {
      "change_pct": -45.4,
@@ -12179,8 +12183,33 @@
     "15m": {
      "change_pct": -98.9,
      "after_min": 38
+    },
+    "1h": {
+     "change_pct": -98.8,
+     "after_min": 74
     }
    }
+  },
+  "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump": {
+   "time": 1798494769.1097484,
+   "pair": "8ozjo5Teh92LqZFVdsd1oUv7d5MT8NuvLU793PsXdjLj",
+   "price": 0.0001593,
+   "symbol": "PQC",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
