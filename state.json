@@ -11714,7 +11714,7 @@
     "reason": "sl",
     "after_min": 126
    },
-   "max": 124.6,
+   "max": 188.0,
    "min": -49.6,
    "results": {
     "15m": {
@@ -11879,7 +11879,7 @@
     "after_min": 274
    },
    "max": 80.3,
-   "min": -10.8,
+   "min": -99.0,
    "results": {
     "15m": {
      "change_pct": 7.2,
@@ -12065,14 +12065,22 @@
     "liq": 28491
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -99.4,
+    "pnl_pct": -100.0,
+    "reason": "sl",
+    "after_min": 77
    },
    "max": 0,
-   "min": -13.9,
+   "min": -99.4,
    "results": {
     "15m": {
      "change_pct": -13.9,
      "after_min": 40
+    },
+    "1h": {
+     "change_pct": -99.4,
+     "after_min": 77
     }
    }
   },
@@ -12098,11 +12106,15 @@
     "after_min": 40
    },
    "max": 0,
-   "min": -69.9,
+   "min": -99.6,
    "results": {
     "15m": {
      "change_pct": -69.9,
      "after_min": 40
+    },
+    "1h": {
+     "change_pct": -99.6,
+     "after_min": 77
     }
    }
   },
@@ -12111,6 +12123,36 @@
    "pair": "3W3szMzs4vBs7VVZq75q72bYFrDiBKJHh57tRkJbH3W9",
    "price": 0.000183,
    "symbol": "GPROINU",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": false,
+    "exit_pct": -45.4,
+    "pnl_pct": -51.4,
+    "reason": "sl",
+    "after_min": 37
+   },
+   "max": 0,
+   "min": -45.4,
+   "results": {
+    "15m": {
+     "change_pct": -45.4,
+     "after_min": 37
+    }
+   }
+  },
+  "36HBSRQjXLGuoc413AMn4oSYxT6cbyLV3M2X1vwxpump": {
+   "time": 1798490316.2053845,
+   "pair": "Ez6RZxhMMzkH28hSdf9fsje5rapHKu6MneevQFwPjMhR",
+   "price": 0.0001057,
+   "symbol": "SI",
    "label": "red",
    "sent": false,
    "insiders": null,
