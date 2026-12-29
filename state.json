@@ -12141,6 +12141,10 @@
     "1h": {
      "change_pct": -99.4,
      "after_min": 77
+    },
+    "24h": {
+     "change_pct": -99.4,
+     "after_min": 1451
     }
    }
   },
@@ -12175,6 +12179,10 @@
     "1h": {
      "change_pct": -99.6,
      "after_min": 77
+    },
+    "24h": {
+     "change_pct": -99.6,
+     "after_min": 1451
     }
    }
   },
@@ -12407,7 +12415,7 @@
     "reason": "sl",
     "after_min": 45
    },
-   "max": 24.7,
+   "max": 37.2,
    "min": -76.9,
    "results": {
     "15m": {
@@ -12582,7 +12590,7 @@
     "after_min": 359
    },
    "max": 19.2,
-   "min": -73.2,
+   "min": -82.5,
    "results": {
     "15m": {
      "change_pct": -20.7,
@@ -12688,7 +12696,7 @@
     "after_min": 97
    },
    "max": 0,
-   "min": -84.1,
+   "min": -84.6,
    "results": {
     "15m": {
      "change_pct": -76.6,
@@ -12828,7 +12836,7 @@
     "after_min": 74
    },
    "max": 0,
-   "min": -79.4,
+   "min": -85.2,
    "results": {
     "15m": {
      "change_pct": -40.4,
@@ -12875,7 +12883,7 @@
     "after_min": 599
    },
    "max": 23.5,
-   "min": -51.3,
+   "min": -58.1,
    "results": {
     "15m": {
      "change_pct": 20.9,
@@ -13228,6 +13236,10 @@
     "15m": {
      "change_pct": -98.9,
      "after_min": 43
+    },
+    "1h": {
+     "change_pct": -98.9,
+     "after_min": 94
     }
    }
   },
@@ -13235,6 +13247,36 @@
    "time": 1798569713.2897508,
    "pair": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
    "price": 0.0007121,
+   "symbol": "2028",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": false,
+    "exit_pct": -72.6,
+    "pnl_pct": -78.6,
+    "reason": "sl",
+    "after_min": 51
+   },
+   "max": 0,
+   "min": -72.6,
+   "results": {
+    "15m": {
+     "change_pct": -72.6,
+     "after_min": 51
+    }
+   }
+  },
+  "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump": {
+   "time": 1798572783.018046,
+   "pair": "C3PqAJUVDKBsdmQNwT5uy3qsHqAbkvQj7gT3RhKVFkAU",
+   "price": 0.0001238,
    "symbol": "2028",
    "label": "red",
    "sent": false,
@@ -17259,7 +17301,7 @@
     "after_min": 490
    },
    "max": 51.0,
-   "min": -66.1,
+   "min": -77.8,
    "results": {
     "15m": {
      "change_pct": 4.9,
@@ -17290,7 +17332,7 @@
     "after_min": 490
    },
    "max": 51.0,
-   "min": -66.1,
+   "min": -77.8,
    "results": {
     "15m": {
      "change_pct": 4.9,
