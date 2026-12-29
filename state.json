@@ -12063,7 +12063,7 @@
     "after_min": 51
    },
    "max": 0,
-   "min": -85.4,
+   "min": -85.7,
    "results": {
     "15m": {
      "change_pct": -54.2,
@@ -12897,9 +12897,13 @@
     "liq": 40307
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 61.1,
+    "pnl_pct": 55.1,
+    "reason": "tp",
+    "after_min": 151
    },
-   "max": 48.0,
+   "max": 61.1,
    "min": 0,
    "results": {
     "15m": {
@@ -16914,7 +16918,7 @@
    "paper": {
     "open": true
    },
-   "max": 4.9,
+   "max": 19.2,
    "min": -11.5,
    "results": {
     "15m": {
@@ -16941,7 +16945,7 @@
    "paper": {
     "open": true
    },
-   "max": 4.9,
+   "max": 19.2,
    "min": -11.5,
    "results": {
     "15m": {
