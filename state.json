@@ -12672,7 +12672,7 @@
     "after_min": 97
    },
    "max": 0,
-   "min": -76.6,
+   "min": -80.7,
    "results": {
     "15m": {
      "change_pct": -76.6,
@@ -12851,7 +12851,7 @@
     "open": true
    },
    "max": 23.5,
-   "min": 0,
+   "min": -2.5,
    "results": {
     "15m": {
      "change_pct": 20.9,
