@@ -13119,6 +13119,10 @@
     "1h": {
      "change_pct": -99.1,
      "after_min": 88
+    },
+    "24h": {
+     "change_pct": -99.2,
+     "after_min": 1462
     }
    }
   },
@@ -13172,6 +13176,10 @@
     "1h": {
      "change_pct": -99.1,
      "after_min": 88
+    },
+    "24h": {
+     "change_pct": -99.1,
+     "after_min": 1462
     }
    }
   },
@@ -13206,6 +13214,10 @@
     "1h": {
      "change_pct": 7.6,
      "after_min": 88
+    },
+    "24h": {
+     "change_pct": -42.7,
+     "after_min": 1462
     }
    }
   },
@@ -13666,7 +13678,7 @@
     "after_min": 67
    },
    "max": 0,
-   "min": -92.1,
+   "min": -92.3,
    "results": {
     "15m": {
      "change_pct": -52.6,
@@ -14109,14 +14121,22 @@
     "liq": 32443
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 55.9,
+    "pnl_pct": 49.9,
+    "reason": "tp",
+    "after_min": 90
    },
-   "max": 39.4,
+   "max": 55.9,
    "min": 0,
    "results": {
     "15m": {
      "change_pct": 39.4,
      "after_min": 47
+    },
+    "1h": {
+     "change_pct": 55.9,
+     "after_min": 90
     }
    }
   }
