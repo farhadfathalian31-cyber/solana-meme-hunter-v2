@@ -13793,7 +13793,7 @@
    "paper": {
     "open": true
    },
-   "max": 28.9,
+   "max": 30.1,
    "min": -2.4,
    "results": {
     "15m": {
@@ -13861,7 +13861,7 @@
     "reason": "tp",
     "after_min": 128
    },
-   "max": 76.5,
+   "max": 143.7,
    "min": 0,
    "results": {
     "15m": {
@@ -13920,8 +13920,33 @@
     "15m": {
      "change_pct": -99.0,
      "after_min": 45
+    },
+    "1h": {
+     "change_pct": -99.0,
+     "after_min": 88
     }
    }
+  },
+  "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump": {
+   "time": 1798627504.998112,
+   "pair": "9L4X59rnhRDaB7EE75M62hChd8GDPqF2NVGGjQF2spY9",
+   "price": 0.0001125,
+   "symbol": "VERITY",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
@@ -17995,7 +18020,7 @@
    "paper": {
     "open": true
    },
-   "max": 6.2,
+   "max": 7.3,
    "min": -11.5,
    "results": {
     "15m": {
@@ -18022,7 +18047,7 @@
    "paper": {
     "open": true
    },
-   "max": 6.2,
+   "max": 7.3,
    "min": -11.5,
    "results": {
     "15m": {
