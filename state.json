@@ -13801,7 +13801,7 @@
     "after_min": 51
    },
    "max": 0,
-   "min": -69.2,
+   "min": -71.0,
    "results": {
     "15m": {
      "change_pct": -69.2,
@@ -13853,7 +13853,7 @@
     "reason": "tp",
     "after_min": 990
    },
-   "max": 96.0,
+   "max": 102.9,
    "min": -2.4,
    "results": {
     "15m": {
@@ -14198,8 +14198,13 @@
     "open": true
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -28.7,
+   "results": {
+    "15m": {
+     "change_pct": -28.7,
+     "after_min": 37
+    }
+   }
   },
   "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": {
    "time": 1798669121.0518286,
@@ -14218,9 +14223,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 13.2,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 13.2,
+     "after_min": 37
+    }
+   }
   }
  },
  "kol": [
@@ -18298,7 +18308,7 @@
     "reason": "tp",
     "after_min": 928
    },
-   "max": 61.6,
+   "max": 67.3,
    "min": -11.5,
    "results": {
     "15m": {
@@ -18329,7 +18339,7 @@
     "reason": "tp",
     "after_min": 928
    },
-   "max": 61.6,
+   "max": 67.3,
    "min": -11.5,
    "results": {
     "15m": {
@@ -18358,5 +18368,6 @@
    "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": "\ud83d\udfe1 \u0632\u06cc\u0631 \u0646\u0638\u0631 \u0628\u06af\u06cc\u0631  <b>MM</b>\n<code>7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump</code>\n\n\ud83d\udca7 \u0646\u0642\u062f\u06cc\u0646\u06af\u06cc: $32,443\n\ud83d\udcca \u062d\u062c\u0645 \u06f1 \u0633\u0627\u0639\u062a\u0647: $233,170 | \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 \u0647\u0631 \u0645\u0639\u0627\u0645\u0644\u0647: $27\n\ud83d\udfe2 \u062e\u0631\u06cc\u062f 4372 | \ud83d\udd34 \u0641\u0631\u0648\u0634 4202\n\ud83d\udcc9 \u062a\u063a\u06cc\u06cc\u0631 \u0642\u06cc\u0645\u062a: \u06f5\u062f +3\u066a | \u06f1\u0633 +240\u066a | \u06f6\u0633 +759\u066a\n\ud83d\udee1 \u0631\u06cc\u0633\u06a9 RugCheck: 1/100 | LP \u0642\u0641\u0644: 100%\n\ud83d\udc5b \u0628\u0632\u0631\u06af\u200c\u062a\u0631\u06cc\u0646 \u0647\u0648\u0644\u062f\u0631: 4.2% | \u06f1\u06f0 \u062a\u0627\u06cc \u0627\u0648\u0644: 25.6%\n\ud83d\udd75\ufe0f \u0627\u06cc\u0646\u0633\u0627\u06cc\u062f\u0631: \u26a0\ufe0f graphInsidersDetected=50\u060c insiderNetworks=6\n\ud83e\uddd1\u200d\ud83d\udcbc KOL: \u0647\u06cc\u0686 \u0645\u0639\u0627\u0645\u0644\u0647\u200c\u0627\u06cc \u0627\u0632 KOL\u0647\u0627\u06cc \u0641\u0647\u0631\u0633\u062a \u067e\u06cc\u062f\u0627 \u0646\u0634\u062f (\u0641\u06cc\u062f \u06f5 \u062f\u0642\u06cc\u0642\u0647 \u062a\u0627\u062e\u06cc\u0631 \u062f\u0627\u0631\u062f)\n\n\ud83d\udcc8 \u0627\u0632 122 \u0645\u0648\u0631\u062f \u0642\u0628\u0644\u06cc \u0628\u0627 \u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628\u060c 31\u066a \u0628\u0639\u062f \u06f1 \u0633\u0627\u0639\u062a \u0628\u0627\u0644\u0627\u062a\u0631 \u0628\u0648\u062f\u0646 (\u0645\u06cc\u0627\u0646\u0647 -31\u066a)\n\ud83e\uddea \u0645\u0639\u0627\u0645\u0644\u0647 \u0645\u062c\u0627\u0632\u06cc \u062a\u0627 \u0627\u0644\u0627\u0646 (\u0627\u06cc\u0646 \u0628\u0631\u0686\u0633\u0628): 121 \u0628\u0633\u062a\u0647\u200c\u0634\u062f\u0647\u060c 21\u066a \u0628\u0631\u062f\u060c \u0645\u06cc\u0627\u0646\u06af\u06cc\u0646 -29\u066a \u0628\u0639\u062f \u0627\u0632 \u0647\u0632\u06cc\u0646\u0647\n\nhttps://dexscreener.com/solana/bfbcefmwkbjewqm5aycepzfwx9kdtj4zagfsz3jr9dnh\nhttps://rugcheck.xyz/tokens/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump\n\n\u26a0\ufe0f \u0633\u06cc\u06af\u0646\u0627\u0644 \u062e\u0631\u06cc\u062f \u0646\u06cc\u0633\u062a\u061b \u067e\u06cc\u0634\u200c\u0628\u06cc\u0646\u06cc \u0645\u0645\u06a9\u0646 \u0646\u06cc\u0633\u062a \u0648 \u0628\u06cc\u0634\u062a\u0631 \u0645\u06cc\u0645\u200c\u06a9\u0648\u06cc\u0646\u200c\u0647\u0627 \u0636\u0631\u0631 \u0645\u06cc\u200c\u062f\u0646."
   },
   "last_day": "2026-12-30"
- }
+ },
+ "last_error_notice": 1798671363.3525183
 }
