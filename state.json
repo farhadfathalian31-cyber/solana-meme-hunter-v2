@@ -13613,6 +13613,10 @@
     "1h": {
      "change_pct": -85.5,
      "after_min": 64
+    },
+    "24h": {
+     "change_pct": -99.9,
+     "after_min": 1448
     }
    }
   },
@@ -13647,6 +13651,10 @@
     "1h": {
      "change_pct": 34.6,
      "after_min": 64
+    },
+    "24h": {
+     "change_pct": -99.8,
+     "after_min": 1448
     }
    }
   },
@@ -13672,7 +13680,7 @@
     "after_min": 131
    },
    "max": 87.9,
-   "min": -88.8,
+   "min": -91.1,
    "results": {
     "15m": {
      "change_pct": -26.1,
@@ -13880,7 +13888,7 @@
     "after_min": 48
    },
    "max": 0,
-   "min": -97.7,
+   "min": -98.0,
    "results": {
     "15m": {
      "change_pct": -83.9,
@@ -14171,6 +14179,48 @@
      "after_min": 90
     }
    }
+  },
+  "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump": {
+   "time": 1798669121.0518286,
+   "pair": "G9qDxZDGenZBYQq6FxbrUnd5NfxWAJCimCnA3deXHusV",
+   "price": 0.000326,
+   "symbol": "Max",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
+  },
+  "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": {
+   "time": 1798669121.0518286,
+   "pair": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
+   "price": 0.0001925,
+   "symbol": "SOCK",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
