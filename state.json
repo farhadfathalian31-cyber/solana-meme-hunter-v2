@@ -14941,8 +14941,13 @@
     "open": true
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -21.6,
+   "results": {
+    "15m": {
+     "change_pct": -21.6,
+     "after_min": 45
+    }
+   }
   }
  },
  "kol": [
