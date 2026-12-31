@@ -14284,7 +14284,7 @@
     "after_min": 98
    },
    "max": 13.2,
-   "min": -87.8,
+   "min": -89.0,
    "results": {
     "15m": {
      "change_pct": 13.2,
@@ -14987,11 +14987,20 @@
     "liq": 34185
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -49.8,
+    "pnl_pct": -55.8,
+    "reason": "sl",
+    "after_min": 40
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -49.8,
+   "results": {
+    "15m": {
+     "change_pct": -49.8,
+     "after_min": 40
+    }
+   }
   }
  },
  "kol": [
