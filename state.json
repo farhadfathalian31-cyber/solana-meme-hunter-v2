@@ -14284,7 +14284,7 @@
     "after_min": 98
    },
    "max": 13.2,
-   "min": -81.8,
+   "min": -84.1,
    "results": {
     "15m": {
      "change_pct": 13.2,
@@ -14717,7 +14717,7 @@
     "after_min": 101
    },
    "max": 0,
-   "min": -90.7,
+   "min": -90.9,
    "results": {
     "15m": {
      "change_pct": -25.9,
@@ -14824,7 +14824,7 @@
     "after_min": 41
    },
    "max": 0,
-   "min": -95.4,
+   "min": -95.5,
    "results": {
     "15m": {
      "change_pct": -51.1,
@@ -14888,6 +14888,27 @@
      "after_min": 103
     }
    }
+  },
+  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": {
+   "time": 1798737637.8733916,
+   "pair": "3YswiqACiJAGteCMfDPuwbdgwrr3KCoVxLZ57QdEzggQ",
+   "price": 0.0001694,
+   "symbol": "2027",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
