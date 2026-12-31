@@ -14404,7 +14404,7 @@
     "after_min": 213
    },
    "max": 41.6,
-   "min": -37.8,
+   "min": -55.6,
    "results": {
     "15m": {
      "change_pct": 41.6,
@@ -14697,7 +14697,7 @@
     "after_min": 101
    },
    "max": 0,
-   "min": -72.0,
+   "min": -84.9,
    "results": {
     "15m": {
      "change_pct": -25.9,
@@ -14731,11 +14731,15 @@
     "after_min": 54
    },
    "max": 0,
-   "min": -96.8,
+   "min": -99.0,
    "results": {
     "15m": {
      "change_pct": -96.8,
      "after_min": 54
+    },
+    "1h": {
+     "change_pct": -99.0,
+     "after_min": 127
     }
    }
   }
