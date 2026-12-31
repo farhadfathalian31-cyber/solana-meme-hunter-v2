@@ -14767,11 +14767,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": 52.4,
+    "pnl_pct": 46.4,
+    "reason": "tp",
+    "after_min": 47
    },
-   "max": 0,
+   "max": 52.4,
    "min": 0,
-   "results": {}
+   "results": {
+    "15m": {
+     "change_pct": 52.4,
+     "after_min": 47
+    }
+   }
   }
  },
  "kol": [
