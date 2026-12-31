@@ -14994,11 +14994,15 @@
     "after_min": 40
    },
    "max": 0,
-   "min": -49.8,
+   "min": -50.7,
    "results": {
     "15m": {
      "change_pct": -49.8,
      "after_min": 40
+    },
+    "1h": {
+     "change_pct": -50.7,
+     "after_min": 74
     }
    }
   }
