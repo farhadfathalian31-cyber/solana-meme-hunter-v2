@@ -14705,7 +14705,7 @@
     "after_min": 101
    },
    "max": 0,
-   "min": -88.3,
+   "min": -89.9,
    "results": {
     "15m": {
      "change_pct": -25.9,
@@ -14805,11 +14805,20 @@
    },
    "feat": null,
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -51.1,
+    "pnl_pct": -57.1,
+    "reason": "sl",
+    "after_min": 41
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -51.1,
+   "results": {
+    "15m": {
+     "change_pct": -51.1,
+     "after_min": 41
+    }
+   }
   }
  },
  "kol": [
