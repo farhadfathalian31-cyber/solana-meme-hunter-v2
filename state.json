@@ -15006,7 +15006,7 @@
     "after_min": 40
    },
    "max": 0,
-   "min": -50.7,
+   "min": -54.2,
    "results": {
     "15m": {
      "change_pct": -49.8,
@@ -15055,8 +15055,13 @@
     "open": true
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -22.1,
+   "results": {
+    "15m": {
+     "change_pct": -22.1,
+     "after_min": 30
+    }
+   }
   }
  },
  "kol": [
