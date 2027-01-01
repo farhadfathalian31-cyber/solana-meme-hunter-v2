@@ -15760,11 +15760,20 @@
     "liq": 27741
    },
    "paper": {
-    "open": true
+    "open": false,
+    "exit_pct": -39.5,
+    "pnl_pct": -45.5,
+    "reason": "sl",
+    "after_min": 30
    },
    "max": 0,
-   "min": 0,
-   "results": {}
+   "min": -39.5,
+   "results": {
+    "15m": {
+     "change_pct": -39.5,
+     "after_min": 30
+    }
+   }
   }
  },
  "kol": [
