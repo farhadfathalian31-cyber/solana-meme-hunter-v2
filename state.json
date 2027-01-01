@@ -15154,7 +15154,7 @@
     "after_min": 54
    },
    "max": 0,
-   "min": -75.6,
+   "min": -79.7,
    "results": {
     "15m": {
      "change_pct": -56.3,
@@ -15337,6 +15337,27 @@
      "after_min": 90
     }
    }
+  },
+  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": {
+   "time": 1798805155.3882072,
+   "pair": "E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ",
+   "price": 9.845e-05,
+   "symbol": "FARTYBIRD",
+   "label": "red",
+   "sent": false,
+   "insiders": null,
+   "kol": {
+    "buys": 0,
+    "sells": 0,
+    "who": []
+   },
+   "feat": null,
+   "paper": {
+    "open": true
+   },
+   "max": 0,
+   "min": 0,
+   "results": {}
   }
  },
  "kol": [
