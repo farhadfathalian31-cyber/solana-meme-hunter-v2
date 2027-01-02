@@ -19986,9 +19986,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 3.8,
    "min": 0,
-   "results": {},
+   "results": {
+    "15m": {
+     "change_pct": 3.8,
+     "after_min": 37
+    }
+   },
    "alert_label": "yellow"
   },
   "FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5|pick|1798868404": {
@@ -20004,9 +20009,14 @@
    "paper": {
     "open": true
    },
-   "max": 0,
+   "max": 3.8,
    "min": 0,
-   "results": {},
+   "results": {
+    "15m": {
+     "change_pct": 3.8,
+     "after_min": 37
+    }
+   },
    "alert_label": "yellow"
   }
  },
